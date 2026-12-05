@@ -22,6 +22,9 @@ def group(t):
         return 'sal'
     if t.startswith('Total Associated Payroll Costs'):
         return 'ben'
+    for pre, og in (('Total Purchased Services', 'svc'), ('Total Supplies', 'sup'), ('Total Capital', 'cap')):
+        if t.startswith(pre):
+            return og
     return 'oth'
 
 

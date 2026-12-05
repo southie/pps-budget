@@ -18,7 +18,7 @@ def group(t):
     m = re.match(r'([1-7])00 ?- ?[A-Za-z]', t)
     if not m:
         return None
-    return {'1': 'sal', '2': 'ben'}.get(m.group(1), 'oth')
+    return fob.og_digit(m.group(1))
 
 
 def read():

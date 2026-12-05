@@ -2,8 +2,9 @@
 other objects, from the budget books' function x object detail.
 
 Each district's book prints this detail in its own layout, so each has its own reader in tools/or_objects/<slug>.py
-(`read()` returns rows: slug, document, page, scope, fund, fiscal_year, version, function_code, og, amount, with og 'sal',
-'ben' or 'oth'). This script runs them all, checks each function's salaries + benefits + other against the function total
+(`read()` returns rows: slug, document, page, scope, fund, fiscal_year, version, function_code, og, object, amount;
+og is 'sal' (100s), 'ben' (200s), 'svc' (300s, purchased services), 'sup' (400s), 'cap' (500s) or 'oth' (600s and up),
+object the object code the book prints, or the major object where it prints only those: tools/or_objects/_og.py). This script runs them all, checks each function's object groups against the function total
 in data/derived/or_budget_dollars.csv (tools/fetch_or_budget_dollars.py), and writes data/derived/or_budget_objects.csv.
 
     python -I tools/fetch_or_budget_objects.py
@@ -15,7 +16,7 @@ from common import DERIVED
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(DERIVED, 'or_budget_objects.csv')
-COLS = ['slug', 'document', 'page', 'scope', 'fund', 'fiscal_year', 'version', 'function_code', 'og', 'amount']
+COLS = ['slug', 'document', 'page', 'scope', 'fund', 'fiscal_year', 'version', 'function_code', 'og', 'object', 'amount']
 
 
 def load(path):

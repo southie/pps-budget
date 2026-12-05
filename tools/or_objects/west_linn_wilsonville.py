@@ -13,6 +13,8 @@ Each major object's figure is its "Total Object:" line, or, for a major object w
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+from _og import og_of as og_digit
 import pymupdf
 from fetch_or_budget_fte import DIR, lines_of
 from fetch_or_budget_dollars import header, targets, values
@@ -29,7 +31,7 @@ NARROW = {'2310', '2320', '2510', '2520', '2610', '2640', '2670'}
 
 
 def og_of(major):
-    return {'1': 'sal', '2': 'ben'}.get(major, 'oth')
+    return og_digit(major)
 
 
 def is_lm(c, s=LM):
@@ -46,7 +48,7 @@ def read_doc(doc, checks):
         nonlocal mvals, has_total
         if code and major:
             for (ver, yr), x in mvals.items():
-                k = (code, og_of(major), ver, yr)
+                k = (code, major, ver, yr)
                 acc.setdefault(k, [page, 0.0])[1] += x
         mvals, has_total = {}, False
 
@@ -82,8 +84,8 @@ def read_doc(doc, checks):
                 for k, x in values(ws, head, tg, 45).items():
                     mvals[k] = mvals.get(k, 0.0) + x
     return [dict(slug=SLUG, document=doc['file'], page=pg, scope='general fund', fund='General Fund', fiscal_year=yr,
-                 version=ver, function_code=c, og=og, amount=v)
-            for (c, og, ver, yr), (pg, v) in acc.items() if is_lm(c)]
+                 version=ver, function_code=c, og=og_of(m), object=m + '00', amount=v)
+            for (c, m, ver, yr), (pg, v) in acc.items() if is_lm(c)]
 
 
 def read(checks=None):

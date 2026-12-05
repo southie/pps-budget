@@ -4,7 +4,7 @@ Layout: each function's table opens with a line "<function code> <name>" (no fig
 ("111 Licensed Salaries", "210 PERS", "355 Printing", ...) and closes with "<function code> <name> Total". The columns
 are the ones tools/fetch_or_budget_dollars.py reads from the book's function detail: Actual, Actual, FTE, Adopted, FTE,
 Proposed, Approved, Adopted; the first "Adopted" is the prior year's adopted budget and the second this year's. Objects
-are grouped by their first digit (1xx salaries, 2xx associated payroll costs, the rest other). The function's "Total"
+are grouped by their first digit (_og.py), and each keeps its code in `object`. The function's "Total"
 line is kept as a check.
 
     python -I tools/or_objects/springfield.py
@@ -12,6 +12,8 @@ line is kept as a check.
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+from _og import og_of as og_digit
 import pymupdf
 from fetch_or_budget_fte import DIR, lines_of
 from fetch_or_budget_dollars import header, targets, values
@@ -27,7 +29,7 @@ NARROW = {'2310', '2320', '2510', '2520', '2610', '2640', '2670'}
 
 
 def og_of(obj):
-    return {'1': 'sal', '2': 'ben'}.get(obj[0], 'oth')
+    return og_digit(obj)
 
 
 def is_lm(c, s=LM):
@@ -61,11 +63,11 @@ def read_doc(doc, checks):
                     code = lead
             elif re.fullmatch(r'\d{3}', lead) and code:
                 for (ver, yr), x in values(ws[1:], h, tg, 45).items():
-                    k = (code, og_of(lead), ver, yr)
+                    k = (code, lead, ver, yr)
                     acc.setdefault(k, [i + 1, 0.0])[1] += x
     return [dict(slug=SLUG, document=doc['file'], page=pg, scope='general fund', fund='GENERAL FUND', fiscal_year=yr,
-                 version=ver, function_code=c, og=og, amount=v)
-            for (c, og, ver, yr), (pg, v) in acc.items() if is_lm(c)]
+                 version=ver, function_code=c, og=og_of(obj), object=obj, amount=v)
+            for (c, obj, ver, yr), (pg, v) in acc.items() if is_lm(c)]
 
 
 def read(checks=None):

@@ -16,6 +16,7 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 sys.path.insert(0, HERE)
+from _og import og_of as og_digit
 import pymupdf
 from fetch_or_budget_fte import DIR, lines_of
 from fetch_or_budget_dollars import header, targets, values
@@ -50,7 +51,7 @@ def read_doc(doc, checks):
         has_total = False
         if code and major and mvals:
             for (ver, yr), v in mvals.items():
-                k = (code, og_of(major), ver, yr)
+                k = (code, major, ver, yr)
                 acc.setdefault(k, [page, 0.0])[1] += v
         mvals = {}
 
@@ -92,10 +93,10 @@ def read_doc(doc, checks):
                 if not has_total:
                     for k, v in values(ws, h, tg, 45).items():
                         mvals[k] = mvals.get(k, 0.0) + v
-    for (c, og, ver, yr), (pg, v) in acc.items():
+    for (c, major, ver, yr), (pg, v) in acc.items():
         if c in LM or c[:3] + '0' in LM:
             out.append(dict(slug=SLUG, document=doc['file'], page=pg, scope='general fund', fund='General Fund',
-                            fiscal_year=yr, version=ver, function_code=c, og=og, amount=v))
+                            fiscal_year=yr, version=ver, function_code=c, og=og_of(major), object=major, amount=v))
     checks.update({(doc['file'],) + k: v for k, v in tot.items()})
     return out
 
@@ -113,7 +114,7 @@ NARROW = {'2310', '2320', '2510', '2520', '2610', '2640', '2670'}
 
 
 def og_of(major):
-    return {'100': 'sal', '200': 'ben'}.get(major, 'oth')
+    return og_digit(major)
 
 
 def is_lm(c, s=LM):

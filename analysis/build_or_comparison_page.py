@@ -306,7 +306,7 @@ OD['amt'] = pd.to_numeric(OD.ActualExpAmt, errors='coerce').fillna(0.0)
 OD = OD[OD.FundCd.str[0].isin(list('1234')) & (OD.ObjectCd != '690')]
 OD['fn'] = OD.FunctionCd.str.strip()
 OD['fn4'] = OD.fn.where(OD.fn.isin(X.function_code), OD.fn.str[:3] + '0')
-OD = OD[OD.fn4.map(dict(zip(X.function_code, X.ers_category))) == 'lm']
+OD['cat'] = OD.fn4.map(dict(zip(X.function_code, X.ers_category)))
 ODMAP = pd.read_csv(os.path.join(DERIVED, 'state_finance', 'OR.csv'), dtype={'leaid': str, 'state_dist_code': str},
                     usecols=['leaid', 'state_dist_code']).drop_duplicates()
 ODMAP = dict(zip(ODMAP.state_dist_code.str.lstrip('0'), ODMAP.leaid))
@@ -314,6 +314,11 @@ OD['leaid'] = OD.Institution_ID.str.strip().str.lstrip('0').map(ODMAP)
 OD['obj'] = OD.ObjectCd.str.strip()
 OD['og'] = OD.obj.map(lambda o: {'111': 'lic', '112': 'cls', '113': 'adm', '114': 'mgr', '210': 'pers'}.get(o) or
                       ('sal' if o[0] == '1' else 'ben' if o[0] == '2' else 'svc' if o[0] == '3' else 'sup' if o[0] == '4' else 'oth'))
+# PERS as a share of salaries by function, every function (all governmental funds): salaries (100 series) and PERS (210)
+_ps = OD[OD.obj.str[0].eq('1') | OD.obj.eq('210')].assign(k=lambda x: x.obj.str[0].map({'1': 'sal', '2': 'pers'}))
+PERS_BY = {lea: g.pivot_table(index=['fn4', 'cat'], columns='k', values='amt', aggfunc='sum', fill_value=0.0).reset_index()
+           for lea, g in _ps.groupby('leaid')}
+OD = OD[OD.cat == 'lm']
 cost_by = {lea: g.groupby(['fn4', 'obj', 'og']).amt.sum().round(0).reset_index() for lea, g in OD.groupby('leaid')}
 for d in districts:
     g = cost_by.get(d['leaid']) if d.get('state') == 'OR' else None
@@ -321,6 +326,24 @@ for d in districts:
         d['cost'] = dict(year='2024-25 actual', rows=[dict(fn=r.fn4, obj=r.obj, og=r.og, amt=float(r.amt),
                                                           narrow=r.fn4 in NARROW) for r in g.itertuples() if r.amt])
 OBJ_NAMES = {o: n for o, n in zip(OD.obj, OD.ObjectDesc.str.strip())}
+for d in districts:
+    g = PERS_BY.get(d['leaid']) if d.get('state') == 'OR' else None
+    if g is not None and len(g):
+        for c in ('sal', 'pers'):
+            if c not in g:
+                g[c] = 0.0
+        d['pers'] = dict(rows=[dict(fn=r.fn4, cat=r.cat if isinstance(r.cat, str) else 'other', narrow=r.fn4 in NARROW,
+                                    sal=float(round(r.sal)), pers=float(round(r.pers))) for r in g.itertuples() if round(r.sal) or round(r.pers)])
+# PPS's and Hillsboro's non-staff L&M dollars: their 2024-25 actual spending (ODE) by function and object, General Fund and all governmental
+# funds, in place of an estimate on the budget (their books don't cross function with object)
+NS_ACTUAL = {'pps', 'hillsboro'}
+for d in districts:
+    if d.get('slug') in NS_ACTUAL and d['leaid'] in cost_by:
+        g = OD[OD.leaid == d['leaid']].assign(t=lambda x: x.obj.str[0].map({'1': 'staff', '2': 'staff', '3': 'svc', '4': 'sup', '5': 'cap'}).fillna('oth'),
+                                              gf=lambda x: x.FundCd.str.strip() == '100')
+        d['nsact'] = dict(year='2024-25 actual', **{v: [dict(fn=r.fn4, obj=r.obj, t=r.t, narrow=r.fn4 in NARROW, amt=float(round(r.amt)))
+                                                       for r in h.groupby(['fn4', 'obj', 't']).amt.sum().reset_index().itertuples() if round(r.amt)]
+                                                   for v, h in (('gf', g[g.gf]), ('all', g))})
 
 # ---------- Budgeted L&M dollars by function: the same books' expenditure-by-function tables ----------
 # tools/fetch_or_budget_dollars.py -> data/derived/or_budget_dollars.csv (every function line, in dollars). Same views
@@ -363,14 +386,24 @@ BD = BD[BD.version.isin(list(VRANK))]
 OBJ = pd.read_csv(os.path.join(DERIVED, 'or_budget_objects.csv'), dtype={'function_code': str})
 OBJK = ['slug', 'document', 'fiscal_year', 'version', 'scope', 'fund', 'function_code']
 OBJS = {k: g.groupby('og').amount.sum().to_dict() for k, g in OBJ.groupby(OBJK)}
+# non-staff object groups (tools/or_objects/_og.py): 300 purchased services, 400 supplies, 500 capital, 600 and up other;
+# and each group's objects as the book prints them (3-digit objects where the reader sums object lines, else the major)
+NS = ('svc', 'sup', 'cap', 'oth')
+OBJD = {k: {t: {str(o): float(round(a)) for o, a in g[g.og == t].groupby('object').amount.sum().items() if round(a)} for t in NS}
+        for k, g in OBJ.groupby(OBJK)}
 STAFF_OG = {'lic', 'cls', 'adm', 'mgr', 'sal', 'pers', 'ben'}
-_gf = OD[OD.FundCd.str.strip() == '100'].assign(staff=lambda x: x.og.isin(STAFF_OG), f3=lambda x: x.fn.str[:3] + '0')
+_gf = OD[OD.FundCd.str.strip() == '100'].assign(staff=lambda x: x.og.isin(STAFF_OG), f3=lambda x: x.fn.str[:3] + '0',
+                                                 t=lambda x: x.obj.str[0].map({'3': 'svc', '4': 'sup', '5': 'cap'}).fillna('oth'))
 ODSH = {}
 for lea, g in _gf.groupby('leaid'):
     tot = g.amt.sum()
     by = g.groupby('f3').apply(lambda x: (x[x.staff].amt.sum(), x.amt.sum()), include_groups=False)
+    ns = g[~g.staff]
+    # each function's non-staff dollars by type, as shares of the function's spending (staff share + these = 1)
+    tf = {f: {t: float(a / by[f][1]) for t, a in h.groupby('t').amt.sum().items()} for f, h in ns.groupby('f3') if f in by and by[f][1] > 0}
     ODSH[lea] = dict(all=(g[g.staff].amt.sum() / tot) if tot > 0 else None,
-                     fn={f: st_ / t_ for f, (st_, t_) in by.items() if t_ > 0})
+                     fn={f: st_ / t_ for f, (st_, t_) in by.items() if t_ > 0},
+                     tall={t: float(a / tot) for t, a in ns.groupby('t').amt.sum().items()} if tot > 0 else {}, tfn=tf)
 for d in districts:
     if d.get('state') != 'OR':
         continue
@@ -396,7 +429,9 @@ for d in districts:
                            amt=float(r.amount), page=int(r.page),
                            narrow=bool(r.function_code in NARROW or r.function_code[:3] + '0' in NARROW))
                 if o is not None:
-                    row.update(sal=float(o.get('sal', 0)), ben=float(o.get('ben', 0)), oth=float(o.get('oth', 0)))
+                    k = (d['slug'], r.document, r.fiscal_year, r.version, r.scope, r.fund, r.function_code)
+                    row.update(sal=float(o.get('sal', 0)), ben=float(o.get('ben', 0)), oth=float(sum(o.get(t, 0) for t in NS)),
+                               ns={t: float(o.get(t, 0)) for t in NS}, objs=OBJD[k])
                 rows.append(row)
             split = 'book' if rows and all('sal' in r for r in rows) else None
             sh = ODSH.get(d['leaid'])
@@ -406,9 +441,14 @@ for d in districts:
                     f = row['code'][:3] + '0'
                     x = sh['fn'].get(f) if row['amt'] > 0 else None   # the function's share (sub-functions with it)
                     row['est'] = round(min(1.0, max(0.0, x if x is not None else sh['all'])), 4)
+                    # non-staff by type: the function's 2024-25 mix (the district's L&M mix for a credit or a function with no 2024-25 spending)
+                    tm = sh['tfn'].get(f) if x is not None else None
+                    tm = tm if tm is not None else {t: v_ * (1 - row['est']) / max(1e-9, 1 - sh['all']) for t, v_ in sh['tall'].items()}
+                    row['estns'] = {t: round(tm.get(t, 0.0), 4) for t in NS}
             elif split is None:
                 for row in rows:
-                    row.pop('sal', None); row.pop('ben', None); row.pop('oth', None)
+                    for k_ in ('sal', 'ben', 'oth', 'ns', 'objs'):
+                        row.pop(k_, None)
             d['dol'][year][v] = dict(split=split,
                 fy=int(best.fiscal_year), version=best.version, doc=best.document, url=meta.get('url') or '',
                 found=DOC_FOUND.get((d['slug'], best.document), FOUND.get(d['slug'], '')),
@@ -470,7 +510,7 @@ table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums;
 th, td { padding:7px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
 th:first-child, td:first-child { text-align:left; }
 thead th { background:var(--soft); vertical-align:bottom; white-space:normal; cursor:pointer; }
-#fntab thead th[title], #doltab thead th[title], #costtab thead th[title] { text-decoration:underline dotted; text-underline-offset:3px; text-decoration-color:var(--muted); }
+#fntab thead th[title], #doltab thead th[title], #nstab thead th[title], #costtab thead th[title] { text-decoration:underline dotted; text-underline-offset:3px; text-decoration-color:var(--muted); }
 tr.cl td, tr.cl th { background:var(--hl); }
 tr.est td, tr.est th { font-style:italic; border-top:2px dashed var(--pps); }
 .scenctl { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; font-size:.9rem; }
@@ -480,10 +520,10 @@ tr.est td, tr.est th { font-style:italic; border-top:2px dashed var(--pps); }
 .slider output { font-variant-numeric:tabular-nums; min-width:9.5em; }
 button.mini { font:inherit; font-size:.85rem; border:1px solid var(--line); background:var(--soft); color:var(--text); border-radius:6px; padding:2px 8px; cursor:pointer; }
 tr.stat td, tr.stat th { background:var(--soft); font-weight:600; }
-a.fn, a.cost, a.dol { color:var(--link); text-decoration:none; cursor:pointer; }
+a.fn, a.cost, a.dol, a.ns, a.pers { color:var(--link); text-decoration:none; cursor:pointer; }
 a.ast { color:var(--link); text-decoration:none; cursor:pointer; font-weight:700; padding:0 2px; }
-#dolfoot p { font-size:13px; color:var(--muted); margin:6px 0 0; }
-a.fn:hover, a.cost:hover, a.dol:hover { text-decoration:underline; text-underline-offset:3px; }
+#dolfoot p, #nsfoot p { font-size:13px; color:var(--muted); margin:6px 0 0; }
+a.fn:hover, a.cost:hover, a.dol:hover, a.ns:hover, a.pers:hover { text-decoration:underline; text-underline-offset:3px; }
 a.num { color:var(--link); text-decoration:none; cursor:pointer; border-radius:4px; padding:1px 3px; margin:-1px -3px; }
 a.num:hover, a.num:focus-visible { background:var(--soft); text-decoration:underline; text-underline-offset:3px; }
 .tag { display:inline-block; font-size:.75rem; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:0 6px; margin-left:4px; }
@@ -556,7 +596,7 @@ The highlighted rows are the three largest districts. Average and median are acr
 activities). Uses the year, L&amp;M definition and funds selected above. Click a number to see the lines behind it.</p>
 <div class="tw"><table id="fntab"></table></div>
 
-<h2 id="lmdol">Budgeted L&amp;M dollars by function</h2>
+<h2 id="lmdol">Budgeted L&amp;M dollars per student by function</h2>
 <p class="note">What the L&amp;M functions are budgeted to cost, per student, from the budget books. By default only the dollars that
 pay for staff: salaries and benefits (objects 100 and 200), from each book's detail by function and object. Function dollars also
 hold contracts, insurance, legal costs, technology and other non-staff costs, and districts differ a great deal in what they put
@@ -570,12 +610,35 @@ Click a number to see the lines behind it.</p>
 <div class="tw"><table id="doltab"></table></div>
 <div id="dolfoot"></div>
 
+<h2 id="lmns">Non-staff L&amp;M dollars per student by type</h2>
+<p class="note">The dollars in the same L&amp;M budget lines that don't pay for staff (objects 300 and up), per student, by type, from
+each book's detail by function and object. Purchased services (300) are payments to outside parties: contracts for professional
+and technical services (consultants, legal, audit, software and IT services, staffing agencies), property services, travel,
+communication and tuition. Supplies (400) include software and computer hardware below the capital threshold. Other objects (600
+and up) are mostly insurance and judgments, dues and fees. Uses the year, L&amp;M definition and funds selected above, with that
+year's enrollment. Click a number to see the lines behind it; where the book prints each object (North Clackamas, Tigard-Tualatin,
+Oregon City, Springfield), the detail shows it.</p>
+<p class="note" id="nsnote"></p>
+<div class="tw"><table id="nstab"></table></div>
+<div id="nsfoot"></div>
+
 <h2 id="lmcost">L&amp;M cost breakdown by object: 2024-25 actual spending</h2>
 <p class="note">What the L&amp;M functions cost, per student, by object: ODE's 2024-25 year-end spending for every Oregon district
 (all governmental funds; actual dollars, not budgets), so this table stays at 2024-25 whatever year is selected. It follows the
 L&amp;M definition selected above. Washington districts are not included (Washington's spending file is by activity, not this
-layout). Click a number to see the function and object lines behind it.</p>
+layout). Click a number to see the function and object lines behind it. PERS as a share of salaries is in the next table.</p>
 <div class="tw"><table id="costtab"></table></div>
+
+<h2 id="pers">PERS as a share of salaries: L&amp;M and school-based staff</h2>
+<p class="note">The employer's PERS contribution (object 210) divided by salaries (objects 100-199) charged to the same functions, from ODE's
+2024-25 actual spending (all governmental funds), so this table stays at 2024-25 whatever year is selected. L&amp;M follows the
+definition selected above; school-based is every function the crosswalk counts as school-based (instruction, student and
+instructional staff support, school administration); all functions is the whole district. A district pays one set of PERS rates on
+every eligible salary, so differences between columns come from who is paid in those functions (members in the older, costlier PERS
+tiers; substitutes, stipends and extra-duty pay that aren't PERS-eligible), not from different rates. Click a number for the functions
+behind it.</p>
+<div class="tw"><table id="perstab"></table></div>
+<div id="persfoot"></div>
 
 <h2 id="plots">Plots</h2>
 <div class="legend"><span><span class="sw" style="background:var(--pps)"></span>PPS</span>
@@ -1249,8 +1312,8 @@ function renderDol() {
     'L&amp;M salaries and benefits divided by the L&amp;M FTE the same book budgets in the same functions: the average cost of an L&amp;M position (it also picks up stipends, substitutes and temporary staff paid in these functions); click to sort' :
     'L&amp;M dollars divided by the L&amp;M FTE the same book budgets in the same functions. Salary and benefits for a central position run about $150,000-$350,000; a much higher figure means the functions also hold non-staff costs (district-wide insurance, legal, contracts, benefit pools); click to sort';
   let h = '<thead><tr><th data-dk="name" title="Sort by district">District' + arrow(dolSort, 'name') + '</th>' +
-    gs.map(g => '<th data-dk="' + g.k + '" title="' + esc(g.def + ' ' + (st.dol === 'staff' ? 'Salaries and benefits' : 'Dollars') + ' per student (click to sort).') + '">' + esc(g.h) + arrow(dolSort, g.k) + '</th>').join('') +
-    '<th data-dk="tot" title="All ' + W + ' budgeted in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">L&amp;M ' + W + ' per student' + arrow(dolSort, 'tot') + '</th>' +
+    gs.map(g => '<th data-dk="' + g.k + '" title="' + esc(g.def + ' ' + (st.dol === 'staff' ? 'Salaries and benefits' : 'Dollars') + ' per student (click to sort).') + '">' + esc(g.h) + ' ($/student)' + arrow(dolSort, g.k) + '</th>').join('') +
+    '<th data-dk="tot" title="All ' + W + ' budgeted in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">L&amp;M ' + W + ' ($/student)' + arrow(dolSort, 'tot') + '</th>' +
     '<th data-dk="share" title="L&amp;M ' + W + ' divided by the whole budget for functions 1000-4999 in the same table (all objects; debt service, transfers and contingency left out); click to sort">Share of budget' + arrow(dolSort, 'share') + '</th>' +
     '<th data-dk="perFte" title="' + perFteDef + '">' + (st.dol === 'staff' ? 'Salaries and benefits per L&amp;M FTE' : 'Dollars per L&amp;M FTE') + arrow(dolSort, 'perFte') + '</th></tr></thead><tbody>';
   const notes = [];
@@ -1333,6 +1396,138 @@ function drillDol(slug, gk) {
   openDlg(d.lea + ': ' + (g ? g.h : 'L&M') + ' ' + W + ', ' + YL(v.fy), h);
 }
 
+// ---------- Non-staff L&M dollars by type (budget books) ----------
+const NSG = [
+  { k: 'svc', h: 'Purchased services (300)', def: 'Payments to outside parties: professional and technical services (consultants, legal, audit, software and IT services, staffing agencies), property services (repairs, rentals), travel, communication (phones, postage, advertising), tuition.' },
+  { k: 'sup', h: 'Supplies (400)', def: 'Supplies and materials: consumables, books and periodicals, software and computer hardware below the capital threshold, fuel and utilities where coded here.' },
+  { k: 'cap', h: 'Capital (500)', def: 'Capital outlay: equipment, vehicles, buildings and improvements above the capital threshold.' },
+  { k: 'oth', h: 'Other objects (600+)', def: 'Objects 600 and up: insurance and judgments (650), dues and fees (640), taxes, interest and other objects.' },
+];
+const MAJNAME = { '300': 'Purchased services', '400': 'Supplies and materials', '500': 'Capital outlay', '600': 'Other objects', '500-700': 'Other objects (500-700)',
+  '381': 'Audit Services', '382': 'Legal Services', '383': 'Architect/Engineering Services', '384': 'Negotiation Services', '385': 'Management Services',
+  '386': 'Data Processing Services', '387': 'Statistical Services', '388': 'Election Services', '389': 'Other Non-Instructional Professional and Technical Services' };
+const objName = o => MAJNAME[o] || D.obj_names[o] || D.obj_names[o.replace(/^0/, '')] || '';
+const nsSort = { k: 'tot', dir: -1 };
+const actTag = '<span class="tag" title="2024-25 actual spending (ODE), not the selected year\u2019s budget; see the footnote">2024-25 actual</span>';
+const nsOf = (r, t) => r.ns ? (r.ns[t] || 0) : r.estns ? r.amt * (r.estns[t] || 0) : 0;
+const nsActRows = d => d.nsact[st.fund].filter(r => st.def === 'crosswalk' || r.narrow);
+function nsCalc(d) {
+  if (d.nsact && d.enr_ccd) {   // actual spending (ODE) in place of an estimate on the budget
+    const rs = nsActRows(d), raw = {}, per = {};
+    for (const g of NSG) { raw[g.k] = rs.filter(r => r.t === g.k).reduce((a, r) => a + r.amt, 0); per[g.k] = raw[g.k] / d.enr_ccd; }
+    const amt = Object.values(raw).reduce((a, x) => a + x, 0), all = rs.reduce((a, r) => a + r.amt, 0);
+    return { v: null, act: true, raw, per, amt, tot: amt / d.enr_ccd, share: all ? amt / all : null, all, est: false };
+  }
+  const v = dolView(d);
+  if (!v || !d.enr || !v.split) return null;
+  const rs = dolRows(v, 'all'), raw = {}, per = {};
+  for (const g of NSG) { raw[g.k] = rs.reduce((a, r) => a + nsOf(r, g.k), 0); per[g.k] = raw[g.k] / d.enr; }
+  const amt = Object.values(raw).reduce((a, x) => a + x, 0), all = rs.reduce((a, r) => a + r.amt, 0);
+  return { v, raw, per, amt, tot: amt / d.enr, share: all ? amt / all : null, est: v.split === 'est' };
+}
+function nsLines(d, v, t) {   // [{code, name, fund, obj, amt, page, est}] behind a cell, largest first
+  const out = [];
+  if (d.nsact) {
+    for (const r of nsActRows(d)) if ((t === 'all' && r.t !== 'staff') || r.t === t)
+      out.push({ r: { code: r.fn, name: (D.fnames[r.fn] || '').trim(), fund: '', page: '' }, t: r.t, obj: r.obj, amt: r.amt });
+    return out.filter(x => x.amt).sort((a, b) => b.amt - a.amt);
+  }
+  for (const r of dolRows(v, 'all')) {
+    const ts = t === 'all' ? NSG.map(g => g.k) : [t];
+    for (const k of ts) {
+      if (r.objs) for (const [o, a] of Object.entries(r.objs[k] || {})) out.push({ r, t: k, obj: o, amt: a });
+      else if (r.estns && r.estns[k]) out.push({ r, t: k, obj: null, amt: r.amt * r.estns[k], est: r.estns[k] });
+    }
+  }
+  return out.filter(x => x.amt).sort((a, b) => b.amt - a.amt);
+}
+const lineLab = x => x.r.code + ' ' + x.r.name + (x.r.fund && !/general|all funds/i.test(x.r.fund) ? ' [' + x.r.fund + ']' : '') +
+  (x.obj ? ' / ' + x.obj + ' ' + objName(x.obj) : ' / ' + NSG.find(g => g.k === x.t).h + ' (estimated)');
+function nsTip(d, v, t) {
+  const ls = nsLines(d, v, t);
+  if (!ls.length) return 'Nothing budgeted in these lines. Click for detail.';
+  return ls.slice(0, 8).map(x => lineLab(x) + ': $' + f0(x.amt)).join('\n') + (ls.length > 8 ? '\n...and ' + (ls.length - 8) + ' more' : '') + '\nClick for the full detail and sources.';
+}
+function renderNs() {
+  const rows = D.districts.filter(d => d.state === 'OR').map(d => ({ d, c: nsCalc(d) })).filter(x => x.c);
+  sortBy(rows, nsSort, (x, k) => k === 'tot' ? x.c.tot : k === 'share' ? x.c.share : k === 'amt' ? x.c.amt : x.c.per[k]);
+  let h = '<thead><tr><th data-nk="name" title="Sort by district">District' + arrow(nsSort, 'name') + '</th>' +
+    NSG.map(g => '<th data-nk="' + g.k + '" title="' + esc(g.def + ' Per student (click to sort).') + '">' + esc(g.h) + ' ($/student)' + arrow(nsSort, g.k) + '</th>').join('') +
+    '<th data-nk="tot" title="All non-staff dollars in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">Non-staff total ($/student)' + arrow(nsSort, 'tot') + '</th>' +
+    '<th data-nk="share" title="Non-staff dollars as a share of all dollars in the same L&amp;M lines; click to sort">Share of L&amp;M dollars' + arrow(nsSort, 'share') + '</th>' +
+    '<th data-nk="amt" title="Non-staff dollars in these lines, in total; click to sort">Non-staff dollars' + arrow(nsSort, 'amt') + '</th></tr></thead><tbody>';
+  for (const { d, c } of rows)
+    h += '<tr class="' + (d.cluster ? 'cl' : '') + '"><th><a href="#" class="dist" data-s="' + d.slug + '">' + esc(d.name) + '</a>' + (c.act ? actTag : estTag(c) + yearTag(c)) + '</th>' +
+      NSG.map(g => '<td><a class="ns" data-s="' + d.slug + '" data-t="' + g.k + '" title="' + esc(nsTip(d, c.v, g.k)) + '">' + usd(c.per[g.k]) + '</a></td>').join('') +
+      '<td><a class="ns" data-s="' + d.slug + '" data-t="all" title="' + esc(nsTip(d, c.v, 'all')) + '">' + usd(c.tot) + '</a></td><td>' + pct(c.share) + '</td><td>' + usd(c.amt) + '</td></tr>';
+  const sr = rows.filter(x => !x.c.est && !x.c.act);
+  for (const [lab, fn] of [['Average', 'avg'], ['Median', 'med']])
+    h += '<tr class="stat"><th>' + lab + ' (' + sr.length + ' districts' + (sr.length < rows.length ? ', budgets only, not the ' + [rows.some(x => x.c.est) && 'estimates', rows.some(x => x.c.act) && '2024-25 actuals'].filter(Boolean).join(' or ') : '') + ')</th>' +
+      NSG.map(g => '<td>' + usd(stats(sr.map(x => x.c.per[g.k]))[fn]) + '</td>').join('') +
+      '<td>' + usd(stats(sr.map(x => x.c.tot))[fn]) + '</td><td>' + pct(stats(sr.map(x => x.c.share))[fn]) + '</td><td>' + usd(stats(sr.map(x => x.c.amt))[fn]) + '</td></tr>';
+  document.getElementById('nstab').innerHTML = h + '</tbody>';
+  const ests = rows.filter(x => x.c.est).map(x => x.d.name), acts = rows.filter(x => x.c.act).map(x => x.d.name);
+  document.getElementById('nsfoot').innerHTML = (acts.length ? '<p>' + actTag + ' ' + esc(acts.join(', ')) + ': the budget book prints spending by function ' +
+    'and by object only in separate tables, so this row is the latest actual spending instead: ODE’s 2024-25 year-end figures for the same ' +
+    'L&amp;M functions (' + (st.fund === 'gf' ? 'General Fund, fund 100' : 'all governmental funds, 100-499') + ', less grant indirect charges), ' +
+    'per 2024-25 student (NCES), whatever year is selected. It is left out of the average and median.</p>' : '') +
+    (ests.length ? '<p><span class="tag">est.</span> ' + esc(ests.join(', ')) + ': the book prints spending by ' +
+    'function and by object only in separate tables, so each function’s non-staff dollars are estimated from its 2024-25 actual General Fund ' +
+    'spending (ODE): the function’s budget times the share of that spending in each type. Estimates are left out of the average and median.</p>' : '');
+  const out = D.districts.filter(d => d.state === 'OR' && !dolView(d)).map(d => d.name);
+  const nosplit = D.districts.filter(d => d.state === 'OR' && !d.nsact && dolView(d) && !dolView(d).split).map(d => d.name);
+  document.getElementById('nsnote').textContent = YL(st.year) + ', ' + FUNDNAME[st.fund] + ', ' + DEFNAME[st.def] + '. ' +
+    (out.length ? 'Not in this view: ' + out.join(', ') + (st.fund === 'all' ? ' (no all-funds dollar table read)' : '') + '. ' : '') +
+    (nosplit.length ? 'No split by object for these funds (and no estimate outside the General Fund): ' + nosplit.join(', ') + '. ' : '') +
+    'Beaverton, Greater Albany, West Linn-Wilsonville, Redmond, Reynolds and Salem-Keizer print major objects only, so their detail stops at the type.';
+}
+function drillNs(slug, t) {
+  const d = D.districts.find(x => x.slug === slug), c = nsCalc(d), v = c.v, g = NSG.find(x => x.k === t);
+  if (c.act) return drillNsAct(d, c, t, g);
+  const ls = nsLines(d, v, t), tot = ls.reduce((a, x) => a + x.amt, 0);
+  const byFund = new Set(ls.map(x => x.r.fund)).size > 1;
+  let h = '<p class="note">' + esc(d.lea) + ', ' + esc(FUNDNAME[st.fund]) + ', ' + esc(DEFNAME[st.def]) + ', budget book ' + esc(YL(v.fy) + ' ' + v.version) +
+    (v.fy !== st.year ? ' (the book gives no ' + YL(st.year) + ' figure for this view)' : '') + '.</p>' +
+    '<div class="calc">' + (g ? esc(g.h) : 'Non-staff dollars') + ' per student = $' + f0(tot) + ' / ' + f0(d.enr) + ' students = <b>$' + f0(tot / d.enr) + '</b>' +
+    (t === 'all' && c.share != null ? '<br>Share of L&amp;M dollars = $' + f0(tot) + ' / $' + f0(c.amt / c.share) + ' = <b>' + pct(c.share) + '</b>' : '') + (c.est ? ' (estimated)' : '') + '</div>';
+  h += ls.length ? '<div class="tw"><table class="stack"><thead><tr><th>Function</th>' + (byFund ? '<th>Fund</th>' : '') + '<th>Object</th>' +
+    (c.est ? '<th>Function’s dollars</th><th>Estimated share</th>' : '') + '<th>Dollars</th><th>Per student</th><th>Book page</th></tr></thead><tbody>' +
+    ls.map(x => '<tr><td style="white-space:normal">' + x.r.code + ' ' + esc(x.r.name) + '</td>' + (byFund ? '<td style="white-space:normal">' + esc(x.r.fund) + '</td>' : '') +
+      '<td style="white-space:normal">' + (x.obj ? x.obj + ' ' + esc(objName(x.obj)) : esc(NSG.find(q => q.k === x.t).h)) + '</td>' +
+      (c.est ? '<td>$' + f0(x.r.amt) + '</td><td>' + pct(x.est) + '</td>' : '') +
+      '<td>$' + f0(x.amt) + '</td><td>' + usd(x.amt / d.enr) + '</td><td>' + x.r.page + '</td></tr>').join('') +
+    '<tr class="stat"><td>Total</td>' + (byFund ? '<td></td>' : '') + '<td></td>' + (c.est ? '<td></td><td></td>' : '') + '<td>$' + f0(tot) + '</td><td>' + usd(tot / d.enr) + '</td><td></td></tr></tbody></table></div>' +
+    '<p class="note">A negative line is a credit. Object names are Oregon’s chart of accounts (ODE’s object descriptions).</p>'
+    : '<p>Nothing budgeted in these lines.</p>';
+  const objp = v.obj_pages || [], link = p => v.url && !/drive\.google/.test(v.url) ? '<a href="' + esc(v.url) + '#page=' + p + '" target="_blank" rel="noopener">' + p + '</a>' : p;
+  h += '<h3>Original sources</h3><ul class="src"><li>Budget book: ' + (v.url ? '<a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(d.lea + ', ' + v.doc) + '</a>' : esc(v.doc)) +
+    ' (' + esc(v.found || d.found) + '). Expenditure-by-function table pages: ' + v.pages.map(link).join(', ') + '.</li>' +
+    (!c.est && objp.length ? '<li>Detail by function and object: pages ' + objp.map(link).join(', ') + '. Read by <span class="f">tools/fetch_or_budget_objects.py</span> ' +
+      '(<span class="f">tools/or_objects/' + esc(d.slug) + '.py</span>) into <span class="f">data/derived/or_budget_objects.csv</span>; each function’s objects add up to its total.</li>' : '') +
+    (c.est ? '<li>Estimate: ODE, <a href="' + esc(D.ode_url) + '" target="_blank" rel="noopener">' + esc(D.ode_file) + '</a>, the district’s General Fund (fund 100) spending by function and object.</li>' : '') +
+    '<li>Enrollment for ' + YL(st.year) + ': ' + esc(d.enr_src[st.year].label) + ' (<a href="' + esc(d.enr_src[st.year].url) + '" target="_blank" rel="noopener">source</a>).</li></ul>';
+  openDlg(d.lea + ': ' + (g ? g.h : 'non-staff L&M dollars') + ', ' + YL(v.fy), h);
+}
+
+function drillNsAct(d, c, t, g) {   // a row from actual spending (ODE)
+  const ls = nsLines(d, null, t), tot = ls.reduce((a, x) => a + x.amt, 0), n = d.enr_ccd;
+  let h = '<p class="note">' + esc(d.lea) + ', ' + esc(DEFNAME[st.def]) + ', ' + (st.fund === 'gf' ? 'General Fund (fund 100)' : 'all governmental funds (100-499)') +
+    ': <b>2024-25 actual spending</b> (ODE), shown whatever year is selected, because the district’s budget book prints spending by function and by object only ' +
+    'in separate tables. Grant indirect charges (object 690) are left out.</p>' +
+    '<div class="calc">' + (g ? esc(g.h) : 'Non-staff dollars') + ' per student = $' + f0(tot) + ' / ' + f0(n) + ' students (2024-25, NCES) = <b>$' + f0(tot / n) + '</b>' +
+    (t === 'all' && c.share != null ? '<br>Share of L&amp;M dollars = $' + f0(tot) + ' / $' + f0(c.all) + ' (all objects in these functions) = <b>' + pct(c.share) + '</b>' : '') + '</div>';
+  h += ls.length ? '<div class="tw"><table class="stack"><thead><tr><th>Function</th><th>Object</th><th>Dollars</th><th>Per student</th></tr></thead><tbody>' +
+    ls.map(x => '<tr><td style="white-space:normal">' + x.r.code + ' ' + esc(x.r.name) + '</td><td style="white-space:normal">' + x.obj + ' ' + esc(objName(x.obj)) + '</td>' +
+      '<td>$' + f0(x.amt) + '</td><td>' + usd(x.amt / n) + '</td></tr>').join('') +
+    '<tr class="stat"><td>Total</td><td></td><td>$' + f0(tot) + '</td><td>' + usd(tot / n) + '</td></tr></tbody></table></div>' +
+    '<p class="note">A negative line is a credit. Object names are ODE’s object descriptions.</p>' : '<p>Nothing spent in these lines.</p>';
+  h += '<h3>Original sources</h3><ul class="src"><li>ODE, <a href="' + esc(D.ode_url) + '" target="_blank" rel="noopener">' + esc(D.ode_file) +
+    '</a> (Detailed District Revenue and Expenditure data), read by <span class="f">tools/fetch_state_finance_or.py</span>.</li>' +
+    '<li>Enrollment: NCES Common Core of Data, 2024-25 (<a href="' + esc(d.enr_url) + '" target="_blank" rel="noopener">source</a>).</li>' +
+    '<li>Function categories: <span class="f">data/ers/function_crosswalk_OR.csv</span>.</li></ul>';
+  openDlg(d.lea + ': ' + (g ? g.h : 'non-staff L&M dollars') + ', 2024-25 actual', h);
+}
+
 // ---------- L&M cost breakdown (ODE 2024-25 actual) ----------
 const OGS = [
   { k: 'adm', h: 'Administrator salaries (113)', def: 'Object 113 Administrators: salaries of staff on administrator contracts (superintendent, deputies, directors, principals and the like).' },
@@ -1369,16 +1564,69 @@ function renderCost() {
   sortBy(rows, costSort, (x, k) => k === 'tot' ? x.c.tot : k === 'pers%' ? x.c.persPct : x.c.per[k]);
   let h = '<thead><tr><th data-ck="name" title="Sort by district">District' + arrow(costSort, 'name') + '</th>' +
     OGS.map(g => '<th data-ck="' + g.k + '" title="' + esc(g.def + ' (click to sort)') + '">' + esc(g.h) + arrow(costSort, g.k) + '</th>').join('') +
-    '<th data-ck="tot" title="All spending in the L&amp;M functions selected above, per student (2024-25 NCES enrollment); click to sort">Total per student' + arrow(costSort, 'tot') + '</th>' +
-    '<th data-ck="pers%" title="PERS (object 210) divided by all salaries (100 series) in these functions: the effective pension contribution rate; click to sort">PERS as % of salaries' + arrow(costSort, 'pers%') + '</th></tr></thead><tbody>';
+    '<th data-ck="tot" title="All spending in the L&amp;M functions selected above, per student (2024-25 NCES enrollment); click to sort">Total per student' + arrow(costSort, 'tot') + '</th></tr></thead><tbody>';
   for (const { d, c } of rows)
     h += '<tr class="' + (d.cluster ? 'cl' : '') + '"><th><a href="#" class="dist" data-s="' + d.slug + '">' + esc(d.name) + '</a></th>' +
       OGS.map(g => '<td><a class="cost" data-s="' + d.slug + '" data-o="' + g.k + '" title="' + esc(costTip(d, g.k)) + '">' + usd(c.per[g.k]) + '</a></td>').join('') +
-      '<td><a class="cost" data-s="' + d.slug + '" data-o="all" title="' + esc(costTip(d, 'all')) + '">' + usd(c.tot) + '</a></td><td>' + (c.persPct == null ? '&ndash;' : (100 * c.persPct).toFixed(1) + '%') + '</td></tr>';
+      '<td><a class="cost" data-s="' + d.slug + '" data-o="all" title="' + esc(costTip(d, 'all')) + '">' + usd(c.tot) + '</a></td></tr>';
   for (const [lab, fn] of [['Average', 'avg'], ['Median', 'med']])
     h += '<tr class="stat"><th>' + lab + ' (' + rows.length + ' districts)</th>' + OGS.map(g => '<td>' + usd(stats(rows.map(x => x.c.per[g.k]))[fn]) + '</td>').join('') +
-      '<td>' + usd(stats(rows.map(x => x.c.tot))[fn]) + '</td><td>' + (100 * stats(rows.map(x => x.c.persPct))[fn]).toFixed(1) + '%</td></tr>';
+      '<td>' + usd(stats(rows.map(x => x.c.tot))[fn]) + '</td></tr>';
   document.getElementById('costtab').innerHTML = h + '</tbody>';
+}
+
+// ---------- PERS as a share of salaries (ODE 2024-25 actual) ----------
+const PG = [
+  { k: 'lm', h: 'L&M functions', def: 'The L&M functions selected above.', f: r => r.cat === 'lm' && (st.def === 'crosswalk' || r.narrow) },
+  { k: 'school', h: 'School-based functions', def: 'Every function the crosswalk counts as school-based.', f: r => r.cat === 'school' },
+  { k: 'all', h: 'All functions', def: 'The whole district, every function.', f: r => true },
+];
+const persSort = { k: 'lm', dir: -1 };
+function persCalc(d) {
+  if (!d.pers) return null;
+  const o = {};
+  for (const g of PG) {
+    const rs = d.pers.rows.filter(g.f), sal = rs.reduce((a, r) => a + r.sal, 0), pers = rs.reduce((a, r) => a + r.pers, 0);
+    o[g.k] = { sal, pers, pct: sal > 0 ? pers / sal : null };
+  }
+  o.diff = o.lm.pct != null && o.school.pct != null ? o.lm.pct - o.school.pct : null;
+  return o;
+}
+const pp = x => x == null ? '&ndash;' : (100 * x).toFixed(1) + '%';
+const pts = x => x == null ? '&ndash;' : (x > 0 ? '+' : x < 0 ? '&minus;' : '') + Math.abs(100 * x).toFixed(1);
+function renderPers() {
+  const rows = D.districts.filter(d => d.state === 'OR' && d.pers).map(d => ({ d, c: persCalc(d) }));
+  sortBy(rows, persSort, (x, k) => k === 'diff' ? x.c.diff : x.c[k].pct);
+  let h = '<thead><tr><th data-pk="name" title="Sort by district">District' + arrow(persSort, 'name') + '</th>' +
+    PG.map(g => '<th data-pk="' + g.k + '" title="' + esc(g.def + ' PERS (210) / salaries (100-199); click to sort') + '">' + esc(g.h) + arrow(persSort, g.k) + '</th>').join('') +
+    '<th data-pk="diff" title="L&amp;M minus school-based, in percentage points; click to sort">L&amp;M minus school-based (points)' + arrow(persSort, 'diff') + '</th></tr></thead><tbody>';
+  for (const { d, c } of rows)
+    h += '<tr class="' + (d.cluster ? 'cl' : '') + '"><th><a href="#" class="dist" data-s="' + d.slug + '">' + esc(d.name) + '</a></th>' +
+      PG.map(g => '<td>' + (c[g.k].pct == null ? '&ndash;' : '<a class="pers" data-s="' + d.slug + '" data-g="' + g.k + '" title="' +
+        esc('PERS $' + f0(c[g.k].pers) + ' / salaries $' + f0(c[g.k].sal) + '\nClick for the functions behind it.') + '">' + pp(c[g.k].pct) + '</a>') + '</td>').join('') +
+      '<td>' + pts(c.diff) + '</td></tr>';
+  for (const [lab, fn] of [['Average', 'avg'], ['Median', 'med']])
+    h += '<tr class="stat"><th>' + lab + ' (' + rows.length + ' districts)</th>' + PG.map(g => '<td>' + pp(stats(rows.map(x => x.c[g.k].pct))[fn]) + '</td>').join('') +
+      '<td>' + pts(stats(rows.map(x => x.c.diff))[fn]) + '</td></tr>';
+  document.getElementById('perstab').innerHTML = h + '</tbody>';
+  document.getElementById('persfoot').innerHTML = '<p class="note">PPS is low in every column because it pays much of its pension cost as debt service ' +
+    'on pension bonds, through a separate debt service fund (its PERS UAL Debt Service Fund), not as PERS charged to functions. Its rates are not ' +
+    'comparable with the other districts\u2019; compare PPS\u2019s columns with each other.</p>';
+}
+function drillPers(slug, gk) {
+  const d = D.districts.find(x => x.slug === slug), g = PG.find(x => x.k === gk), c = persCalc(d)[gk];
+  const rs = d.pers.rows.filter(g.f).sort((a, b) => b.sal - a.sal);
+  let h = '<p class="note">' + esc(d.lea) + ', ' + esc(g.h) + (gk === 'lm' ? ' (' + esc(DEFNAME[st.def]) + ')' : '') +
+    ', ODE 2024-25 actual spending, all governmental funds (100-499).</p>' +
+    '<div class="calc">PERS as a share of salaries = $' + f0(c.pers) + ' (object 210) / $' + f0(c.sal) + ' (objects 100-199) = <b>' + pp(c.pct) + '</b></div>';
+  h += '<div class="tw"><table class="stack"><thead><tr><th>Function</th><th>Salaries</th><th>PERS</th><th>PERS / salaries</th></tr></thead><tbody>' +
+    rs.map(r => '<tr><td style="white-space:normal">' + r.fn + ' ' + esc((D.fnames[r.fn] || '').trim()) + '</td><td>$' + f0(r.sal) + '</td><td>$' + f0(r.pers) +
+      '</td><td>' + (r.sal > 0 ? pp(r.pers / r.sal) : '&ndash;') + '</td></tr>').join('') +
+    '<tr class="stat"><td>Total</td><td>$' + f0(c.sal) + '</td><td>$' + f0(c.pers) + '</td><td>' + pp(c.pct) + '</td></tr></tbody></table></div>';
+  h += '<h3>Original sources</h3><ul class="src"><li>ODE, <a href="' + esc(D.ode_url) + '" target="_blank" rel="noopener">' + esc(D.ode_file) +
+    '</a> (Detailed District Revenue and Expenditure data), read by <span class="f">tools/fetch_state_finance_or.py</span>.</li>' +
+    '<li>Function categories: <span class="f">data/ers/function_crosswalk_OR.csv</span>.</li></ul>';
+  openDlg(d.lea + ': PERS as a share of salaries, ' + g.h, h);
 }
 function drillCost(slug, ok) {
   const d = D.districts.find(x => x.slug === slug), rs = costRows(d).filter(r => ok === 'all' || r.og === ok);
@@ -1400,7 +1648,7 @@ function drillCost(slug, ok) {
   openDlg(d.lea + ': ' + (g ? g.h : 'L&M costs'), h);
 }
 
-function render() { applyYear(); syncScen(); renderCluster(); renderAll(); renderFn(); renderDol(); renderCost(); renderCharts(); }
+function render() { applyYear(); syncScen(); renderCluster(); renderAll(); renderFn(); renderDol(); renderNs(); renderCost(); renderPers(); renderCharts(); }
 document.getElementById('yearseg').innerHTML = D.years.map(y => '<button data-v="' + y + '"' + (y === st.year ? ' class="on"' : '') + '>' + YL(y) + '</button>').join('');
 for (const [id, key] of [['defseg', 'def'], ['fundseg', 'fund'], ['yearseg', 'year']])
   document.getElementById(id).addEventListener('click', e => {
@@ -1416,12 +1664,20 @@ document.addEventListener('click', e => {
   if (fth && fth.dataset.fk) { const k = fth.dataset.fk; fnSort.dir = fnSort.k === k ? -fnSort.dir : (k === 'name' ? 1 : -1); fnSort.k = k; renderFn(); return; }
   const dth = e.target.closest('#doltab thead th');
   if (dth && dth.dataset.dk) { const k = dth.dataset.dk; dolSort.dir = dolSort.k === k ? -dolSort.dir : (k === 'name' ? 1 : -1); dolSort.k = k; renderDol(); return; }
+  const nth = e.target.closest('#nstab thead th');
+  if (nth && nth.dataset.nk) { const k = nth.dataset.nk; nsSort.dir = nsSort.k === k ? -nsSort.dir : (k === 'name' ? 1 : -1); nsSort.k = k; renderNs(); return; }
+  const na = e.target.closest('a.ns');
+  if (na) { e.preventDefault(); drillNs(na.dataset.s, na.dataset.t); return; }
   const an = e.target.closest('a.ast');
   if (an) { e.preventDefault(); drillNote(an.dataset.s); return; }
   const da = e.target.closest('a.dol');
   if (da) { e.preventDefault(); drillDol(da.dataset.s, da.dataset.g); return; }
   const cth = e.target.closest('#costtab thead th');
   if (cth && cth.dataset.ck) { const k = cth.dataset.ck; costSort.dir = costSort.k === k ? -costSort.dir : (k === 'name' ? 1 : -1); costSort.k = k; renderCost(); return; }
+  const pth = e.target.closest('#perstab thead th');
+  if (pth && pth.dataset.pk) { const k = pth.dataset.pk; persSort.dir = persSort.k === k ? -persSort.dir : (k === 'name' ? 1 : -1); persSort.k = k; renderPers(); return; }
+  const pa = e.target.closest('a.pers');
+  if (pa) { e.preventDefault(); drillPers(pa.dataset.s, pa.dataset.g); return; }
   const fa = e.target.closest('a.fn');
   if (fa) { e.preventDefault(); drillFn(fa.dataset.s, fa.dataset.g); return; }
   const ca = e.target.closest('a.cost');

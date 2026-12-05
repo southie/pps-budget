@@ -11,12 +11,14 @@ Adopted, 2026-27).
 - all funds: the sum over every fund's pages (General, Grant, Student Body & Special Purpose, Equipment Replacement,
   Scholarship, Long-Term Planning, Nutrition Services, Debt Service, Capital Projects, Insurance Reserve, Workers'
   Compensation).
-og: 'sal' (0100), 'ben' (0200), 'oth' (0300-0700).
+og by major object (_og.py: 0100 sal ... 0600 oth); `object` the major object.
 
     python -I tools/or_objects/beaverton.py     (prints the check against data/derived/or_budget_dollars.csv)
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _og import og_of as og_digit, OGS as OG6, MAJOR as OGMAJOR
 import pandas as pd
 import pymupdf
 from common import DERIVED
@@ -24,7 +26,6 @@ from fetch_or_budget_fte import DIR, ROOT, lines_of, category
 from fetch_or_budget_dollars import DDOCS, header, targets, values
 
 SLUG = 'beaverton'
-OG = {'1': 'sal', '2': 'ben'}
 TITLE = r'BUDGET ESTIMATES - EXPENDITURES BY OBJECT'
 FUND = re.compile(r'^(\d{3}) - (.*FUND)$')
 
@@ -61,11 +62,11 @@ def read_doc(file, dcols, cat):
                 if mt:
                     totals[(fund, code, ver, yr)] = totals.get((fund, code, ver, yr), 0.0) + v
                     continue
-                og = OG.get(m.group(2), 'oth')
+                og = og_digit(m.group(2))
                 for scope, flabel in (('all funds', 'ALL FUNDS'),) + ((('general fund', 'GENERAL FUND'),) if fund == '100' else ()):
                     k = (scope, flabel, ver, yr, code, og)
                     r = rec.setdefault(k, dict(slug=SLUG, document=file, page=i + 1, scope=scope, fund=flabel, fiscal_year=yr,
-                                               version=ver, function_code=code, og=og, amount=0.0))
+                                               version=ver, function_code=code, og=og, object=m.group(2) + '00', amount=0.0))
                     r['amount'] += v
                 totals.setdefault(('obj', fund, code, ver, yr), 0.0)
                 totals[('obj', fund, code, ver, yr)] += v

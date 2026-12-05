@@ -2,23 +2,24 @@
 
 Walks the same documents as tools/fetch_or_budget_dollars.py (its DDOCS entries for a slug, mode 'blocks', dagg
 'first') with the same column and block logic, and inside each function's block sums the object-group lines into
-'sal' (100 series), 'ben' (200 series) and 'oth' (300-700). The function's own total is found as that tool finds it
+the object groups of _og.py (sal, ben, svc, sup, cap, oth); `object` is the group's major object ('300'). The function's own total is found as that tool finds it
 (the block's first "Total ..." line that is not an object group's subtotal), so each block also checks that its
 groups add up to its total. Only lines above the function total count (district-wide totals follow it).
 
-group(t) -> 'sal' | 'ben' | 'oth' | None says whether a line is an object-group line and which group.
+group(t) -> one of _og.OGS | None says whether a line is an object-group line and which group.
 """
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.dirname(HERE)
 sys.path.insert(0, TOOLS)
+sys.path.insert(0, HERE)
+from _og import OGS, MAJOR, og_of as og_digit
 import pandas as pd
 import pymupdf
 from common import DERIVED
 from fetch_or_budget_fte import DIR, ROOT, lines_of, category
 from fetch_or_budget_dollars import DDOCS, OBJ_TOTAL, header, targets, values
 
-OGS = ('sal', 'ben', 'oth')
 
 
 def crosswalk():
@@ -97,7 +98,7 @@ def read(slug, group):
                 for og in OGS:
                     recs.append(dict(slug=slug, document=doc['file'], page=page, scope=doc.get('scope', 'all funds'),
                                      fund=doc.get('fund', ''), fiscal_year=yr, version=ver, function_code=code, og=og,
-                                     amount=round(g[og], 2)))
+                                     object=MAJOR[og], amount=round(g[og], 2)))
     return recs, bad
 
 
@@ -128,4 +129,4 @@ def check(slug, recs, bad, tol=1000):
         for ver, h in g.groupby('version'):
             tot = h[list(OGS)].sum()
             print(f'  {doc} {yr} {ver} narrow L&M GF: ${tot.sum():,.0f}; salaries ${tot.sal:,.0f}, benefits ${tot.ben:,.0f}, '
-                  f'other ${tot.oth:,.0f}; sal+ben share {(tot.sal + tot.ben) / tot.sum():.1%}')
+                  f'other ${tot[["svc", "sup", "cap", "oth"]].sum():,.0f}; sal+ben share {(tot.sal + tot.ben) / tot.sum():.1%}')

@@ -6,14 +6,16 @@ Both books print one block per function (General Fund first, then each grant fun
   line after each group ("100 Salaries Regular", "200 Associated Payroll Costs", "300 Purchased Services", ...), and an
   "200 Fixed Costs" line in some blocks (an object line: usually empty, once budgeted). The object code sits after the actual-year columns.
 - adopted_2026_27.pdf: major-object lines only ("100 Salaries Regular", "200 Associated Payroll Costs", ...).
-Each object group is the sum of its object lines where the block has them, else its major-object line. og: 'sal'
-(100s), 'ben' (200s), 'oth' (300-700s). Funds as in fetch_or_budget_dollars.py: 'General Fund' until the book's gf_end
+Each object group is the sum of its object lines where the block has them, else its major-object line. og: by
+major object (_og.py); `object` the major object. Funds as in fetch_or_budget_dollars.py: 'General Fund' until the book's gf_end
 line, then 'other funds' (grant funds summed), scope 'all funds'.
 
     python -I tools/or_objects/reynolds.py     (prints the check against data/derived/or_budget_dollars.csv)
 """
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _og import og_of as og_digit, OGS as OG6, MAJOR as OGMAJOR
 import pandas as pd
 import pymupdf
 from common import DERIVED
@@ -21,7 +23,6 @@ from fetch_or_budget_fte import DIR, ROOT, lines_of, category
 from fetch_or_budget_dollars import DDOCS, header, targets, values
 
 SLUG = 'reynolds'
-OG = {'1': 'sal', '2': 'ben'}
 
 
 def lm_codes():
@@ -59,7 +60,7 @@ def read_doc(doc, cat):
                     for key, total in tot.items():
                         ver, yr = key
                         split = {og: (detail.get(key, {}).get(og) if og in detail.get(key, {}) else major.get(key, {}).get(og, 0.0))
-                                 for og in ('sal', 'ben', 'oth')}
+                                 for og in OG6}
                         for og in detail.get(key, {}):
                             if og in major.get(key, {}) and abs(detail[key][og] - major[key][og]) > 1:
                                 issues.append(f'{doc["file"]} p{i + 1} {code} {yr} {ver} {og}: object lines {detail[key][og]:,.0f} '
@@ -69,7 +70,7 @@ def read_doc(doc, cat):
                         for og, v in split.items():
                             k = (code, ver, yr, fund, og)
                             r = rec.setdefault(k, dict(slug=SLUG, document=doc['file'], page=i + 1, scope='all funds', fund=fund,
-                                                       fiscal_year=yr, version=ver, function_code=code, og=og, amount=0.0))
+                                                       fiscal_year=yr, version=ver, function_code=code, og=og, object=OGMAJOR[og], amount=0.0))
                             r['amount'] += v
                 detail, major = {}, {}
                 continue
@@ -78,7 +79,7 @@ def read_doc(doc, cat):
             if j is None:
                 continue
             obj = ws[j][4]
-            og = OG.get(obj[0], 'oth')
+            og = og_digit(obj)
             vals = values(ws[:j] + ws[j + 1:], head, tg, tol)
             # "200 Fixed Costs" is an object line budgeted at the 200 level itself (e.g. 2649's 2024-25 $9,300), not the
             # group's total ("200 Associated Payroll Costs")

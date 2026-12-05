@@ -30,6 +30,7 @@ SLUG = 'pps'
 FILE = 'proposed_2025_26_vol1_amended.pdf'
 SECTION = re.compile(r'^(Resources|Requirements) by (Function|Object) - (\d{3} - [^(]*)\(in thousands\)')
 OBJ_LINES = [('sal', r'^Subtotal - 100 - SALARIES'), ('ben', r'^Subtotal - 200 - ASSOCIATED PAYROLL'),
+             ('svc', r'^Subtotal - 300 - PURCHASED SERVICES'), ('sup', r'^Subtotal - 400 - SUPPLIES'),
              ('cont', r'^Subtotal - 581000 '), ('end', r'^Subtotal - 376520 '), ('total', r'^Total Requirements by Object')]
 
 
@@ -99,10 +100,13 @@ def read():
             if 'total' not in ob:
                 notes.append(f'{fund} {code} {yr}: no object total read'); continue
             sal, ben = ob.get('sal', 0.0), ob.get('ben', 0.0)
-            oth = ob['total'] - sal - ben - ob.get('cont', 0.0) - ob.get('end', 0.0)
-            for og, v in (('sal', sal), ('ben', ben), ('oth', oth)):
+            svc, sup = ob.get('svc', 0.0), ob.get('sup', 0.0)
+            oth = ob['total'] - sal - ben - svc - sup - ob.get('cont', 0.0) - ob.get('end', 0.0)   # "Other Objects": 500-700
+            for og, v in (('sal', sal), ('ben', ben), ('svc', svc), ('sup', sup), ('oth', oth)):
                 out.append(dict(slug=SLUG, document=FILE, page=f['page'], scope='all funds', fund=fund, fiscal_year=yr,
-                                version=ver, function_code=code, og=og, amount=v * doc.get('unit', 1)))
+                                version=ver, function_code=code, og=og,
+                                object={'sal': '100', 'ben': '200', 'svc': '300', 'sup': '400'}.get(og, '500-700'),
+                                amount=v * doc.get('unit', 1)))
     read.issues = notes
     return out
 
