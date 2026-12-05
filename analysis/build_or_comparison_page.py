@@ -1312,8 +1312,8 @@ function renderDol() {
     'L&amp;M salaries and benefits divided by the L&amp;M FTE the same book budgets in the same functions: the average cost of an L&amp;M position (it also picks up stipends, substitutes and temporary staff paid in these functions); click to sort' :
     'L&amp;M dollars divided by the L&amp;M FTE the same book budgets in the same functions. Salary and benefits for a central position run about $150,000-$350,000; a much higher figure means the functions also hold non-staff costs (district-wide insurance, legal, contracts, benefit pools); click to sort';
   let h = '<thead><tr><th data-dk="name" title="Sort by district">District' + arrow(dolSort, 'name') + '</th>' +
-    gs.map(g => '<th data-dk="' + g.k + '" title="' + esc(g.def + ' ' + (st.dol === 'staff' ? 'Salaries and benefits' : 'Dollars') + ' per student (click to sort).') + '">' + esc(g.h) + ' ($/student)' + arrow(dolSort, g.k) + '</th>').join('') +
-    '<th data-dk="tot" title="All ' + W + ' budgeted in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">L&amp;M ' + W + ' ($/student)' + arrow(dolSort, 'tot') + '</th>' +
+    gs.map(g => '<th data-dk="' + g.k + '" title="' + esc(g.def + ' ' + (st.dol === 'staff' ? 'Salaries and benefits' : 'Dollars') + ' per student (click to sort).') + '">' + esc(g.h) + arrow(dolSort, g.k) + '</th>').join('') +
+    '<th data-dk="tot" title="All ' + W + ' budgeted in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">L&amp;M ' + W + ' per student' + arrow(dolSort, 'tot') + '</th>' +
     '<th data-dk="share" title="L&amp;M ' + W + ' divided by the whole budget for functions 1000-4999 in the same table (all objects; debt service, transfers and contingency left out); click to sort">Share of budget' + arrow(dolSort, 'share') + '</th>' +
     '<th data-dk="perFte" title="' + perFteDef + '">' + (st.dol === 'staff' ? 'Salaries and benefits per L&amp;M FTE' : 'Dollars per L&amp;M FTE') + arrow(dolSort, 'perFte') + '</th></tr></thead><tbody>';
   const notes = [];
@@ -1452,8 +1452,8 @@ function renderNs() {
   const rows = D.districts.filter(d => d.state === 'OR').map(d => ({ d, c: nsCalc(d) })).filter(x => x.c);
   sortBy(rows, nsSort, (x, k) => k === 'tot' ? x.c.tot : k === 'share' ? x.c.share : k === 'amt' ? x.c.amt : x.c.per[k]);
   let h = '<thead><tr><th data-nk="name" title="Sort by district">District' + arrow(nsSort, 'name') + '</th>' +
-    NSG.map(g => '<th data-nk="' + g.k + '" title="' + esc(g.def + ' Per student (click to sort).') + '">' + esc(g.h) + ' ($/student)' + arrow(nsSort, g.k) + '</th>').join('') +
-    '<th data-nk="tot" title="All non-staff dollars in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">Non-staff total ($/student)' + arrow(nsSort, 'tot') + '</th>' +
+    NSG.map(g => '<th data-nk="' + g.k + '" title="' + esc(g.def + ' Per student (click to sort).') + '">' + esc(g.h) + arrow(nsSort, g.k) + '</th>').join('') +
+    '<th data-nk="tot" title="All non-staff dollars in the L&amp;M functions selected above, per student (the sum of the columns to the left); click to sort">Non-staff per student' + arrow(nsSort, 'tot') + '</th>' +
     '<th data-nk="share" title="Non-staff dollars as a share of all dollars in the same L&amp;M lines; click to sort">Share of L&amp;M dollars' + arrow(nsSort, 'share') + '</th>' +
     '<th data-nk="amt" title="Non-staff dollars in these lines, in total; click to sort">Non-staff dollars' + arrow(nsSort, 'amt') + '</th></tr></thead><tbody>';
   for (const { d, c } of rows)
