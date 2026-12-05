@@ -1,0 +1,77 @@
+state,function_code,function_name,ers_category,note
+CA,1000,Instruction,school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,1110,Special Education: Separate Classes,school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,1120,Special Education: Resource Specialist Instruction,school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,1130,Special Education: Supplemental Aids & Services in Regular Classrooms,school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,1180,Special Education:  Nonpublic Agencies/Schools (NPA/S),school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,1190,Special Education:  Other Specialized Instructional Services,school,"instruction, including special education classes, resource specialists and nonpublic schools"
+CA,2100,Instructional Supervision and Administration,shared_services,"instructional supervision and administration (curriculum, coaching; debatable as in Oregon 2210)"
+CA,2110,Instructional Supervision,shared_services,instructional supervision
+CA,2120,Instructional Research,shared_services,instructional research
+CA,2130,Curriculum Development,shared_services,curriculum development
+CA,2140,In-house Instructional Staff Development,shared_services,in-house instructional staff development
+CA,2150,Instructional Administration of Special Projects,lm,"instructional administration of special projects (categorical program directors; debatable, like Oregon 2190)"
+CA,2200,Administrative Unit (AU) of a Multidistrict SELPA,excluded,administrative unit of a multidistrict SELPA (regional special education administration)
+CA,2420,"Instructional Library, Media, and Technology",school,"instructional library, media and technology; other instructional resources; parent participation"
+CA,2490,Other Instructional Resources,school,"instructional library, media and technology; other instructional resources; parent participation"
+CA,2495,Parent Participation,school,"instructional library, media and technology; other instructional resources; parent participation"
+CA,2700,School Administration,school,school administration (principals and their offices)
+CA,3110,Guidance and Counseling Services,school,"pupil services: guidance, psychologists, attendance and social work, health, speech"
+CA,3120,Psychological Services,school,"pupil services: guidance, psychologists, attendance and social work, health, speech"
+CA,3130,Attendance and Social Work Services,school,"pupil services: guidance, psychologists, attendance and social work, health, speech"
+CA,3140,Health Services,school,"pupil services: guidance, psychologists, attendance and social work, health, speech"
+CA,3150,Speech Pathology and Audiology Services,school,"pupil services: guidance, psychologists, attendance and social work, health, speech"
+CA,3160,Pupil Testing Services,shared_services,pupil testing
+CA,3600,Pupil Transportation,operations,pupil transportation
+CA,3700,Food Services,operations,food services
+CA,3900,Other Pupil Services,school,other pupil services
+CA,4000,Ancillary Services,excluded,"ancillary services: co-curricular, athletics (ERS excludes extracurriculars)"
+CA,4100,School-Sponsored Co-curricular,excluded,"ancillary services: co-curricular, athletics (ERS excludes extracurriculars)"
+CA,4200,School-Sponsored Athletics,excluded,"ancillary services: co-curricular, athletics (ERS excludes extracurriculars)"
+CA,4900,Other Ancillary Services,excluded,"ancillary services: co-curricular, athletics (ERS excludes extracurriculars)"
+CA,5000,Community Services,excluded,community services
+CA,5100,Community Recreation,excluded,community services
+CA,5400,Civic Services,excluded,community services
+CA,5900,Other Community Services,excluded,community services
+CA,6000,Enterprise,excluded,enterprise
+CA,7100,Board and Superintendent,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7110,Board,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7120,Staff Relations and Negotiations,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7150,Superintendent,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7180,Public Information,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7190,External Financial Audit - Single Audit,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7191,External Financial Audit - Other,lm,"board and superintendent: board, staff relations and negotiations, superintendent, public information, audits"
+CA,7200,Other General Administration,lm,other general administration
+CA,7300,Fiscal Services,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7310,Budgeting,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7320,Accounts Receivable,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7330,Accounts Payable,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7340,Payroll,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7350,Financial Accounting,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7360,Project-Specific Accounting,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7370,Internal Auditing,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7380,Property Accounting,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7390,Other Fiscal Services,lm,"fiscal services: budgeting, receivables, payables, payroll, accounting, internal audit"
+CA,7400,Personnel/Human Resources Services,lm,"personnel/human resources, credentials"
+CA,7410,Staff Development,shared_services,staff development (non-instructional; debatable)
+CA,7430,Credentials,lm,"personnel/human resources, credentials"
+CA,7490,Other Personnel/Human Resources Services,lm,"personnel/human resources, credentials"
+CA,7500,Central Support,lm,"central support: planning, research and evaluation, purchasing, warehousing, printing"
+CA,7510,"Planning, Research, Development and Evaluation",lm,"central support: planning, research and evaluation, purchasing, warehousing, printing"
+CA,7530,Purchasing,lm,"central support: planning, research and evaluation, purchasing, warehousing, printing"
+CA,7540,Warehousing and Distribution,lm,"central support: planning, research and evaluation, purchasing, warehousing, printing"
+CA,7550,"Printing, Publishing and Duplicating",lm,"central support: planning, research and evaluation, purchasing, warehousing, printing"
+CA,7600,All Other General Administration,lm,all other general administration
+CA,7700,Centralized Data Processing,shared_services,centralized data processing (IT): ERS shared services
+CA,8100,Plant Maintenance and Operations,operations,plant maintenance and operations
+CA,8110,Maintenance,operations,plant maintenance and operations
+CA,8200,Operations,operations,operations
+CA,8300,Security,operations,security
+CA,8400,Other Plant Maintenance and Operations,operations,other plant
+CA,8500,Facilities Acquisition and Construction,excluded,facilities acquisition and construction
+CA,8700,Facilities Rents and Leases,excluded,facilities rents and leases
+CA,9100,Debt Service,excluded,debt service and transfers
+CA,9200,Transfers Between Agencies,excluded,debt service and transfers
+CA,9300,Interfund Transfers,excluded,debt service and transfers
+CA,AD,Adult education (by goal),excluded,adult education (by goal)
+CA,PK,"Pre-K, infants and child care (by goal)",excluded,"pre-K, infants and child care (by goal): ERS excludes pre-K"

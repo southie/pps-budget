@@ -1,0 +1,45 @@
+state,job_class,office_category,position_type,note
+MA,Superintendent of Schools,lm,exec_director,ERS: superintendent and direct reports and the next layer
+MA,Assistant/Associate/ Vice Superintendents,lm,exec_director,
+MA,Human Resources Director,lm,exec_director,assumed to report to the superintendent or a deputy
+MA,School Business Official,lm,exec_director,assumed to report to the superintendent or a deputy
+MA,Special Education Administrator,lm,exec_director,district special education director
+MA,Other District Wide Administrators,lm,coordinator_manager,includes principal supervisors where a district has them (ERS codes those separately)
+MA,Supervisor/Director/Coordinator: Arts,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: English,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: English Language Learner,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Foreign Language,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: History/Social Studies,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Library/Media,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Mathematics,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator of Assessment,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator of Curriculum,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator of Professional Development,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Reading,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Science,lm,coordinator_manager,
+MA,Supervisor/Director/Coordinator: Technology,lm,coordinator_manager,
+MA,Supervisor/Director of CVTE,lm,coordinator_manager,
+MA,Supervisor/Director of Guidance,lm,coordinator_manager,
+MA,Supervisor/Director of Pupil Personnel,lm,coordinator_manager,
+MA,School Nurse Leader,lm,coordinator_manager,
+MA,Administrative Clerks and Secretaries,lm,sec_clerk,
+MA,Administrative Aides,lm,sec_clerk,
+MA,Special Education Administrative Clerks and Secretaries,lm,sec_clerk,
+MA,Special Education Administrative Aides,lm,sec_clerk,
+MA,Other Administrative Support Personnel,lm,individual_contributor,analysts and other central support
+MA,Family Engagement Coordinator,lm,individual_contributor,at the district office only
+MA,Information Services & Technical Support,shared_services,individual_contributor,ERS: help desk and tech support are Shared Services
+MA,School Psychologist -- Non-Special Education,shared_services,,ERS places psychologists and therapists in Shared Services
+MA,School Psychologist -- Special Education,shared_services,,
+MA,Occupational Therapist,shared_services,,
+MA,Physical Therapist,shared_services,,
+MA,Speech Pathologist,shared_services,,
+MA,Audiologist,shared_services,,
+MA,Diagnostic and Evaluation Staff,shared_services,,
+MA,Physician,shared_services,,
+MA,Psychiatrist,shared_services,,
+MA,Health Aide - Non-Special Education,shared_services,,
+MA,Health Aide - Special Education/Special Assignments,shared_services,,
+MA,Long Term Substitute Teacher,excluded,,ERS excludes substitutes
+MA,School Resource Officer,excluded,,ERS excludes security
+MA,*,school_on_central,,"any other class at the district office: teachers, coaches, counselors, nurses, paraprofessionals and others serving schools"

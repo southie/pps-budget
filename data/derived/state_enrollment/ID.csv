@@ -1,0 +1,193 @@
+state,school_year,state_dist_code,district,leaid,k12_total,prek,charter_k12,k12_district_managed,source_url
+ID,2025-26,001,Boise Independent,1600360,21330,392,0,21330,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,002,Meridian District West Ada,1602100,37622,331,0,37622,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,003,Kuna Joint,1601770,5619,76,0,5619,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,011,Meadows Valley,1602060,118,20,0,118,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,013,Council,1600840,244,0,0,244,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,021,Marsh Valley Joint,1601950,921,27,0,921,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,025,Pocatello,1602640,11305,181,0,11305,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,033,Bear Lake County,1600240,1353,21,0,1353,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,041,St. Maries Joint,1603060,808,17,0,808,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,044,Plummer / Worley Joint,1600815,340,0,0,340,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,052,Snake River,1602970,3389,40,0,3389,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,055,Blackfoot,1600270,3746,55,0,3746,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,058,Aberdeen,1600030,584,9,0,584,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,059,Firth,1601080,758,15,0,758,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,060,Shelley Joint,1602910,2416,30,0,2416,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,061,Blaine County,1600300,2883,110,0,2883,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,071,Garden Valley,1601170,198,11,0,198,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,072,Basin,1600180,275,16,0,275,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,073,Horseshoe Bend,1601500,156,12,0,156,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,083,West Bonner County,1600001,962,8,0,962,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,084,Lake Pend Oreille,1600002,3759,32,0,3759,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,091,Idaho Falls,1601530,9622,117,0,9622,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,092,Swan Valley Elementary,1603120,38,7,0,38,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,093,Bonneville Joint,1600930,13377,112,0,13377,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,101,Boundary County,1600420,1667,27,0,1667,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,111,Butte County,1600490,371,6,0,371,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,121,Camas County,1600540,140,3,0,140,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,131,Nampa,1602340,12176,286,0,12176,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,132,Caldwell,1600510,4851,82,0,4851,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,133,Wilder,1603480,596,0,0,596,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,134,Middleton,1602130,4373,27,0,4373,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,135,Notus,1602460,284,37,0,284,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,136,Melba Joint,1602070,796,12,0,796,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,137,Parma,1602550,1001,0,0,1001,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,139,Vallivue,1600600,10523,178,0,10523,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,148,Grace Joint,1601290,511,8,0,511,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,149,North Gem,1602430,134,14,0,134,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,150,Soda Springs Joint,1603000,761,12,0,761,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,151,Cassia County Joint,1600660,5382,86,0,5382,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,161,Clark County Joint,1600750,100,0,0,100,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,171,Orofino Joint,1602520,1039,14,0,1039,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,181,Challis Joint,1600720,328,1,0,328,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,182,Mackay Joint,1601900,201,0,0,201,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,191,Prairie Elementary,1602730,7,0,0,7,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,192,Glenns Ferry Joint,1601230,317,14,0,317,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,193,Mountain Home,1602250,3503,47,0,3503,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,201,Preston Joint,1600960,2268,28,0,2268,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,202,West Side Joint,1603420,789,36,0,789,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,215,Fremont County Joint,1601110,2056,50,0,2056,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,221,Emmett Independent,1601020,2405,68,0,2405,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,231,Gooding Joint,1601260,1171,21,0,1171,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,232,Wendell,1603360,1102,24,0,1102,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,233,Hagerman Joint,1601380,345,1,0,345,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,234,Bliss Joint,1600330,110,0,0,110,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,242,Cottonwood Joint,1600810,408,3,0,408,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,243,Salmon River Joint,1600138,147,20,0,147,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,244,Mountain View,1600139,1013,6,0,1013,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,251,Jefferson County Joint,1601570,6358,99,0,6358,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,252,Ririe Joint,1602790,697,10,0,697,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,253,West Jefferson,1603400,581,42,0,581,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,261,Jerome Joint,1601590,3795,71,0,3795,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,262,Valley,1603270,464,4,0,464,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,271,Coeur d' Alene,1600780,9613,64,0,9613,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,272,Lakeland,1601800,4605,43,0,4605,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,273,Post Falls,1602670,5784,49,0,5784,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,274,Kootenai Joint,1601740,201,8,0,201,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,281,Moscow,1602220,2083,21,0,2083,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,282,Genesee Joint,1601200,273,10,0,273,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,283,Kendrick Joint,1601680,250,2,0,250,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,285,Potlatch,1602700,436,3,0,436,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,287,Troy,1600009,319,4,0,319,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,288,Whitepine Joint,1600010,208,1,0,208,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,291,Salmon,1602850,594,13,0,594,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,292,South Lemhi,1603030,91,0,0,91,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,302,Nezperce Joint,1602400,167,8,0,167,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,304,Kamiah Joint,1601620,468,5,0,468,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,305,Highland Joint,1601440,164,1,0,164,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,312,Shoshone Joint,1602940,496,4,0,496,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,314,Dietrich,1600900,154,0,0,154,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,316,Richfield,1602760,206,1,0,206,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,321,Madison,1601920,5556,117,0,5556,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,322,Sugar-Salem Joint,1603090,2221,32,0,2221,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,331,Minidoka County Joint,1602190,4047,63,0,4047,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,340,Lewiston Independent,1601860,4469,47,0,4469,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,341,Lapwai,1601830,438,23,0,438,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,342,Culdesac Joint,1600870,92,4,0,92,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,351,Oneida County,1602490,944,0,0,944,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,363,Marsing Joint,1601980,788,14,0,788,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,364,Pleasant Valley Elementary,,8,0,0,8,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,365,Bruneau-Grand View Joint,1600450,239,18,0,239,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,370,Homedale Joint,1601470,1224,50,0,1224,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,371,Payette Joint,1602580,1227,11,0,1227,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,372,New Plymouth,1602370,883,7,0,883,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,373,Fruitland,1601140,1500,45,0,1500,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,381,American Falls Joint,1600060,1430,40,0,1430,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,382,Rockland,1602820,155,0,0,155,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,383,Arbon Elementary,1600090,21,0,0,21,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,391,Kellogg,1601650,1080,11,0,1080,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,392,Mullan,1602280,76,10,0,76,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,393,Wallace,1603300,503,8,0,503,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,394,Avery,1600150,32,0,0,32,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,401,Teton County,1603180,1908,24,0,1908,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,411,Twin Falls,1603240,8680,94,0,8680,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,412,Buhl Joint,1600480,1192,10,0,1192,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,413,Filer,1601050,1460,9,0,1460,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,414,Kimberly,1601710,1997,32,0,1997,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,415,Hansen,1601410,293,18,0,293,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,416,Three Creek Joint Elementary,1603210,5,0,0,5,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,417,Castleford Joint,1600690,258,3,0,258,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,418,Murtaugh Joint,1602310,378,2,0,378,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,421,McCall-Donnelly Joint,1602030,1387,7,0,1387,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,422,Cascade,1600630,208,8,0,208,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,431,Weiser,1603330,1393,16,0,1393,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,432,Cambridge Joint,1600570,147,12,0,147,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,433,Midvale,1602160,122,13,0,122,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,451,Victory Charter,1600003,501,0,501,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,452,Idaho Virtual Academy,1600004,1996,0,1996,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,453,Idaho Virtual HS Richard McKenna,1600005,831,0,831,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,455,Compass Charter,1600007,1289,0,1289,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,456,Falcon Ridge Charter,1600008,274,0,274,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,457,Inspire Virtual Charter,1600011,1551,0,1551,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,458,Liberty Charter,1600012,492,0,492,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,460,The Academy,1600014,813,0,813,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,461,Taylor's Crossing Charter,1600015,364,0,364,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,462,Xavier Charter,1600140,675,0,675,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,463,Vision Charter,1600141,757,0,757,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,464,White Pine Charter,1600142,652,0,652,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,465,North Valley Charter,1600143,167,0,167,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,466,iSucceed Charter,1600144,1785,0,1785,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,468,Idaho Science and Tech,1600145,268,0,268,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,469,Idaho Virtual Ed Partners ICON,1600148,276,0,276,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,470,Kootenai Bridge,1600149,340,0,340,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,472,Palouse Prairie School,1600151,176,0,176,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,474,Monticello Montessori,1600154,202,0,202,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,475,Sage International Charter,1600156,1021,0,1021,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,477,Blackfoot Community Charter,1600153,461,0,461,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,478,Legacy Charter,1600158,308,0,308,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,479,Heritage Academy,1600159,247,0,247,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,480,North Idaho STEM Charter,1600160,535,0,535,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,481,Heritage Community Charter,1600161,527,0,527,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,482,American Heritage Charter,1600162,557,0,557,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,483,Chief Tahgee,1600163,106,0,106,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,487,Sandpoint Charter,1600165,241,0,241,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,488,Syringa Mountain Charter,1600166,117,0,117,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,489,Idaho College & Career,1600171,208,0,208,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,491,Coeur d' Alene Charter,1600173,595,0,595,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,492,ANSER Charter,1600195,598,0,598,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,493,North Star Charter,1600174,1143,0,1143,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,494,Pocatello Community,1600176,349,0,349,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,495,Forrester Academy  Alturas,1600175,568,0,568,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,496,Gem Prep - Pocatello,1600177,406,0,406,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,497,Pathways in Education,1600183,301,0,301,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,498,Gem Prep: Meridian,1600179,511,0,511,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,499,Future Public School,1600181,375,0,375,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,508,Hayden Canyon Charter School,1600184,413,0,413,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,511,Peace Valley Charter School,1600178,205,0,205,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,513,Project Impact STEM Acdmy,1600182,148,0,148,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,523,Elevate Academy,1600189,489,0,489,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,528,Forge International,1600190,520,0,520,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,531,Fern-Waters Public Charter,1600186,145,0,145,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,532,Treasure Valley Classical,1600188,619,0,619,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,534,Gem Prep - Online,1600172,414,0,414,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,536,Mountain Community School,1600193,47,0,47,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,540,Island Park Charter School,1600192,32,0,32,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,544,Mosaics Public School,1600191,518,0,518,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,549,Gem Prep Meridian North,1600196,481,0,481,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,550,Doral Academy of Idaho,1600197,310,0,310,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,553,Pinecrest Academy of Idaho,1600198,417,0,417,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,555,COSSA,1600152,94,0,0,94,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,559,Thomas Jefferson Charter,1600194,337,0,337,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,560,Alturas Preparatory Academy,1600199,488,0,488,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,562,Rise Charter,,276,0,276,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,566,Cardinal Academy,1600200,33,0,33,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,571,Gem Prep: Meridian South,1600201,489,0,489,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,574,Elevate Academy North,1600202,301,0,301,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,575,Elevate Academy Nampa,1600203,493,0,493,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,594,Gem Prep - Twin Falls,1603512,412,0,412,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,597,Kootenai Classical Academy,1603513,582,0,582,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,618,Pinecrest Academy of Lewiston,1603514,95,0,95,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,619,Promise Academy,1603515,34,0,34,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,633,Elevate Academy East,1603516,400,0,400,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,639,Idaho Novus Classical Academy,1603517,422,0,422,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,642,Pathways in Education - West Ada,1603518,206,0,206,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,645,Idaho Home Learning Academy,,7508,0,7508,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,647,Hollister Charter School,1603521,63,0,63,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,688,Lava Hot Springs Academy,,69,0,69,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,768,Meridian Technical,,217,0,217,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,785,Meridian Medical,,199,0,199,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,794,Payette River Tech,,859,0,859,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,795,Idaho Arts Charter,1600204,1421,0,1421,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,796,Gem Prep: Nampa,1600205,522,0,522,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx
+ID,2025-26,813,Moscow Charter,,175,0,175,0,https://www.sde.idaho.gov/wp-content/uploads/2025/12/Enrollment-by-District-and-Charter-School-by-Grade.xlsx

@@ -1,0 +1,329 @@
+state,school_year,state_dist_code,district,leaid,k12_total,prek,charter_k12,k12_district_managed,source_url
+WA,2025-26,01109,Washtucna School District,5309570,59.0,5.0,0,59.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,01122,Benge School District,5300450,0.0,0.0,0,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,01147,Othello School District,5306480,4442.0,158.0,0,4442.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,01158,Lind School District,5304410,155.0,9.0,0,155.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,01160,Ritzville School District,5307380,392.0,22.0,0,392.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,02250,Clarkston School District,5301320,2470.0,30.0,0,2470.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,02420,Asotin-Anatone School District,5300280,663.0,1.0,0,663.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03017,Kennewick School District,5303930,18257.0,350.0,0,18257.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03050,Paterson School District,5306630,141.0,1.0,0,141.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03052,Kiona-Benton City School District,5304020,1323.0,39.0,0,1323.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03053,Finley School District,5302910,871.0,9.0,0,871.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03116,Prosser School District,5306900,2484.0,10.0,0,2484.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,03400,Richland School District,5307320,13976.0,343.0,0,13976.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04019,Manson School District,5304740,602.0,14.0,0,602.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04069,Stehekin School District,5308430,12.0,0.0,0,12.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04127,Entiat School District,5302550,429.0,18.0,0,429.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04129,Lake Chelan School District,5301200,1233.0,46.0,0,1233.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04222,CASHMERE SCHOOL DISTRICT,5300960,1596.0,55.0,0,1596.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04228,Cascade School District,5300950,1208.0,31.0,0,1208.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04246,Wenatchee School District,5309660,6834.0,142.0,0,6834.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,04901,Pinnacles Prep Charter School,5300352,222.0,0.0,222,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05121,Port Angeles School District,5306820,3427.0,49.0,0,3427.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05313,Crescent School District,5301830,397.0,1.0,0,397.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05323,Sequim School District,5307830,2594.0,20.0,0,2594.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05401,Cape Flattery School District,5300840,482.0,9.0,0,482.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05402,Quillayute Valley School District,5307020,3965.0,51.0,0,3965.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,05903,Quileute Tribal School District,,120.0,0.0,0,120.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06037,Vancouver School District,5309270,21049.0,251.0,0,21049.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06098,Hockinson School District,5303570,2070.0,13.0,0,2070.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06101,La Center School District,5304170,1857.0,22.0,0,1857.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06103,Green Mountain School District,5303300,175.0,0.0,0,175.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06112,Washougal School District,5309540,2684.0,31.0,0,2684.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06114,Evergreen School District (Clark),5302700,20914.0,205.0,0,20914.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06117,Camas School District,5300810,7128.0,191.0,0,7128.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06119,Battle Ground School District,5300380,12947.0,162.0,0,12947.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06122,Ridgefield School District,5307350,4286.0,84.0,0,4286.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06801,ESD 112 acting as a school district,5300005,154.0,0.0,0,154.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,06901,Rooted School Washington,5310171,66.0,0.0,66,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,07002,Dayton School District,5302040,349.0,14.0,0,349.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,07035,Starbuck School District,5308400,698.0,7.0,0,698.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08122,Longview School District,5304470,6385.0,72.0,0,6385.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08130,Toutle Lake School District,5309030,682.0,8.0,0,682.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08401,Castle Rock School District,5300990,1384.0,43.0,0,1384.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08402,Kalama School District,5303810,1192.0,10.0,0,1192.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08404,Woodland School District,5310050,2363.0,39.0,0,2363.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,08458,Kelso School District,5300003,5029.0,106.0,0,5029.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09013,Orondo School District,5306390,110.0,21.0,0,110.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09075,Bridgeport School District,5300720,730.0,8.0,0,730.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09102,Palisades School District,5306510,28.0,0.0,0,28.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09206,Eastmont School District,5302310,5899.0,86.0,0,5899.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09207,Mansfield School District,5304710,105.0,3.0,0,105.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,09209,Waterville School District,5309600,291.0,0.0,0,291.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,10003,Keller School District,5303870,13.0,3.0,0,13.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,10050,Curlew School District,5301890,215.0,11.0,0,215.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,10065,Orient School District,5306360,47.0,0.0,0,47.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,10070,Inchelium School District,5300002,190.0,1.0,0,190.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,10309,Republic School District,5307260,508.0,20.0,0,508.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,11001,Pasco School District,5306570,18463.0,384.0,0,18463.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,11051,North Franklin School District,5305730,1993.0,47.0,0,1993.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,11056,Kahlotus School District,5303780,37.0,2.0,0,37.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,11801,ESD 123 acting as a school district,5300012,734.0,0.0,0,734.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,12110,Pomeroy School District,5306780,359.0,2.0,0,359.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13073,Wahluke School District,5309360,2256.0,124.0,0,2256.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13144,Quincy School District,5307080,3253.0,30.0,0,3253.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13146,Warden School District,5309510,915.0,31.0,0,915.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13151,Coulee-Hartline School District,5303440,165.0,15.0,0,165.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13156,Soap Lake School District,5308070,556.0,17.0,0,556.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13160,Royal School District,5307620,1727.0,21.0,0,1727.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13161,Moses Lake School District,5305220,8461.0,263.0,0,8461.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13165,Ephrata School District,5302610,2789.0,94.0,0,2789.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13167,Wilson Creek School District,5309900,117.0,0.0,0,117.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,13301,Grand Coulee Dam School District,5303130,623.0,11.0,0,623.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14005,Aberdeen School District,5300030,3064.0,116.0,0,3064.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14028,Hoquiam School District,5303660,1536.0,40.0,0,1536.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14064,North Beach School District No. 64,5305700,633.0,13.0,0,633.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14065,McCleary School District,5304890,310.0,28.0,0,310.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14066,Montesano School District,5305160,1363.0,57.0,0,1363.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14068,Elma School District,5302490,1602.0,23.0,0,1602.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14077,Taholah School District,5308730,195.0,3.0,0,195.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14097,Lake Quinault School District,5307050,204.0,18.0,0,204.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14099,Cosmopolis School District,5301710,164.0,0.0,0,164.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14104,Satsop School District,5307680,70.0,4.0,0,70.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14117,Wishkah Valley School District,5309990,177.0,0.0,0,177.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14172,Ocosta School District,5306090,542.0,22.0,0,542.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,14400,Oakville School District,5306000,336.0,17.0,0,336.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,15201,Oak Harbor School District,5305940,5516.0,117.0,0,5516.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,15204,Coupeville School District,5301800,994.0,10.0,0,994.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,15206,South Whidbey School District,5308190,1283.0,1.0,0,1283.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,16020,Queets-Clearwater School District,5301380,35.0,0.0,0,35.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,16046,Brinnon School District,5300750,74.0,0.0,0,74.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,16048,Quilcene School District,5306990,725.0,13.0,0,725.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,16049,Chimacum School District,5301290,697.0,18.0,0,697.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,16050,Port Townsend School District,5306840,1265.0,20.0,0,1265.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17001,Seattle School District No. 1,5307710,49722.0,1226.0,0,49722.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17210,Federal Way School District,5302820,21435.0,829.0,0,21435.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17216,Enumclaw School District,5300001,4457.0,108.0,0,4457.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17400,Mercer Island School District,5304980,3904.0,22.0,0,3904.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17401,Highline School District,5303540,17648.0,629.0,0,17648.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17402,Vashon Island School District,5309300,1381.0,29.0,0,1381.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17403,Renton School District,5307230,14363.0,487.0,0,14363.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17404,Skykomish School District,5307980,46.0,7.0,0,46.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17405,Bellevue School District,5300390,19997.0,667.0,0,19997.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17406,Tukwila School District,5308130,2666.0,146.0,0,2666.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17407,Riverview School District,5304560,2985.0,31.0,0,2985.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17408,Auburn School District,5300300,17407.0,601.0,0,17407.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17409,Tahoma School District,5308760,9058.0,181.0,0,9058.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17410,Snoqualmie Valley School District,5308040,7016.0,155.0,0,7016.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17411,Issaquah School District,5303750,18487.0,293.0,0,18487.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17412,Shoreline School District,5307920,9323.0,345.0,0,9323.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17414,Lake Washington School District,5304230,30236.0,420.0,0,30236.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17415,Kent School District,5303960,24975.0,408.0,0,24975.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17417,Northshore School District,5305910,22323.0,433.0,0,22323.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17902,Summit Public School: Sierra,5300334,169.0,0.0,169,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17903,Muckleshoot Indian Tribe,,463.0,0.0,0,463.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17905,Summit Public School: Atlas,5300343,623.0,0.0,623,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17908,Rainier Prep Charter School District,5300335,362.0,0.0,362,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17910,Rainier Valley Leadership Academy,5300342,113.0,0.0,113,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17911,Impact | Puget Sound Elementary,5300345,528.0,0.0,528,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17916,Impact | Salish Sea Elementary,5300348,443.0,0.0,443,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17917,Why Not You Academy,5300349,75.0,0.0,75,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17919,Impact | Black River Elementary,5310172,274.0,0.0,274,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17937,Lake Washington Institute of Technology,5300313,898.0,0.0,0,898.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,17941,Renton Technical College,5300325,410.0,0.0,0,410.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18100,Bremerton School District,5300660,4284.0,130.0,0,4284.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18303,Bainbridge Island School District,5300330,3410.0,48.0,0,3410.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18400,North Kitsap School District,5305760,5281.0,101.0,0,5281.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18401,Central Kitsap School District,5301080,11076.0,115.0,0,11076.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18402,South Kitsap School District,5308160,9275.0,129.0,0,9275.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18901,Catalyst Public Schools,5300347,520.0,0.0,520,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,18902,Suquamish Tribal Education Department,5300328,81.0,0.0,0,81.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19007,Damman School District,5301950,45.0,0.0,0,45.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19028,Easton School District,5302340,80.0,4.0,0,80.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19400,Thorp School District,5308850,261.0,9.0,0,261.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19401,Ellensburg School District,5302460,3368.0,47.0,0,3368.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19403,Kittitas School District,5304050,566.0,1.0,0,566.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,19404,Cle Elum-Roslyn School District,5301350,985.0,23.0,0,985.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20094,Wishram School District,5310020,79.0,1.0,0,79.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20203,Bickleton School District,5300510,86.0,0.0,0,86.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20215,Centerville School District,5301050,94.0,0.0,0,94.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20400,Trout Lake School District,5309060,206.0,0.0,0,206.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20401,Glenwood School District,5303030,33.0,12.0,0,33.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20402,Klickitat School District,5304080,75.0,0.0,0,75.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20403,Roosevelt School District,5307530,24.0,0.0,0,24.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20404,Goldendale School District,5303090,3164.0,8.0,0,3164.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20405,White Salmon Valley School District,5309810,1055.0,0.0,0,1055.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,20406,Lyle School District,5304590,187.0,11.0,0,187.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21014,Napavine School District,5305490,851.0,10.0,0,851.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21036,Evaline School District,5302640,66.0,0.0,0,66.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21206,Mossyrock School District,5305250,605.0,6.0,0,605.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21214,Morton School District,5305190,422.0,16.0,0,422.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21226,Adna School District,5300060,643.0,4.0,0,643.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21232,Winlock School District,5309930,774.0,39.0,0,774.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21234,Boistfort School District,5300630,357.0,7.0,0,357.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21237,Toledo School District,5308910,908.0,12.0,0,908.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21300,Onalaska School District,5306240,810.0,23.0,0,810.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21301,Pe Ell School District,5306660,283.0,2.0,0,283.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21302,Chehalis School District,5301170,3087.0,57.0,0,3087.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21303,White Pass School District,5309750,358.0,21.0,0,358.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,21401,Centralia School District,5301140,3256.0,50.0,0,3256.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22008,Sprague School District,5308280,55.0,7.0,0,55.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22009,Reardan-Edwall School District,5307210,757.0,16.0,0,757.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22017,Almira School District,5300090,131.0,6.0,0,131.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22073,Creston School District,5301860,88.0,0.0,0,88.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22105,Odessa School District,5306120,202.0,0.0,0,202.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22200,Wilbur School District,5309840,245.0,0.0,0,245.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22204,Harrington School District,5303360,107.0,7.0,0,107.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,22207,Davenport School District,5302010,696.0,15.0,0,696.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23042,Southside School District,5308220,213.0,0.0,0,213.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23054,Grapeview School District,5303240,229.0,0.0,0,229.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23309,Shelton School District,5307900,4299.0,131.0,0,4299.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23311,Mary M Knight School District,5304800,808.0,7.0,0,808.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23402,Pioneer School District,5306750,745.0,15.0,0,745.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23403,North Mason School District,5305790,2248.0,27.0,0,2248.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,23404,Hood Canal School District,5303600,327.0,6.0,0,327.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24014,Nespelem School District,5305550,184.0,10.0,0,184.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24019,Omak School District,5306220,5901.0,92.0,0,5901.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24105,Okanogan School District,5306150,939.0,14.0,0,939.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24111,Brewster School District,5300690,977.0,17.0,0,977.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24122,Pateros School District,5306600,233.0,0.0,0,233.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24350,Methow Valley School District,5305020,753.0,21.0,0,753.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24404,Tonasket School District,5308940,1044.0,29.0,0,1044.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24410,Oroville School District,5306420,515.0,24.0,0,515.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,24915,Paschal Sherman Indian School,,171.0,0.0,0,171.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25101,Ocean Beach School District,5306060,891.0,0.0,0,891.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25116,Raymond School District,5307140,452.0,4.0,0,452.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25118,South Bend School District,5308100,2009.0,59.0,0,2009.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25155,Naselle-Grays River Valley School District,5305520,313.0,0.0,0,313.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25160,Willapa Valley School District,5309870,365.0,36.0,0,365.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,25200,North River School District,5305820,50.0,0.0,0,50.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,26056,Newport School District,5305610,1161.0,17.0,0,1161.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,26059,Cusick School District,5301920,411.0,1.0,0,411.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,26070,Selkirk School District,5307800,244.0,1.0,0,244.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27001,Steilacoom Hist. School District,5308460,3052.0,28.0,0,3052.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27003,Puyallup School District,5306960,22934.0,306.0,0,22934.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27010,Tacoma School District,5308700,27793.0,794.0,0,27793.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27019,Carbonado School District,5300870,168.0,10.0,0,168.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27083,University Place School District,5309180,5657.0,106.0,0,5657.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27320,Sumner-Bonney Lake School District,5308610,10611.0,422.0,0,10611.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27343,Dieringer School District,5302130,1429.0,39.0,0,1429.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27344,Orting School District,5306450,2812.0,53.0,0,2812.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27400,Clover Park School District,5301410,12027.0,750.0,0,12027.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27401,Peninsula School District,5306690,9009.0,134.0,0,9009.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27402,Franklin Pierce School District,5302940,6951.0,307.0,0,6951.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27403,Bethel School District,5300480,20725.0,347.0,0,20725.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27404,Eatonville School District,5302370,2002.0,15.0,0,2002.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27416,White River School District,5309780,4366.0,140.0,0,4366.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27417,Fife School District,5302880,3900.0,86.0,0,3900.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27901,Chief Leschi Schools,,682.0,61.0,0,682.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,27902,Impact | Commencement Bay Elementary,5300354,264.0,0.0,264,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,28010,Shaw Island School District,5307860,0.0,0.0,0,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,28137,Orcas Island School District,5306300,806.0,13.0,0,806.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,28144,Lopez Island School District,5304530,199.0,6.0,0,199.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,28149,San Juan Island School District,5307650,827.0,12.0,0,827.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29011,Concrete School District,5301660,508.0,1.0,0,508.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29100,Burlington-Edison School District,5300780,3132.0,37.0,0,3132.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29101,Sedro-Woolley School District,5307740,4548.0,60.0,0,4548.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29103,Anacortes School District,5300150,2599.0,42.0,0,2599.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29311,La Conner School District,5304110,485.0,13.0,0,485.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29317,Conway School District,5301680,414.0,20.0,0,414.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29320,Mount Vernon School District,5305400,6262.0,74.0,0,6262.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,29801,ESD 189 acting as a school district,5300008,238.0,0.0,0,238.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,30002,Skamania School District,5307950,123.0,0.0,0,123.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,30029,Mount Pleasant School District,5305340,72.0,0.0,0,72.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,30031,Mill A School District,5305040,58.0,0.0,0,58.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,30303,Stevenson-Carson School District,5308520,682.0,6.0,0,682.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31002,Everett School District,5302670,20309.0,468.0,0,20309.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31004,Lake Stevens School District,5304200,10014.0,269.0,0,10014.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31006,Mukilteo School District,5305430,14516.0,365.0,0,14516.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31015,Edmonds School District,5302400,20266.0,604.0,0,20266.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31016,Arlington School District,5300240,5569.0,120.0,0,5569.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31025,Marysville School District,5304860,9305.0,363.0,0,9305.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31063,Index Elementary School District 63,5303720,28.0,0.0,0,28.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31103,Monroe School District,5305130,5883.0,83.0,0,5883.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31201,Snohomish School District,5308020,9845.0,167.0,0,9845.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31306,Lakewood School District,5304260,2770.0,85.0,0,2770.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31311,Sultan School District,5308550,2140.0,35.0,0,2140.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31330,Darrington School District,5301980,443.0,23.0,0,443.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31332,Granite Falls School District,5303210,2222.0,95.0,0,2222.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,31401,Stanwood-Camano School District,5308340,4934.0,53.0,0,4934.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32081,Spokane School District,5308250,28944.0,780.0,0,28944.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32123,Orchard Prairie School District,5306330,89.0,0.0,0,89.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32312,Great Northern School District,5303270,37.0,0.0,0,37.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32325,Nine Mile Falls School District,5305640,1444.0,22.0,0,1444.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32326,Medical Lake School District,5304950,1738.0,60.0,0,1738.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32354,Mead School District,5304920,10470.0,137.0,0,10470.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32356,Central Valley School District,5301110,14491.0,541.0,0,14491.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32358,Freeman School District,5302970,885.0,5.0,0,885.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32360,Cheney School District,5301230,5541.0,213.0,0,5541.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32361,East Valley School District (Spokane),5302280,3393.0,167.0,0,3393.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32362,Liberty School District,5304380,609.0,1.0,0,609.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32363,West Valley School District (Spokane),5309690,3302.0,95.0,0,3302.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32414,Deer Park School District,5302070,2715.0,78.0,0,2715.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32416,Riverside School District,5307440,1516.0,73.0,0,1516.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32801,ESD 101 acting as a school district,5300010,456.0,0.0,0,456.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32901,Spokane International Academy,5300337,868.0,0.0,868,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32903,Lumen Public School,5300350,25.0,0.0,25,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,32907,Innovation Spokane Schools,5300339,170.0,0.0,170,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33030,Onion Creek School District,5306270,52.0,11.0,0,52.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33036,Chewelah School District,5301260,767.0,0.0,0,767.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33049,Wellpinit School District #49,5309630,354.0,13.0,0,354.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33070,Valley School District,5309240,1037.0,56.0,0,1037.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33115,Colville School District,5301630,1732.0,18.0,0,1732.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33183,Loon Lake School District,5304500,284.0,12.0,0,284.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33202,Summit Valley School District,5308580,94.0,15.0,0,94.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33205,Evergreen School District (Stevens),5302730,29.0,0.0,0,29.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33206,Columbia (Stevens) School District,5301560,113.0,0.0,0,113.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33207,Mary Walker School District,5304830,485.0,18.0,0,485.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33211,Northport School District,5305880,272.0,12.0,0,272.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,33212,Kettle Falls School District,5303990,1111.0,23.0,0,1111.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34002,Yelm School District,5310140,5421.0,103.0,0,5421.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34003,North Thurston Public Schools,5305850,14797.0,357.0,0,14797.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34033,Tumwater School District,5309100,6138.0,55.0,0,6138.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34111,Olympia School District,5306180,9502.0,164.0,0,9502.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34307,Rainier School District,5307110,998.0,40.0,0,998.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34324,Griffin School District,5303330,544.0,4.0,0,544.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34401,Rochester School District,5307470,2133.0,28.0,0,2133.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34402,Tenino School District,5308820,1261.0,23.0,0,1261.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34801,ESD 113 acting as a school district,5300011,654.0,0.0,0,654.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34901,WA HE LUT Indian School Agency,,132.0,0.0,0,132.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34974,Office of the Governor (Sch for Blind),5300318,53.0,0.0,0,53.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34975,Washington Center for Deaf and Hard of Hearing Youth,5300015,120.0,10.0,0,120.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,34979,Washington Military Department,5300324,144.0,0.0,0,144.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,35200,Wahkiakum School District,5309330,401.0,1.0,0,401.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36101,Dixie School District,5302160,15.0,0.0,0,15.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36140,Walla Walla Public Schools,5309450,5257.0,130.0,0,5257.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36250,College Place School District,5301470,1549.0,31.0,0,1549.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36300,Touchet School District,5309000,237.0,0.0,0,237.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36400,Columbia (Walla Walla) School District,5301590,787.0,6.0,0,787.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36401,Waitsburg School District,5309390,273.0,30.0,0,273.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,36402,Prescott School District,5306870,241.0,0.0,0,241.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37501,Bellingham School District,5300420,11192.0,126.0,0,11192.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37502,Ferndale School District,5302850,4698.0,117.0,0,4698.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37503,Blaine School District,5300570,1986.0,24.0,0,1986.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37504,Lynden School District,5304620,3575.0,105.0,0,3575.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37505,Meridian School District,5305010,1943.0,14.0,0,1943.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37506,Nooksack Valley School District,5305670,1979.0,57.0,0,1979.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37507,Mount Baker School District,5305310,1515.0,22.0,0,1515.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37902,Intergenerational High School,5300351,110.0,0.0,110,0.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,37903,Lummi Tribal Agency,,416.0,0.0,0,416.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38126,LaCrosse School District,5304150,72.0,0.0,0,72.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38264,Lamont School District,5304290,26.0,0.0,0,26.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38265,Tekoa School District,5308790,194.0,7.0,0,194.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38267,Pullman School District,5306930,2715.0,52.0,0,2715.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38300,Colfax School District,5301440,536.0,5.0,0,536.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38301,Palouse School District,5306540,181.0,7.0,0,181.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38302,Garfield School District,5303000,134.0,13.0,0,134.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38304,Steptoe School District,5308490,31.0,17.0,0,31.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38306,Colton School District,5301500,166.0,4.0,0,166.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38308,Endicott School District,5302520,74.0,5.0,0,74.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38320,Rosalia School District,5307560,150.0,7.0,0,150.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38322,St. John School District,5308310,137.0,7.0,0,137.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,38324,Oakesdale School District,5305970,147.0,5.0,0,147.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39002,Union Gap School District,5309150,524.0,14.0,0,524.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39003,Naches Valley School District,5305460,1317.0,13.0,0,1317.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39007,Yakima School District,5310110,14872.0,308.0,0,14872.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39090,East Valley School District (Yakima),5305370,3364.0,27.0,0,3364.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39119,Selah School District,5307770,3643.0,119.0,0,3643.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39120,Mabton School District,5304650,694.0,3.0,0,694.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39200,Grandview School District,5303150,3522.0,23.0,0,3522.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39201,Sunnyside School District,5308670,5855.0,83.0,0,5855.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39202,Toppenish School District,5308970,3361.0,207.0,0,3361.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39203,Highland School District,5303510,1023.0,6.0,0,1023.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39204,Granger School District,5303180,1377.0,63.0,0,1377.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39205,Zillah School District,5310170,1329.0,4.0,0,1329.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39207,Wapato School District,5309480,3049.0,41.0,0,3049.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39208,West Valley School District (Yakima),5309720,5515.0,47.0,0,5515.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39209,Mount Adams School District,5305280,794.0,5.0,0,794.0,https://data.wa.gov/d/wvqy-yp3m
+WA,2025-26,39801,ESD 105 acting as a school district,5300013,176.0,0.0,0,176.0,https://data.wa.gov/d/wvqy-yp3m

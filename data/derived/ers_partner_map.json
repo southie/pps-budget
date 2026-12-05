@@ -1,0 +1,3293 @@
+{
+ "source": "ERS deck slide 2 (Fall 2026), vector dots georeferenced to Census 2023 state boundaries",
+ "fit_rms_points": 2.7,
+ "state_partners": {
+  "TX": "current",
+  "CA": "past",
+  "GA": "past",
+  "TN": "current",
+  "LA": "past",
+  "NY": "current",
+  "MD": "current",
+  "WA": "past",
+  "NE": "current",
+  "IN": "past",
+  "NC": "past",
+  "SC": "past",
+  "AL": "current",
+  "MI": "current",
+  "AZ": "past"
+ },
+ "dots": [
+  {
+   "kind": "current",
+   "lat": 45.119,
+   "lon": -122.599,
+   "slide_x": 147.1,
+   "slide_y": 187.3,
+   "nearest": {
+    "name": "Woodburn SD 103",
+    "state": "OR",
+    "km": 20.3
+   },
+   "candidates": [
+    {
+     "leaid": "4113530",
+     "name": "Woodburn SD 103",
+     "state": "OR",
+     "enrollment": 5272,
+     "km": 20.3
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 45.427,
+   "lon": -122.38,
+   "slide_x": 150.7,
+   "slide_y": 183.1,
+   "nearest": {
+    "name": "Gresham-Barlow SD 10J",
+    "state": "OR",
+    "km": 10.0
+   },
+   "candidates": [
+    {
+     "leaid": "4108830",
+     "name": "North Clackamas SD 12",
+     "state": "OR",
+     "enrollment": 16982,
+     "km": 18.5
+    },
+    {
+     "leaid": "4106000",
+     "name": "Gresham-Barlow SD 10J",
+     "state": "OR",
+     "enrollment": 11452,
+     "km": 10.0
+    },
+    {
+     "leaid": "4110520",
+     "name": "Reynolds SD 7",
+     "state": "OR",
+     "enrollment": 9762,
+     "km": 12.7
+    },
+    {
+     "leaid": "4103940",
+     "name": "David Douglas SD 40",
+     "state": "OR",
+     "enrollment": 8774,
+     "km": 17.5
+    },
+    {
+     "leaid": "4109330",
+     "name": "Oregon City SD 62",
+     "state": "OR",
+     "enrollment": 7247,
+     "km": 18.5
+    },
+    {
+     "leaid": "5300810",
+     "name": "Camas School District",
+     "state": "WA",
+     "enrollment": 7239,
+     "km": 18.8
+    },
+    {
+     "leaid": "4102800",
+     "name": "Centennial SD 28J",
+     "state": "OR",
+     "enrollment": 5451,
+     "km": 11.2
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 37.35,
+   "lon": -119.685,
+   "slide_x": 152.1,
+   "slide_y": 314.3,
+   "nearest": {
+    "name": "Madera Unified",
+    "state": "CA",
+    "km": 56.6
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 48.147,
+   "lon": -122.978,
+   "slide_x": 154.2,
+   "slide_y": 139.7,
+   "nearest": {
+    "name": "Oak Harbor School District",
+    "state": "WA",
+    "km": 29.0
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 33.713,
+   "lon": -117.831,
+   "slide_x": 162.5,
+   "slide_y": 374.4,
+   "nearest": {
+    "name": "Tustin Unified",
+    "state": "CA",
+    "km": 3.4
+   },
+   "candidates": [
+    {
+     "leaid": "0684500",
+     "name": "Irvine Unified",
+     "state": "CA",
+     "enrollment": 38028,
+     "km": 5.5
+    },
+    {
+     "leaid": "0614880",
+     "name": "Garden Grove Unified",
+     "state": "CA",
+     "enrollment": 37009,
+     "km": 13.3
+    },
+    {
+     "leaid": "0635310",
+     "name": "Santa Ana Unified",
+     "state": "CA",
+     "enrollment": 36036,
+     "km": 3.6
+    },
+    {
+     "leaid": "0602630",
+     "name": "Anaheim Union High",
+     "state": "CA",
+     "enrollment": 26120,
+     "km": 17.5
+    },
+    {
+     "leaid": "0628650",
+     "name": "Orange Unified",
+     "state": "CA",
+     "enrollment": 23823,
+     "km": 10.9
+    },
+    {
+     "leaid": "0630660",
+     "name": "Placentia-Yorba Linda Unified",
+     "state": "CA",
+     "enrollment": 22698,
+     "km": 17.5
+    },
+    {
+     "leaid": "0633860",
+     "name": "Saddleback Valley Unified",
+     "state": "CA",
+     "enrollment": 22691,
+     "km": 17.0
+    },
+    {
+     "leaid": "0640150",
+     "name": "Tustin Unified",
+     "state": "CA",
+     "enrollment": 21342,
+     "km": 3.4
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 39.432,
+   "lon": -105.514,
+   "slide_x": 332.6,
+   "slide_y": 304.2,
+   "nearest": {
+    "name": "Jefferson County School District No. R-1",
+    "state": "CO",
+    "km": 45.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 39.773,
+   "lon": -105.386,
+   "slide_x": 334.5,
+   "slide_y": 298.9,
+   "nearest": {
+    "name": "Jefferson County School District No. R-1",
+    "state": "CO",
+    "km": 19.4
+   },
+   "candidates": [
+    {
+     "leaid": "0804800",
+     "name": "Jefferson County School District No. R-1",
+     "state": "CO",
+     "enrollment": 73532,
+     "km": 19.4
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 39.474,
+   "lon": -105.24,
+   "slide_x": 336.0,
+   "slide_y": 303.8,
+   "nearest": {
+    "name": "Littleton School District No. 6 in the county of Arapahoe",
+    "state": "CO",
+    "km": 25.2
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 39.701,
+   "lon": -105.031,
+   "slide_x": 338.8,
+   "slide_y": 300.3,
+   "nearest": {
+    "name": "State Charter School Institute",
+    "state": "CO",
+    "km": 5.9
+   },
+   "candidates": [
+    {
+     "leaid": "0803360",
+     "name": "School District No. 1 in the county of Denver and State of C",
+     "state": "CO",
+     "enrollment": 90471,
+     "km": 6.3
+    },
+    {
+     "leaid": "0804800",
+     "name": "Jefferson County School District No. R-1",
+     "state": "CO",
+     "enrollment": 73532,
+     "km": 12.2
+    },
+    {
+     "leaid": "0802910",
+     "name": "Cherry Creek School District No. 5 in the county of Arapah",
+     "state": "CO",
+     "enrollment": 51980,
+     "km": 14.7
+    },
+    {
+     "leaid": "0802340",
+     "name": "Aurora Joint District No. 28 of the counties of Adams and A",
+     "state": "CO",
+     "enrollment": 38702,
+     "km": 19.4
+    },
+    {
+     "leaid": "0800020",
+     "name": "State Charter School Institute",
+     "state": "CO",
+     "enrollment": 19960,
+     "km": 5.9
+    },
+    {
+     "leaid": "0805310",
+     "name": "Littleton School District No. 6 in the county of Arapahoe",
+     "state": "CO",
+     "enrollment": 13109,
+     "km": 10.1
+    },
+    {
+     "leaid": "0807230",
+     "name": "Westminster Public Schools",
+     "state": "CO",
+     "enrollment": 7724,
+     "km": 13.5
+    },
+    {
+     "leaid": "0805550",
+     "name": "Mapleton School District No. 1 in the county of Adams & St",
+     "state": "CO",
+     "enrollment": 7095,
+     "km": 15.0
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 31.581,
+   "lon": -101.945,
+   "slide_x": 372.1,
+   "slide_y": 428.8,
+   "nearest": {
+    "name": "MIDLAND ISD",
+    "state": "TX",
+    "km": 48.0
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 33.681,
+   "lon": -101.377,
+   "slide_x": 381.1,
+   "slide_y": 396.4,
+   "nearest": {
+    "name": "LUBBOCK ISD",
+    "state": "TX",
+    "km": 45.6
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 31.964,
+   "lon": -99.893,
+   "slide_x": 400.5,
+   "slide_y": 423.2,
+   "nearest": {
+    "name": "WYLIE ISD",
+    "state": "TX",
+    "km": 46.9
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 29.033,
+   "lon": -98.119,
+   "slide_x": 424.5,
+   "slide_y": 468.2,
+   "nearest": {
+    "name": "SOUTHSIDE ISD",
+    "state": "TX",
+    "km": 41.4
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 28.576,
+   "lon": -98.1,
+   "slide_x": 424.7,
+   "slide_y": 475.2,
+   "nearest": {
+    "name": "SOUTHSIDE ISD",
+    "state": "TX",
+    "km": 82.4
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 32.389,
+   "lon": -96.516,
+   "slide_x": 446.6,
+   "slide_y": 415.9,
+   "nearest": {
+    "name": "ENNIS ISD",
+    "state": "TX",
+    "km": 12.7
+   },
+   "candidates": [
+    {
+     "leaid": "4818540",
+     "name": "ENNIS ISD",
+     "state": "TX",
+     "enrollment": 6646,
+     "km": 12.7
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 32.5,
+   "lon": -96.377,
+   "slide_x": 448.5,
+   "slide_y": 414.1,
+   "nearest": {
+    "name": "CRANDALL ISD",
+    "state": "TX",
+    "km": 15.7
+   },
+   "candidates": [
+    {
+     "leaid": "4815510",
+     "name": "CRANDALL ISD",
+     "state": "TX",
+     "enrollment": 6922,
+     "km": 15.7
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 29.598,
+   "lon": -95.249,
+   "slide_x": 465.2,
+   "slide_y": 458.4,
+   "nearest": {
+    "name": "PEARLAND ISD",
+    "state": "TX",
+    "km": 4.7
+   },
+   "candidates": [
+    {
+     "leaid": "4834320",
+     "name": "PASADENA ISD",
+     "state": "TX",
+     "enrollment": 46491,
+     "km": 10.1
+    },
+    {
+     "leaid": "4814280",
+     "name": "CLEAR CREEK ISD",
+     "state": "TX",
+     "enrollment": 39684,
+     "km": 18.7
+    },
+    {
+     "leaid": "4808090",
+     "name": "ALVIN ISD",
+     "state": "TX",
+     "enrollment": 30038,
+     "km": 19.8
+    },
+    {
+     "leaid": "4834440",
+     "name": "PEARLAND ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 4.7
+    },
+    {
+     "leaid": "4820250",
+     "name": "GALENA PARK ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 23.3
+    },
+    {
+     "leaid": "4800209",
+     "name": "YES PREP PUBLIC SCHOOLS INC",
+     "state": "TX",
+     "enrollment": 19573,
+     "km": 13.2
+    },
+    {
+     "leaid": "4817070",
+     "name": "DICKINSON ISD",
+     "state": "TX",
+     "enrollment": 12554,
+     "km": 24.1
+    },
+    {
+     "leaid": "4816530",
+     "name": "DEER PARK ISD",
+     "state": "TX",
+     "enrollment": 12165,
+     "km": 14.9
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 45.096,
+   "lon": -92.978,
+   "slide_x": 478.2,
+   "slide_y": 212.1,
+   "nearest": {
+    "name": "White Bear Lake School District",
+    "state": "MN",
+    "km": 4.5
+   },
+   "candidates": [
+    {
+     "leaid": "2733840",
+     "name": "Saint Paul Public Schools",
+     "state": "MN",
+     "enrollment": 33041,
+     "km": 21.5
+    },
+    {
+     "leaid": "2722950",
+     "name": "Mounds View Public School District",
+     "state": "MN",
+     "enrollment": 11934,
+     "km": 12.4
+    },
+    {
+     "leaid": "2723850",
+     "name": "North St. Paul-Maplewood Oakdale",
+     "state": "MN",
+     "enrollment": 10754,
+     "km": 8.9
+    },
+    {
+     "leaid": "2742360",
+     "name": "White Bear Lake School District",
+     "state": "MN",
+     "enrollment": 8571,
+     "km": 4.5
+    },
+    {
+     "leaid": "2738190",
+     "name": "Stillwater Area Public Schools",
+     "state": "MN",
+     "enrollment": 8455,
+     "km": 13.9
+    },
+    {
+     "leaid": "2732430",
+     "name": "ROSEVILLE PUBLIC SCHOOL DISTRICT",
+     "state": "MN",
+     "enrollment": 7256,
+     "km": 16.4
+    },
+    {
+     "leaid": "2708100",
+     "name": "Centennial Public School District",
+     "state": "MN",
+     "enrollment": 6851,
+     "km": 15.0
+    },
+    {
+     "leaid": "2733330",
+     "name": "SPRING LAKE PARK PUBLIC SCHOOLS",
+     "state": "MN",
+     "enrollment": 6113,
+     "km": 20.3
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 41.901,
+   "lon": -87.566,
+   "slide_x": 546.4,
+   "slide_y": 256.2,
+   "nearest": {
+    "name": "Chicago Public Schools Dist 299",
+    "state": "IL",
+    "km": 5.6
+   },
+   "candidates": [
+    {
+     "leaid": "1709930",
+     "name": "Chicago Public Schools Dist 299",
+     "state": "IL",
+     "enrollment": 324130,
+     "km": 5.6
+    },
+    {
+     "leaid": "1710200",
+     "name": "Cicero SD 99",
+     "state": "IL",
+     "enrollment": 8664,
+     "km": 16.5
+    },
+    {
+     "leaid": "1726880",
+     "name": "J S Morton HSD 201",
+     "state": "IL",
+     "enrollment": 7709,
+     "km": 17.7
+    },
+    {
+     "leaid": "1714460",
+     "name": "Evanston CCSD 65",
+     "state": "IL",
+     "enrollment": 6136,
+     "km": 19.9
+    },
+    {
+     "leaid": "1729250",
+     "name": "Oak Park ESD 97",
+     "state": "IL",
+     "enrollment": 5560,
+     "km": 18.0
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 39.814,
+   "lon": -85.916,
+   "slide_x": 571.2,
+   "slide_y": 286.5,
+   "nearest": {
+    "name": "MSD Lawrence Township",
+    "state": "IN",
+    "km": 8.5
+   },
+   "candidates": [
+    {
+     "leaid": "1810650",
+     "name": "Hamilton Southeastern Schools",
+     "state": "IN",
+     "enrollment": 21062,
+     "km": 20.2
+    },
+    {
+     "leaid": "1804770",
+     "name": "Indianapolis Public Schools",
+     "state": "IN",
+     "enrollment": 21055,
+     "km": 20.8
+    },
+    {
+     "leaid": "1805670",
+     "name": "MSD Lawrence Township",
+     "state": "IN",
+     "enrollment": 16747,
+     "km": 8.5
+    },
+    {
+     "leaid": "1808820",
+     "name": "Perry Township Schools",
+     "state": "IN",
+     "enrollment": 16243,
+     "km": 24.5
+    },
+    {
+     "leaid": "1801200",
+     "name": "Carmel Clay Schools",
+     "state": "IN",
+     "enrollment": 16145,
+     "km": 23.0
+    },
+    {
+     "leaid": "1812360",
+     "name": "MSD Warren Township",
+     "state": "IN",
+     "enrollment": 11915,
+     "km": 8.7
+    },
+    {
+     "leaid": "1803750",
+     "name": "Franklin Township Com Sch Corp",
+     "state": "IN",
+     "enrollment": 11413,
+     "km": 17.4
+    },
+    {
+     "leaid": "1812720",
+     "name": "MSD Washington Township",
+     "state": "IN",
+     "enrollment": 11391,
+     "km": 20.8
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 36.278,
+   "lon": -86.111,
+   "slide_x": 578.0,
+   "slide_y": 342.8,
+   "nearest": {
+    "name": "Wilson County",
+    "state": "TN",
+    "km": 17.8
+   },
+   "candidates": [
+    {
+     "leaid": "4704550",
+     "name": "Wilson County",
+     "state": "TN",
+     "enrollment": 20703,
+     "km": 17.8
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 38.193,
+   "lon": -85.278,
+   "slide_x": 583.4,
+   "slide_y": 311.0,
+   "nearest": {
+    "name": "Shelby County",
+    "state": "KY",
+    "km": 4.9
+   },
+   "candidates": [
+    {
+     "leaid": "2104530",
+     "name": "Oldham County",
+     "state": "KY",
+     "enrollment": 12038,
+     "km": 23.2
+    },
+    {
+     "leaid": "2105320",
+     "name": "Shelby County",
+     "state": "KY",
+     "enrollment": 6985,
+     "km": 4.9
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 35.281,
+   "lon": -84.797,
+   "slide_x": 597.4,
+   "slide_y": 355.9,
+   "nearest": {
+    "name": "Cleveland",
+    "state": "TN",
+    "km": 11.7
+   },
+   "candidates": [
+    {
+     "leaid": "4700330",
+     "name": "Bradley County",
+     "state": "TN",
+     "enrollment": 10202,
+     "km": 16.0
+    },
+    {
+     "leaid": "4700690",
+     "name": "Cleveland",
+     "state": "TN",
+     "enrollment": 5890,
+     "km": 11.7
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 42.621,
+   "lon": -82.303,
+   "slide_x": 604.7,
+   "slide_y": 234.5,
+   "nearest": {
+    "name": "Anchor Bay School District",
+    "state": "MI",
+    "km": 37.5
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 40.481,
+   "lon": -82.409,
+   "slide_x": 610.8,
+   "slide_y": 268.6,
+   "nearest": {
+    "name": "Newark City",
+    "state": "OH",
+    "km": 45.2
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 41.617,
+   "lon": -81.528,
+   "slide_x": 617.1,
+   "slide_y": 248.6,
+   "nearest": {
+    "name": "Willoughby-Eastlake City",
+    "state": "OH",
+    "km": 8.0
+   },
+   "candidates": [
+    {
+     "leaid": "3904378",
+     "name": "Cleveland Municipal",
+     "state": "OH",
+     "enrollment": 33143,
+     "km": 18.2
+    },
+    {
+     "leaid": "3904549",
+     "name": "Mentor Exempted Village",
+     "state": "OH",
+     "enrollment": 6896,
+     "km": 18.3
+    },
+    {
+     "leaid": "3904510",
+     "name": "Willoughby-Eastlake City",
+     "state": "OH",
+     "enrollment": 6861,
+     "km": 8.0
+    },
+    {
+     "leaid": "3904379",
+     "name": "Cleveland Heights-University Heights City",
+     "state": "OH",
+     "enrollment": 5019,
+     "km": 13.0
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 34.779,
+   "lon": -82.086,
+   "slide_x": 633.6,
+   "slide_y": 357.6,
+   "nearest": {
+    "name": "Spartanburg 06",
+    "state": "SC",
+    "km": 13.6
+   },
+   "candidates": [
+    {
+     "leaid": "4503630",
+     "name": "Spartanburg 06",
+     "state": "SC",
+     "enrollment": 11714,
+     "km": 13.6
+    },
+    {
+     "leaid": "4503600",
+     "name": "Spartanburg 05",
+     "state": "SC",
+     "enrollment": 11066,
+     "km": 17.4
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 36.053,
+   "lon": -79.709,
+   "slide_x": 659.2,
+   "slide_y": 331.5,
+   "nearest": {
+    "name": "Guilford County Schools",
+    "state": "NC",
+    "km": 8.2
+   },
+   "candidates": [
+    {
+     "leaid": "3701920",
+     "name": "Guilford County Schools",
+     "state": "NC",
+     "enrollment": 67620,
+     "km": 8.2
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 43.019,
+   "lon": -76.057,
+   "slide_x": 672.9,
+   "slide_y": 211.6,
+   "nearest": {
+    "name": "SYRACUSE CITY SCHOOL DISTRICT",
+    "state": "NY",
+    "km": 7.3
+   },
+   "candidates": [
+    {
+     "leaid": "3628590",
+     "name": "SYRACUSE CITY SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 18662,
+     "km": 7.3
+    },
+    {
+     "leaid": "3621210",
+     "name": "NORTH SYRACUSE CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7933,
+     "km": 13.7
+    },
+    {
+     "leaid": "3617520",
+     "name": "LIVERPOOL CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 6728,
+     "km": 19.3
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 33.624,
+   "lon": -79.044,
+   "slide_x": 676.7,
+   "slide_y": 367.5,
+   "nearest": {
+    "name": "Horry 01",
+    "state": "SC",
+    "km": 28.6
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 38.646,
+   "lon": -77.144,
+   "slide_x": 680.0,
+   "slide_y": 283.5,
+   "nearest": {
+    "name": "Charles County Public Schools",
+    "state": "MD",
+    "km": 20.2
+   },
+   "candidates": [
+    {
+     "leaid": "2400270",
+     "name": "Charles County Public Schools",
+     "state": "MD",
+     "enrollment": 28162,
+     "km": 20.2
+    },
+    {
+     "leaid": "5100120",
+     "name": "Alexandria City Public Schools",
+     "state": "VA",
+     "enrollment": 16575,
+     "km": 20.6
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 39.007,
+   "lon": -76.8,
+   "slide_x": 682.5,
+   "slide_y": 276.8,
+   "nearest": {
+    "name": "District of Columbia Public Schools",
+    "state": "DC",
+    "km": 21.0
+   },
+   "candidates": [
+    {
+     "leaid": "2400510",
+     "name": "Prince George's County Public Schools",
+     "state": "MD",
+     "enrollment": 132123,
+     "km": 21.6
+    },
+    {
+     "leaid": "2400060",
+     "name": "Anne Arundel County Public Schools",
+     "state": "MD",
+     "enrollment": 85029,
+     "km": 21.1
+    },
+    {
+     "leaid": "1100030",
+     "name": "District of Columbia Public Schools",
+     "state": "DC",
+     "enrollment": 52299,
+     "km": 21.0
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 27.196,
+   "lon": -80.199,
+   "slide_x": 683.4,
+   "slide_y": 469.3,
+   "nearest": {
+    "name": "MARTIN",
+    "state": "FL",
+    "km": 4.2
+   },
+   "candidates": [
+    {
+     "leaid": "1201290",
+     "name": "MARTIN",
+     "state": "FL",
+     "enrollment": 18323,
+     "km": 4.2
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 38.42,
+   "lon": -76.663,
+   "slide_x": 686.7,
+   "slide_y": 285.6,
+   "nearest": {
+    "name": "St. Mary's County Public Schools",
+    "state": "MD",
+    "km": 13.0
+   },
+   "candidates": [
+    {
+     "leaid": "2400600",
+     "name": "St. Mary's County Public Schools",
+     "state": "MD",
+     "enrollment": 16905,
+     "km": 13.0
+    },
+    {
+     "leaid": "2400150",
+     "name": "Calvert County Public Schools",
+     "state": "MD",
+     "enrollment": 14849,
+     "km": 16.7
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 39.31,
+   "lon": -76.158,
+   "slide_x": 688.7,
+   "slide_y": 270.1,
+   "nearest": {
+    "name": "Harford County Public Schools",
+    "state": "MD",
+    "km": 29.9
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 39.065,
+   "lon": -76.216,
+   "slide_x": 689.2,
+   "slide_y": 274.1,
+   "nearest": {
+    "name": "Queen Anne's County Public Schools",
+    "state": "MD",
+    "km": 12.9
+   },
+   "candidates": [
+    {
+     "leaid": "2400540",
+     "name": "Queen Anne's County Public Schools",
+     "state": "MD",
+     "enrollment": 7478,
+     "km": 12.9
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 36.235,
+   "lon": -75.886,
+   "slide_x": 705.7,
+   "slide_y": 317.2,
+   "nearest": {
+    "name": "Virginia Beach City Public Schools",
+    "state": "VA",
+    "km": 59.6
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 43.973,
+   "lon": -72.583,
+   "slide_x": 705.8,
+   "slide_y": 185.4,
+   "nearest": {
+    "name": "SARATOGA SPRINGS CITY SD",
+    "state": "NY",
+    "km": 140.0
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 40.877,
+   "lon": -73.351,
+   "slide_x": 713.5,
+   "slide_y": 236.3,
+   "nearest": {
+    "name": "COMMACK UNION FREE SCHOOL DISTRICT",
+    "state": "NY",
+    "km": 5.1
+   },
+   "candidates": [
+    {
+     "leaid": "3605280",
+     "name": "BRENTWOOD UNION FREE SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 18462,
+     "km": 13.7
+    },
+    {
+     "leaid": "3625350",
+     "name": "SACHEM CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 11697,
+     "km": 21.6
+    },
+    {
+     "leaid": "3619200",
+     "name": "MIDDLE COUNTRY CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 9545,
+     "km": 21.9
+    },
+    {
+     "leaid": "3606870",
+     "name": "CENTRAL ISLIP UNION FREE SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7981,
+     "km": 15.4
+    },
+    {
+     "leaid": "3609840",
+     "name": "EAST MEADOW UNION FREE SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7949,
+     "km": 23.6
+    },
+    {
+     "leaid": "3627060",
+     "name": "SMITHTOWN CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7540,
+     "km": 13.0
+    },
+    {
+     "leaid": "3613290",
+     "name": "HALF HOLLOW HILLS CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7302,
+     "km": 8.9
+    },
+    {
+     "leaid": "3617160",
+     "name": "LEVITTOWN UNION FREE SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 7163,
+     "km": 22.2
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 42.042,
+   "lon": -71.954,
+   "slide_x": 722.9,
+   "slide_y": 213.2,
+   "nearest": {
+    "name": "Worcester",
+    "state": "MA",
+    "km": 27.4
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 41.432,
+   "lon": -72.247,
+   "slide_x": 722.9,
+   "slide_y": 223.8,
+   "nearest": {
+    "name": "Glastonbury School District",
+    "state": "CT",
+    "km": 42.1
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 42.098,
+   "lon": -70.542,
+   "slide_x": 738.1,
+   "slide_y": 207.2,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 18.7
+   },
+   "candidates": [
+    {
+     "leaid": "2509720",
+     "name": "Plymouth",
+     "state": "MA",
+     "enrollment": 6956,
+     "km": 18.7
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 42.208,
+   "lon": -70.377,
+   "slide_x": 739.2,
+   "slide_y": 204.8,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 36.5
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 42.01,
+   "lon": -70.454,
+   "slide_x": 739.5,
+   "slide_y": 208.2,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 18.1
+   },
+   "candidates": [
+    {
+     "leaid": "2509720",
+     "name": "Plymouth",
+     "state": "MA",
+     "enrollment": 6956,
+     "km": 18.1
+    }
+   ]
+  },
+  {
+   "kind": "current",
+   "lat": 41.835,
+   "lon": -70.327,
+   "slide_x": 741.9,
+   "slide_y": 210.4,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 30.4
+   },
+   "candidates": []
+  },
+  {
+   "kind": "current",
+   "lat": 43.502,
+   "lon": -69.423,
+   "slide_x": 742.0,
+   "slide_y": 181.1,
+   "nearest": {
+    "name": "Portland Public Schools",
+    "state": "ME",
+    "km": 69.8
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 37.527,
+   "lon": -122.525,
+   "slide_x": 117.8,
+   "slide_y": 304.0,
+   "nearest": {
+    "name": "South San Francisco Unified",
+    "state": "CA",
+    "km": 16.0
+   },
+   "candidates": [
+    {
+     "leaid": "0634920",
+     "name": "San Mateo-Foster City",
+     "state": "CA",
+     "enrollment": 9926,
+     "km": 22.6
+    },
+    {
+     "leaid": "0634980",
+     "name": "San Mateo Union High",
+     "state": "CA",
+     "enrollment": 8775,
+     "km": 18.0
+    },
+    {
+     "leaid": "0637530",
+     "name": "South San Francisco Unified",
+     "state": "CA",
+     "enrollment": 7664,
+     "km": 16.0
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 37.599,
+   "lon": -122.003,
+   "slide_x": 124.5,
+   "slide_y": 304.4,
+   "nearest": {
+    "name": "New Haven Unified",
+    "state": "CA",
+    "km": 2.2
+   },
+   "candidates": [
+    {
+     "leaid": "0614400",
+     "name": "Fremont Unified",
+     "state": "CA",
+     "enrollment": 33134,
+     "km": 11.0
+    },
+    {
+     "leaid": "0635130",
+     "name": "San Ramon Valley Unified",
+     "state": "CA",
+     "enrollment": 28615,
+     "km": 23.8
+    },
+    {
+     "leaid": "0616740",
+     "name": "Hayward Unified",
+     "state": "CA",
+     "enrollment": 17377,
+     "km": 10.2
+    },
+    {
+     "leaid": "0600020",
+     "name": "Pleasanton Unified",
+     "state": "CA",
+     "enrollment": 13338,
+     "km": 13.7
+    },
+    {
+     "leaid": "0622110",
+     "name": "Livermore Valley Joint Unified",
+     "state": "CA",
+     "enrollment": 12968,
+     "km": 21.1
+    },
+    {
+     "leaid": "0600019",
+     "name": "Dublin Unified",
+     "state": "CA",
+     "enrollment": 12808,
+     "km": 14.6
+    },
+    {
+     "leaid": "0608370",
+     "name": "Chico Unified",
+     "state": "CA",
+     "enrollment": 12266,
+     "km": 11.4
+    },
+    {
+     "leaid": "0629610",
+     "name": "Palo Alto Unified",
+     "state": "CA",
+     "enrollment": 10209,
+     "km": 22.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 38.371,
+   "lon": -121.375,
+   "slide_x": 135.3,
+   "slide_y": 294.3,
+   "nearest": {
+    "name": "Elk Grove Unified",
+    "state": "CA",
+    "km": 4.6
+   },
+   "candidates": [
+    {
+     "leaid": "0612330",
+     "name": "Elk Grove Unified",
+     "state": "CA",
+     "enrollment": 63421,
+     "km": 4.6
+    },
+    {
+     "leaid": "0633840",
+     "name": "Sacramento City Unified",
+     "state": "CA",
+     "enrollment": 37913,
+     "km": 16.5
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 47.936,
+   "lon": -123.33,
+   "slide_x": 149.7,
+   "slide_y": 142.1,
+   "nearest": {
+    "name": "North Kitsap School District",
+    "state": "WA",
+    "km": 57.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 48.064,
+   "lon": -122.921,
+   "slide_x": 154.5,
+   "slide_y": 141.1,
+   "nearest": {
+    "name": "Oak Harbor School District",
+    "state": "WA",
+    "km": 32.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 33.864,
+   "lon": -117.903,
+   "slide_x": 162.1,
+   "slide_y": 371.9,
+   "nearest": {
+    "name": "Fullerton Elementary",
+    "state": "CA",
+    "km": 4.4
+   },
+   "candidates": [
+    {
+     "leaid": "0684500",
+     "name": "Irvine Unified",
+     "state": "CA",
+     "enrollment": 38028,
+     "km": 23.3
+    },
+    {
+     "leaid": "0614880",
+     "name": "Garden Grove Unified",
+     "state": "CA",
+     "enrollment": 37009,
+     "km": 10.5
+    },
+    {
+     "leaid": "0635310",
+     "name": "Santa Ana Unified",
+     "state": "CA",
+     "enrollment": 36036,
+     "km": 14.4
+    },
+    {
+     "leaid": "0602630",
+     "name": "Anaheim Union High",
+     "state": "CA",
+     "enrollment": 26120,
+     "km": 5.2
+    },
+    {
+     "leaid": "0608460",
+     "name": "Chino Valley Unified",
+     "state": "CA",
+     "enrollment": 25579,
+     "km": 24.3
+    },
+    {
+     "leaid": "0628650",
+     "name": "Orange Unified",
+     "state": "CA",
+     "enrollment": 23823,
+     "km": 9.2
+    },
+    {
+     "leaid": "0630660",
+     "name": "Placentia-Yorba Linda Unified",
+     "state": "CA",
+     "enrollment": 22698,
+     "km": 6.1
+    },
+    {
+     "leaid": "0611460",
+     "name": "Downey Unified",
+     "state": "CA",
+     "enrollment": 22462,
+     "km": 22.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 33.901,
+   "lon": -117.344,
+   "slide_x": 169.5,
+   "slide_y": 372.7,
+   "nearest": {
+    "name": "Riverside Unified",
+    "state": "CA",
+    "km": 8.6
+   },
+   "candidates": [
+    {
+     "leaid": "0609850",
+     "name": "Corona-Norco Unified",
+     "state": "CA",
+     "enrollment": 49487,
+     "km": 20.2
+    },
+    {
+     "leaid": "0634170",
+     "name": "San Bernardino City Unified",
+     "state": "CA",
+     "enrollment": 44192,
+     "km": 23.9
+    },
+    {
+     "leaid": "0633150",
+     "name": "Riverside Unified",
+     "state": "CA",
+     "enrollment": 38033,
+     "km": 8.6
+    },
+    {
+     "leaid": "0613920",
+     "name": "Fontana Unified",
+     "state": "CA",
+     "enrollment": 32794,
+     "km": 22.1
+    },
+    {
+     "leaid": "0625800",
+     "name": "Moreno Valley Unified",
+     "state": "CA",
+     "enrollment": 30926,
+     "km": 12.0
+    },
+    {
+     "leaid": "0600027",
+     "name": "Lake Elsinore Unified",
+     "state": "CA",
+     "enrollment": 20559,
+     "km": 24.3
+    },
+    {
+     "leaid": "0632070",
+     "name": "Redlands Unified",
+     "state": "CA",
+     "enrollment": 19310,
+     "km": 23.9
+    },
+    {
+     "leaid": "0691135",
+     "name": "Val Verde Unified",
+     "state": "CA",
+     "enrollment": 19080,
+     "km": 11.5
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 46.935,
+   "lon": -121.121,
+   "slide_x": 169.6,
+   "slide_y": 162.9,
+   "nearest": {
+    "name": "West Valley School District (Yakima)",
+    "state": "WA",
+    "km": 54.9
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 35.952,
+   "lon": -115.063,
+   "slide_x": 205.7,
+   "slide_y": 346.1,
+   "nearest": {
+    "name": "Clark County",
+    "state": "NV",
+    "km": 18.7
+   },
+   "candidates": [
+    {
+     "leaid": "3200060",
+     "name": "Clark County",
+     "state": "NV",
+     "enrollment": 306038,
+     "km": 18.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 33.14,
+   "lon": -111.43,
+   "slide_x": 245.6,
+   "slide_y": 395.8,
+   "nearest": {
+    "name": "Florence Unified School District (4437)",
+    "state": "AZ",
+    "km": 13.7
+   },
+   "candidates": [
+    {
+     "leaid": "0406810",
+     "name": "Queen Creek Unified District (4245)",
+     "state": "AZ",
+     "enrollment": 15065,
+     "km": 22.7
+    },
+    {
+     "leaid": "0402920",
+     "name": "Florence Unified School District (4437)",
+     "state": "AZ",
+     "enrollment": 8731,
+     "km": 13.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 35.02,
+   "lon": -106.587,
+   "slide_x": 313.5,
+   "slide_y": 372.7,
+   "nearest": {
+    "name": "ALBUQUERQUE",
+    "state": "NM",
+    "km": 9.3
+   },
+   "candidates": [
+    {
+     "leaid": "3500060",
+     "name": "ALBUQUERQUE",
+     "state": "NM",
+     "enrollment": 74792,
+     "km": 9.3
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 31.582,
+   "lon": -105.894,
+   "slide_x": 317.7,
+   "slide_y": 426.5,
+   "nearest": {
+    "name": "CLINT ISD",
+    "state": "TX",
+    "km": 29.8
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 35.546,
+   "lon": -106.159,
+   "slide_x": 319.8,
+   "slide_y": 364.8,
+   "nearest": {
+    "name": "SANTA FE",
+    "state": "NM",
+    "km": 23.2
+   },
+   "candidates": [
+    {
+     "leaid": "3502370",
+     "name": "SANTA FE",
+     "state": "NM",
+     "enrollment": 11299,
+     "km": 23.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.503,
+   "lon": -97.75,
+   "slide_x": 429.8,
+   "slide_y": 460.9,
+   "nearest": {
+    "name": "SEGUIN ISD",
+    "state": "TX",
+    "km": 20.9
+   },
+   "candidates": [
+    {
+     "leaid": "4839690",
+     "name": "SEGUIN ISD",
+     "state": "TX",
+     "enrollment": 7290,
+     "km": 20.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 27.05,
+   "lon": -97.531,
+   "slide_x": 432.7,
+   "slide_y": 498.3,
+   "nearest": {
+    "name": "FLOUR BLUFF ISD",
+    "state": "TX",
+    "km": 70.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 32.342,
+   "lon": -97.093,
+   "slide_x": 438.8,
+   "slide_y": 416.9,
+   "nearest": {
+    "name": "MIDLOTHIAN ISD",
+    "state": "TX",
+    "km": 17.4
+   },
+   "candidates": [
+    {
+     "leaid": "4830600",
+     "name": "MIDLOTHIAN ISD",
+     "state": "TX",
+     "enrollment": 11356,
+     "km": 17.4
+    },
+    {
+     "leaid": "4844730",
+     "name": "WAXAHACHIE ISD",
+     "state": "TX",
+     "enrollment": 11196,
+     "km": 23.4
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.861,
+   "lon": -97.114,
+   "slide_x": 438.8,
+   "slide_y": 455.2,
+   "nearest": {
+    "name": "BASTROP ISD",
+    "state": "TX",
+    "km": 34.1
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 32.324,
+   "lon": -96.409,
+   "slide_x": 448.1,
+   "slide_y": 416.9,
+   "nearest": {
+    "name": "ENNIS ISD",
+    "state": "TX",
+    "km": 20.7
+   },
+   "candidates": [
+    {
+     "leaid": "4818540",
+     "name": "ENNIS ISD",
+     "state": "TX",
+     "enrollment": 6646,
+     "km": 20.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 36.087,
+   "lon": -95.999,
+   "slide_x": 451.8,
+   "slide_y": 357.7,
+   "nearest": {
+    "name": "TULSA",
+    "state": "OK",
+    "km": 7.0
+   },
+   "candidates": [
+    {
+     "leaid": "4030240",
+     "name": "TULSA",
+     "state": "OK",
+     "enrollment": 33617,
+     "km": 7.0
+    },
+    {
+     "leaid": "4005490",
+     "name": "BROKEN ARROW",
+     "state": "OK",
+     "enrollment": 19882,
+     "km": 19.3
+    },
+    {
+     "leaid": "4030600",
+     "name": "UNION",
+     "state": "OK",
+     "enrollment": 14950,
+     "km": 10.6
+    },
+    {
+     "leaid": "4015720",
+     "name": "JENKS",
+     "state": "OK",
+     "enrollment": 12527,
+     "km": 7.4
+    },
+    {
+     "leaid": "4004500",
+     "name": "BIXBY",
+     "state": "OK",
+     "enrollment": 8374,
+     "km": 19.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.747,
+   "lon": -95.217,
+   "slide_x": 465.6,
+   "slide_y": 456.1,
+   "nearest": {
+    "name": "GALENA PARK ISD",
+    "state": "TX",
+    "km": 7.4
+   },
+   "candidates": [
+    {
+     "leaid": "4823640",
+     "name": "HOUSTON ISD",
+     "state": "TX",
+     "enrollment": 176727,
+     "km": 23.8
+    },
+    {
+     "leaid": "4834320",
+     "name": "PASADENA ISD",
+     "state": "TX",
+     "enrollment": 46491,
+     "km": 11.7
+    },
+    {
+     "leaid": "4821150",
+     "name": "GOOSE CREEK CISD",
+     "state": "TX",
+     "enrollment": 24032,
+     "km": 22.8
+    },
+    {
+     "leaid": "4820250",
+     "name": "GALENA PARK ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 7.4
+    },
+    {
+     "leaid": "4834440",
+     "name": "PEARLAND ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 20.5
+    },
+    {
+     "leaid": "4800209",
+     "name": "YES PREP PUBLIC SCHOOLS INC",
+     "state": "TX",
+     "enrollment": 19573,
+     "km": 13.4
+    },
+    {
+     "leaid": "4816530",
+     "name": "DEER PARK ISD",
+     "state": "TX",
+     "enrollment": 12165,
+     "km": 10.9
+    },
+    {
+     "leaid": "4839990",
+     "name": "SHELDON ISD",
+     "state": "TX",
+     "enrollment": 10946,
+     "km": 15.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.503,
+   "lon": -95.197,
+   "slide_x": 466.0,
+   "slide_y": 459.8,
+   "nearest": {
+    "name": "FRIENDSWOOD ISD",
+    "state": "TX",
+    "km": 3.0
+   },
+   "candidates": [
+    {
+     "leaid": "4834320",
+     "name": "PASADENA ISD",
+     "state": "TX",
+     "enrollment": 46491,
+     "km": 16.9
+    },
+    {
+     "leaid": "4814280",
+     "name": "CLEAR CREEK ISD",
+     "state": "TX",
+     "enrollment": 39684,
+     "km": 12.4
+    },
+    {
+     "leaid": "4808090",
+     "name": "ALVIN ISD",
+     "state": "TX",
+     "enrollment": 30038,
+     "km": 10.2
+    },
+    {
+     "leaid": "4834440",
+     "name": "PEARLAND ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 11.7
+    },
+    {
+     "leaid": "4800209",
+     "name": "YES PREP PUBLIC SCHOOLS INC",
+     "state": "TX",
+     "enrollment": 19573,
+     "km": 24.6
+    },
+    {
+     "leaid": "4817070",
+     "name": "DICKINSON ISD",
+     "state": "TX",
+     "enrollment": 12554,
+     "km": 14.4
+    },
+    {
+     "leaid": "4816530",
+     "name": "DEER PARK ISD",
+     "state": "TX",
+     "enrollment": 12165,
+     "km": 21.1
+    },
+    {
+     "leaid": "4826190",
+     "name": "LA PORTE ISD",
+     "state": "TX",
+     "enrollment": 7099,
+     "km": 24.5
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.739,
+   "lon": -95.03,
+   "slide_x": 468.3,
+   "slide_y": 456.1,
+   "nearest": {
+    "name": "GOOSE CREEK CISD",
+    "state": "TX",
+    "km": 8.1
+   },
+   "candidates": [
+    {
+     "leaid": "4834320",
+     "name": "PASADENA ISD",
+     "state": "TX",
+     "enrollment": 46491,
+     "km": 16.2
+    },
+    {
+     "leaid": "4814280",
+     "name": "CLEAR CREEK ISD",
+     "state": "TX",
+     "enrollment": 39684,
+     "km": 23.8
+    },
+    {
+     "leaid": "4821150",
+     "name": "GOOSE CREEK CISD",
+     "state": "TX",
+     "enrollment": 24032,
+     "km": 8.1
+    },
+    {
+     "leaid": "4820250",
+     "name": "GALENA PARK ISD",
+     "state": "TX",
+     "enrollment": 20862,
+     "km": 13.9
+    },
+    {
+     "leaid": "4816530",
+     "name": "DEER PARK ISD",
+     "state": "TX",
+     "enrollment": 12165,
+     "km": 11.4
+    },
+    {
+     "leaid": "4839990",
+     "name": "SHELDON ISD",
+     "state": "TX",
+     "enrollment": 10946,
+     "km": 23.8
+    },
+    {
+     "leaid": "4813590",
+     "name": "CHANNELVIEW ISD",
+     "state": "TX",
+     "enrollment": 9335,
+     "km": 10.6
+    },
+    {
+     "leaid": "4809450",
+     "name": "BARBERS HILL ISD",
+     "state": "TX",
+     "enrollment": 7875,
+     "km": 20.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 33.173,
+   "lon": -94.138,
+   "slide_x": 478.4,
+   "slide_y": 402.2,
+   "nearest": {
+    "name": "TEXARKANA ISD",
+    "state": "TX",
+    "km": 32.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 44.778,
+   "lon": -92.999,
+   "slide_x": 478.5,
+   "slide_y": 217.2,
+   "nearest": {
+    "name": "South Washington County Schools",
+    "state": "MN",
+    "km": 6.7
+   },
+   "candidates": [
+    {
+     "leaid": "2733840",
+     "name": "Saint Paul Public Schools",
+     "state": "MN",
+     "enrollment": 33041,
+     "km": 19.4
+    },
+    {
+     "leaid": "2732390",
+     "name": "ROSEMOUNT-APPLE VALLEY-EAGAN",
+     "state": "MN",
+     "enrollment": 29224,
+     "km": 12.2
+    },
+    {
+     "leaid": "2733810",
+     "name": "South Washington County Schools",
+     "state": "MN",
+     "enrollment": 19578,
+     "km": 6.7
+    },
+    {
+     "leaid": "2717780",
+     "name": "Lakeville Area Schools",
+     "state": "MN",
+     "enrollment": 12025,
+     "km": 24.6
+    },
+    {
+     "leaid": "2705790",
+     "name": "Bloomington Public Schools",
+     "state": "MN",
+     "enrollment": 10442,
+     "km": 23.8
+    },
+    {
+     "leaid": "2707290",
+     "name": "Burnsville-Eagan-Savage Schools",
+     "state": "MN",
+     "enrollment": 7663,
+     "km": 22.3
+    },
+    {
+     "leaid": "2711820",
+     "name": "FARMINGTON PUBLIC SCHOOL DISTRICT",
+     "state": "MN",
+     "enrollment": 6458,
+     "km": 21.5
+    },
+    {
+     "leaid": "2742270",
+     "name": "West St. Paul-Mendota Heights-Eagan",
+     "state": "MN",
+     "enrollment": 5452,
+     "km": 14.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 30.596,
+   "lon": -92.052,
+   "slide_x": 509.3,
+   "slide_y": 440.3,
+   "nearest": {
+    "name": "St. Landry Parish",
+    "state": "LA",
+    "km": 8.7
+   },
+   "candidates": [
+    {
+     "leaid": "2201560",
+     "name": "St. Landry Parish",
+     "state": "LA",
+     "enrollment": 10982,
+     "km": 8.7
+    },
+    {
+     "leaid": "2200630",
+     "name": "Evangeline Parish",
+     "state": "LA",
+     "enrollment": 5326,
+     "km": 23.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 43.117,
+   "lon": -89.462,
+   "slide_x": 521.7,
+   "slide_y": 239.7,
+   "nearest": {
+    "name": "Middleton-Cross Plains Area School District",
+    "state": "WI",
+    "km": 4.2
+   },
+   "candidates": [
+    {
+     "leaid": "5508520",
+     "name": "Madison Metropolitan School District",
+     "state": "WI",
+     "enrollment": 25155,
+     "km": 7.5
+    },
+    {
+     "leaid": "5514640",
+     "name": "Sun Prairie Area School District",
+     "state": "WI",
+     "enrollment": 8596,
+     "km": 20.3
+    },
+    {
+     "leaid": "5509510",
+     "name": "Middleton-Cross Plains Area School District",
+     "state": "WI",
+     "enrollment": 7167,
+     "km": 4.2
+    },
+    {
+     "leaid": "5508910",
+     "name": "McFarland School District",
+     "state": "WI",
+     "enrollment": 5921,
+     "km": 17.9
+    },
+    {
+     "leaid": "5515330",
+     "name": "Verona Area School District",
+     "state": "WI",
+     "enrollment": 5796,
+     "km": 14.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 30.421,
+   "lon": -90.994,
+   "slide_x": 524.2,
+   "slide_y": 441.8,
+   "nearest": {
+    "name": "East Baton Rouge Parish",
+    "state": "LA",
+    "km": 13.6
+   },
+   "candidates": [
+    {
+     "leaid": "2200540",
+     "name": "East Baton Rouge Parish",
+     "state": "LA",
+     "enrollment": 39320,
+     "km": 13.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 35.137,
+   "lon": -89.735,
+   "slide_x": 534.0,
+   "slide_y": 366.6,
+   "nearest": {
+    "name": "Germantown",
+    "state": "TN",
+    "km": 8.9
+   },
+   "candidates": [
+    {
+     "leaid": "4700148",
+     "name": "Memphis-Shelby County Schools",
+     "state": "TN",
+     "enrollment": 111124,
+     "km": 21.9
+    },
+    {
+     "leaid": "4700149",
+     "name": "Collierville",
+     "state": "TN",
+     "enrollment": 9263,
+     "km": 11.9
+    },
+    {
+     "leaid": "4700153",
+     "name": "Bartlett",
+     "state": "TN",
+     "enrollment": 8834,
+     "km": 14.6
+    },
+    {
+     "leaid": "4700151",
+     "name": "Germantown",
+     "state": "TN",
+     "enrollment": 6053,
+     "km": 8.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 32.195,
+   "lon": -90.055,
+   "slide_x": 534.6,
+   "slide_y": 413.1,
+   "nearest": {
+    "name": "Rankin County School District",
+    "state": "MS",
+    "km": 10.8
+   },
+   "candidates": [
+    {
+     "leaid": "2803830",
+     "name": "Rankin County School District",
+     "state": "MS",
+     "enrollment": 18196,
+     "km": 10.8
+    },
+    {
+     "leaid": "2802190",
+     "name": "Jackson Public Schools",
+     "state": "MS",
+     "enrollment": 17429,
+     "km": 16.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 29.733,
+   "lon": -90.02,
+   "slide_x": 538.8,
+   "slide_y": 451.1,
+   "nearest": {
+    "name": "Jefferson Parish",
+    "state": "LA",
+    "km": 20.1
+   },
+   "candidates": [
+    {
+     "leaid": "2200840",
+     "name": "Jefferson Parish",
+     "state": "LA",
+     "enrollment": 46790,
+     "km": 20.1
+    },
+    {
+     "leaid": "2201410",
+     "name": "St. Bernard Parish",
+     "state": "LA",
+     "enrollment": 7592,
+     "km": 23.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.897,
+   "lon": -87.893,
+   "slide_x": 542.6,
+   "slide_y": 256.8,
+   "nearest": {
+    "name": "Elmhurst SD 205",
+    "state": "IL",
+    "km": 4.0
+   },
+   "candidates": [
+    {
+     "leaid": "1709930",
+     "name": "Chicago Public Schools Dist 299",
+     "state": "IL",
+     "enrollment": 324130,
+     "km": 21.9
+    },
+    {
+     "leaid": "1734740",
+     "name": "Schaumburg CCSD 54",
+     "state": "IL",
+     "enrollment": 15298,
+     "km": 20.6
+    },
+    {
+     "leaid": "1704170",
+     "name": "Township HSD 214",
+     "state": "IL",
+     "enrollment": 11911,
+     "km": 17.9
+    },
+    {
+     "leaid": "1742180",
+     "name": "CUSD 200",
+     "state": "IL",
+     "enrollment": 11639,
+     "km": 18.3
+    },
+    {
+     "leaid": "1710200",
+     "name": "Cicero SD 99",
+     "state": "IL",
+     "enrollment": 8664,
+     "km": 12.8
+    },
+    {
+     "leaid": "1713970",
+     "name": "Elmhurst SD 205",
+     "state": "IL",
+     "enrollment": 8280,
+     "km": 4.0
+    },
+    {
+     "leaid": "1716830",
+     "name": "Glenbard Twp HSD 87",
+     "state": "IL",
+     "enrollment": 7810,
+     "km": 14.3
+    },
+    {
+     "leaid": "1726880",
+     "name": "J S Morton HSD 201",
+     "state": "IL",
+     "enrollment": 7709,
+     "km": 11.5
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.892,
+   "lon": -86.29,
+   "slide_x": 561.2,
+   "slide_y": 254.2,
+   "nearest": {
+    "name": "South Bend Community School Corp",
+    "state": "IN",
+    "km": 24.4
+   },
+   "candidates": [
+    {
+     "leaid": "1810290",
+     "name": "South Bend Community School Corp",
+     "state": "IN",
+     "enrollment": 13580,
+     "km": 24.4
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 38.789,
+   "lon": -84.204,
+   "slide_x": 594.8,
+   "slide_y": 299.4,
+   "nearest": {
+    "name": "Campbell County",
+    "state": "KY",
+    "km": 25.3
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 33.716,
+   "lon": -84.191,
+   "slide_x": 609.5,
+   "slide_y": 379.1,
+   "nearest": {
+    "name": "City Schools of Decatur",
+    "state": "GA",
+    "km": 11.9
+   },
+   "candidates": [
+    {
+     "leaid": "1301740",
+     "name": "DeKalb County",
+     "state": "GA",
+     "enrollment": 91752,
+     "km": 13.0
+    },
+    {
+     "leaid": "1300120",
+     "name": "Atlanta Public Schools",
+     "state": "GA",
+     "enrollment": 49945,
+     "km": 18.9
+    },
+    {
+     "leaid": "1304410",
+     "name": "Rockdale County",
+     "state": "GA",
+     "enrollment": 15342,
+     "km": 17.1
+    },
+    {
+     "leaid": "1301680",
+     "name": "City Schools of Decatur",
+     "state": "GA",
+     "enrollment": 5367,
+     "km": 11.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 33.849,
+   "lon": -84.089,
+   "slide_x": 610.4,
+   "slide_y": 376.8,
+   "nearest": {
+    "name": "DeKalb County",
+    "state": "GA",
+    "km": 9.9
+   },
+   "candidates": [
+    {
+     "leaid": "1302550",
+     "name": "Gwinnett County",
+     "state": "GA",
+     "enrollment": 182518,
+     "km": 18.9
+    },
+    {
+     "leaid": "1301740",
+     "name": "DeKalb County",
+     "state": "GA",
+     "enrollment": 91752,
+     "km": 9.9
+    },
+    {
+     "leaid": "1304410",
+     "name": "Rockdale County",
+     "state": "GA",
+     "enrollment": 15342,
+     "km": 21.2
+    },
+    {
+     "leaid": "1300227",
+     "name": "State Specialty Schools I- Georgia Connections Academy",
+     "state": "GA",
+     "enrollment": 7148,
+     "km": 16.7
+    },
+    {
+     "leaid": "1301680",
+     "name": "City Schools of Decatur",
+     "state": "GA",
+     "enrollment": 5367,
+     "km": 21.3
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 36.063,
+   "lon": -83.535,
+   "slide_x": 611.2,
+   "slide_y": 340.9,
+   "nearest": {
+    "name": "Jefferson County",
+    "state": "TN",
+    "km": 12.0
+   },
+   "candidates": [
+    {
+     "leaid": "4703780",
+     "name": "Sevier County",
+     "state": "TN",
+     "enrollment": 14408,
+     "km": 22.1
+    },
+    {
+     "leaid": "4702100",
+     "name": "Jefferson County",
+     "state": "TN",
+     "enrollment": 6937,
+     "km": 12.0
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 33.682,
+   "lon": -83.755,
+   "slide_x": 615.3,
+   "slide_y": 378.6,
+   "nearest": {
+    "name": "Newton County",
+    "state": "GA",
+    "km": 13.0
+   },
+   "candidates": [
+    {
+     "leaid": "1303930",
+     "name": "Newton County",
+     "state": "GA",
+     "enrollment": 18672,
+     "km": 13.0
+    },
+    {
+     "leaid": "1304410",
+     "name": "Rockdale County",
+     "state": "GA",
+     "enrollment": 15342,
+     "km": 24.2
+    },
+    {
+     "leaid": "1305390",
+     "name": "Walton County",
+     "state": "GA",
+     "enrollment": 14783,
+     "km": 15.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.182,
+   "lon": -81.629,
+   "slide_x": 617.5,
+   "slide_y": 255.7,
+   "nearest": {
+    "name": "Akron City",
+    "state": "OH",
+    "km": 14.3
+   },
+   "candidates": [
+    {
+     "leaid": "3904348",
+     "name": "Akron City",
+     "state": "OH",
+     "enrollment": 19986,
+     "km": 14.3
+    },
+    {
+     "leaid": "3904463",
+     "name": "Parma City",
+     "state": "OH",
+     "enrollment": 9001,
+     "km": 22.7
+    },
+    {
+     "leaid": "3900203",
+     "name": "Alternative Education Academy",
+     "state": "OH",
+     "enrollment": 6276,
+     "km": 23.6
+    },
+    {
+     "leaid": "3904366",
+     "name": "Brunswick City",
+     "state": "OH",
+     "enrollment": 5931,
+     "km": 17.1
+    },
+    {
+     "leaid": "3904438",
+     "name": "Medina City SD",
+     "state": "OH",
+     "enrollment": 5867,
+     "km": 19.1
+    },
+    {
+     "leaid": "3904484",
+     "name": "Strongsville City",
+     "state": "OH",
+     "enrollment": 5757,
+     "km": 21.8
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 43.193,
+   "lon": -78.487,
+   "slide_x": 645.3,
+   "slide_y": 215.9,
+   "nearest": {
+    "name": "WILLIAMSVILLE CENTRAL SCHOOL DISTRICT",
+    "state": "NY",
+    "km": 27.5
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 40.338,
+   "lon": -79.461,
+   "slide_x": 645.8,
+   "slide_y": 263.6,
+   "nearest": {
+    "name": "Hempfield Area SD",
+    "state": "PA",
+    "km": 13.2
+   },
+   "candidates": [
+    {
+     "leaid": "4211760",
+     "name": "Hempfield Area SD",
+     "state": "PA",
+     "enrollment": 5062,
+     "km": 13.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 35.115,
+   "lon": -80.563,
+   "slide_x": 651.9,
+   "slide_y": 348.5,
+   "nearest": {
+    "name": "Union County Public Schools",
+    "state": "NC",
+    "km": 14.7
+   },
+   "candidates": [
+    {
+     "leaid": "3704620",
+     "name": "Union County Public Schools",
+     "state": "NC",
+     "enrollment": 41404,
+     "km": 14.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 30.317,
+   "lon": -81.704,
+   "slide_x": 652.6,
+   "slide_y": 425.8,
+   "nearest": {
+    "name": "DUVAL",
+    "state": "FL",
+    "km": 5.2
+   },
+   "candidates": [
+    {
+     "leaid": "1200480",
+     "name": "DUVAL",
+     "state": "FL",
+     "enrollment": 130054,
+     "km": 5.2
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 28.556,
+   "lon": -81.702,
+   "slide_x": 658.0,
+   "slide_y": 452.7,
+   "nearest": {
+    "name": "LAKE",
+    "state": "FL",
+    "km": 28.5
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 43.227,
+   "lon": -77.271,
+   "slide_x": 658.6,
+   "slide_y": 211.9,
+   "nearest": {
+    "name": "WEBSTER CENTRAL SCHOOL DISTRICT",
+    "state": "NY",
+    "km": 13.1
+   },
+   "candidates": [
+    {
+     "leaid": "3630360",
+     "name": "WEBSTER CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 8014,
+     "km": 13.1
+    },
+    {
+     "leaid": "3610890",
+     "name": "FAIRPORT CENTRAL SCHOOL DISTRICT",
+     "state": "NY",
+     "enrollment": 5269,
+     "km": 20.1
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 32.697,
+   "lon": -80.062,
+   "slide_x": 666.8,
+   "slide_y": 384.7,
+   "nearest": {
+    "name": "Charleston 01",
+    "state": "SC",
+    "km": 15.9
+   },
+   "candidates": [
+    {
+     "leaid": "4501440",
+     "name": "Charleston 01",
+     "state": "SC",
+     "enrollment": 50856,
+     "km": 15.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 27.763,
+   "lon": -81.028,
+   "slide_x": 669.8,
+   "slide_y": 463.0,
+   "nearest": {
+    "name": "HIGHLANDS",
+    "state": "FL",
+    "km": 48.4
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 38.66,
+   "lon": -76.975,
+   "slide_x": 682.0,
+   "slide_y": 282.8,
+   "nearest": {
+    "name": "Charles County Public Schools",
+    "state": "MD",
+    "km": 12.5
+   },
+   "candidates": [
+    {
+     "leaid": "2400270",
+     "name": "Charles County Public Schools",
+     "state": "MD",
+     "enrollment": 28162,
+     "km": 12.5
+    },
+    {
+     "leaid": "5100120",
+     "name": "Alexandria City Public Schools",
+     "state": "VA",
+     "enrollment": 16575,
+     "km": 18.6
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 38.863,
+   "lon": -76.722,
+   "slide_x": 684.1,
+   "slide_y": 278.8,
+   "nearest": {
+    "name": "Prince George's County Public Schools",
+    "state": "MD",
+    "km": 6.3
+   },
+   "candidates": [
+    {
+     "leaid": "2400510",
+     "name": "Prince George's County Public Schools",
+     "state": "MD",
+     "enrollment": 132123,
+     "km": 6.3
+    },
+    {
+     "leaid": "2400060",
+     "name": "Anne Arundel County Public Schools",
+     "state": "MD",
+     "enrollment": 85029,
+     "km": 18.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 26.531,
+   "lon": -80.282,
+   "slide_x": 684.3,
+   "slide_y": 479.6,
+   "nearest": {
+    "name": "PALM BEACH",
+    "state": "FL",
+    "km": 22.9
+   },
+   "candidates": [
+    {
+     "leaid": "1201500",
+     "name": "PALM BEACH",
+     "state": "FL",
+     "enrollment": 189634,
+     "km": 22.9
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 26.012,
+   "lon": -80.292,
+   "slide_x": 685.8,
+   "slide_y": 487.4,
+   "nearest": {
+    "name": "BROWARD",
+    "state": "FL",
+    "km": 19.0
+   },
+   "candidates": [
+    {
+     "leaid": "1200180",
+     "name": "BROWARD",
+     "state": "FL",
+     "enrollment": 243553,
+     "km": 19.0
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 37.325,
+   "lon": -76.987,
+   "slide_x": 687.6,
+   "slide_y": 303.7,
+   "nearest": {
+    "name": "Williamsburg-James City County Public Schools",
+    "state": "VA",
+    "km": 23.4
+   },
+   "candidates": [
+    {
+     "leaid": "5104020",
+     "name": "Williamsburg-James City County Public Schools",
+     "state": "VA",
+     "enrollment": 11371,
+     "km": 23.4
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 38.93,
+   "lon": -76.381,
+   "slide_x": 687.8,
+   "slide_y": 276.7,
+   "nearest": {
+    "name": "Anne Arundel County Public Schools",
+    "state": "MD",
+    "km": 16.3
+   },
+   "candidates": [
+    {
+     "leaid": "2400060",
+     "name": "Anne Arundel County Public Schools",
+     "state": "MD",
+     "enrollment": 85029,
+     "km": 16.3
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 39.921,
+   "lon": -75.015,
+   "slide_x": 699.2,
+   "slide_y": 256.9,
+   "nearest": {
+    "name": "Cherry Hill School District",
+    "state": "NJ",
+    "km": 2.1
+   },
+   "candidates": [
+    {
+     "leaid": "4218990",
+     "name": "Philadelphia City SD",
+     "state": "PA",
+     "enrollment": 120057,
+     "km": 13.4
+    },
+    {
+     "leaid": "4224320",
+     "name": "Upper Darby SD",
+     "state": "PA",
+     "enrollment": 12356,
+     "km": 23.9
+    },
+    {
+     "leaid": "3403000",
+     "name": "Cherry Hill School District",
+     "state": "NJ",
+     "enrollment": 10910,
+     "km": 2.1
+    },
+    {
+     "leaid": "4214160",
+     "name": "Lower Merion SD",
+     "state": "PA",
+     "enrollment": 8533,
+     "km": 24.7
+    },
+    {
+     "leaid": "4202040",
+     "name": "Abington SD",
+     "state": "PA",
+     "enrollment": 8400,
+     "km": 23.5
+    },
+    {
+     "leaid": "3417070",
+     "name": "Washington Township School District",
+     "state": "NJ",
+     "enrollment": 7549,
+     "km": 21.1
+    },
+    {
+     "leaid": "3402640",
+     "name": "Camden City School District",
+     "state": "NJ",
+     "enrollment": 7074,
+     "km": 7.9
+    },
+    {
+     "leaid": "3406030",
+     "name": "Gloucester Township Public Schools",
+     "state": "NJ",
+     "enrollment": 6645,
+     "km": 13.1
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 36.827,
+   "lon": -76.181,
+   "slide_x": 699.5,
+   "slide_y": 308.9,
+   "nearest": {
+    "name": "Chesapeake City Public Schools",
+    "state": "VA",
+    "km": 7.7
+   },
+   "candidates": [
+    {
+     "leaid": "5103840",
+     "name": "Virginia Beach City Public Schools",
+     "state": "VA",
+     "enrollment": 64731,
+     "km": 13.7
+    },
+    {
+     "leaid": "5100810",
+     "name": "Chesapeake City Public Schools",
+     "state": "VA",
+     "enrollment": 40607,
+     "km": 7.7
+    },
+    {
+     "leaid": "5102670",
+     "name": "Norfolk City Public Schools",
+     "state": "VA",
+     "enrollment": 26807,
+     "km": 9.4
+    },
+    {
+     "leaid": "5103000",
+     "name": "Portsmouth City Public Schools",
+     "state": "VA",
+     "enrollment": 12905,
+     "km": 10.3
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 40.778,
+   "lon": -73.855,
+   "slide_x": 708.3,
+   "slide_y": 239.6,
+   "nearest": {
+    "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #25",
+    "state": "NY",
+    "km": 2.0
+   },
+   "candidates": [
+    {
+     "leaid": "3600077",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT # 2",
+     "state": "NY",
+     "enrollment": 55345,
+     "km": 12.1
+    },
+    {
+     "leaid": "3600098",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #24",
+     "state": "NY",
+     "enrollment": 50026,
+     "km": 4.1
+    },
+    {
+     "leaid": "3600151",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #20",
+     "state": "NY",
+     "enrollment": 46246,
+     "km": 22.9
+    },
+    {
+     "leaid": "3600087",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #10",
+     "state": "NY",
+     "enrollment": 42464,
+     "km": 9.6
+    },
+    {
+     "leaid": "3600123",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #27",
+     "state": "NY",
+     "enrollment": 41868,
+     "km": 10.4
+    },
+    {
+     "leaid": "3600100",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #28",
+     "state": "NY",
+     "enrollment": 38133,
+     "km": 9.3
+    },
+    {
+     "leaid": "3600102",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #30",
+     "state": "NY",
+     "enrollment": 36624,
+     "km": 7.7
+    },
+    {
+     "leaid": "3600122",
+     "name": "NEW YORK CITY GEOGRAPHIC DISTRICT #25",
+     "state": "NY",
+     "enrollment": 34433,
+     "km": 2.0
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.432,
+   "lon": -72.585,
+   "slide_x": 719.2,
+   "slide_y": 225.0,
+   "nearest": {
+    "name": "Meriden School District",
+    "state": "CT",
+    "km": 21.2
+   },
+   "candidates": [
+    {
+     "leaid": "0902400",
+     "name": "Meriden School District",
+     "state": "CT",
+     "enrollment": 8707,
+     "km": 21.2
+    },
+    {
+     "leaid": "0904740",
+     "name": "Wallingford School District",
+     "state": "CT",
+     "enrollment": 5241,
+     "km": 21.7
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.258,
+   "lon": -72.479,
+   "slide_x": 721.3,
+   "slide_y": 227.3,
+   "nearest": {
+    "name": "Wallingford School District",
+    "state": "CT",
+    "km": 37.0
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 42.077,
+   "lon": -72.037,
+   "slide_x": 721.8,
+   "slide_y": 213.0,
+   "nearest": {
+    "name": "Worcester",
+    "state": "MA",
+    "km": 28.1
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 42.078,
+   "lon": -71.423,
+   "slide_x": 728.6,
+   "slide_y": 210.7,
+   "nearest": {
+    "name": "Woonsocket",
+    "state": "RI",
+    "km": 11.2
+   },
+   "candidates": [
+    {
+     "leaid": "2504980",
+     "name": "Framingham",
+     "state": "MA",
+     "enrollment": 9124,
+     "km": 23.8
+    },
+    {
+     "leaid": "4400840",
+     "name": "Pawtucket",
+     "state": "RI",
+     "enrollment": 7816,
+     "km": 22.5
+    },
+    {
+     "leaid": "2502190",
+     "name": "Attleboro",
+     "state": "MA",
+     "enrollment": 6239,
+     "km": 18.3
+    },
+    {
+     "leaid": "4401200",
+     "name": "Woonsocket",
+     "state": "RI",
+     "enrollment": 5541,
+     "km": 11.2
+    },
+    {
+     "leaid": "2508340",
+     "name": "Natick",
+     "state": "MA",
+     "enrollment": 5297,
+     "km": 23.8
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 42.283,
+   "lon": -70.67,
+   "slide_x": 735.6,
+   "slide_y": 204.8,
+   "nearest": {
+    "name": "Weymouth",
+    "state": "MA",
+    "km": 23.3
+   },
+   "candidates": [
+    {
+     "leaid": "2512840",
+     "name": "Weymouth",
+     "state": "MA",
+     "enrollment": 5630,
+     "km": 23.3
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 41.482,
+   "lon": -70.941,
+   "slide_x": 737.1,
+   "slide_y": 218.2,
+   "nearest": {
+    "name": "New Bedford",
+    "state": "MA",
+    "km": 17.0
+   },
+   "candidates": [
+    {
+     "leaid": "2508430",
+     "name": "New Bedford",
+     "state": "MA",
+     "enrollment": 12505,
+     "km": 17.0
+    }
+   ]
+  },
+  {
+   "kind": "past",
+   "lat": 42.251,
+   "lon": -70.477,
+   "slide_x": 737.9,
+   "slide_y": 204.5,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 36.2
+   },
+   "candidates": []
+  },
+  {
+   "kind": "past",
+   "lat": 42.027,
+   "lon": -70.422,
+   "slide_x": 739.8,
+   "slide_y": 207.8,
+   "nearest": {
+    "name": "Plymouth",
+    "state": "MA",
+    "km": 21.1
+   },
+   "candidates": [
+    {
+     "leaid": "2509720",
+     "name": "Plymouth",
+     "state": "MA",
+     "enrollment": 6956,
+     "km": 21.1
+    }
+   ]
+  }
+ ]
+}

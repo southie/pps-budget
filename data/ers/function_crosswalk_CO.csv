@@ -1,0 +1,12 @@
+state,function_code,function_name,ers_category,note
+CO,0010-2099,Instruction,school,"all instructional programs (regular, special education, ELL, gifted, vocational); at centralized and district-wide locations, school_on_central"
+CO,2100,Pupil support services,school,"counselors, health, psychologists, speech, social work (no location split: counted as school)"
+CO,2200,Instructional staff support services,shared_services,"curriculum development, instructional coaching, staff training, libraries and media (debatable: curriculum directors are L&M in ERS)"
+CO,2300,General administration,lm,"board, superintendent and executive administration"
+CO,2400,School administration,school,principals' offices
+CO,2500/2800/2900,"Other support services (business, central, other)",shared_services,"fiscal, purchasing, HR, communications, planning (ERS L&M) mixed with IT and data processing (shared services); not separable in these workbooks, so counted in the summary's upper bound"
+CO,2600,Operations and maintenance,operations,
+CO,2700,Pupil transportation,operations,
+CO,3100,Food services,operations,
+CO,3300-3499,Community services,excluded,
+CO,other,"Other expenditures (facilities, debt, transfers and other uses)",excluded,

@@ -1,0 +1,730 @@
+{
+ "rows": [
+  {
+   "set": "near_partner",
+   "letter": "A",
+   "leaid": "0802490",
+   "district": "Boulder Valley School District No. Re2",
+   "state": "CO",
+   "ers_lm": 0.07,
+   "ccd_lea_share": 0.0677,
+   "census_central_sal_share": 0.056,
+   "census_central_exp_share": 0.0929,
+   "ers_fte_per_1000": 110.1,
+   "ccd_staff_per_1000": 135.0,
+   "ccd_staff_no_other_per_1000": 119.7,
+   "ers_school_fte_per_school": 44,
+   "ccd_school_staff_per_school": 73.6
+  },
+  {
+   "set": "near_partner",
+   "letter": "B",
+   "leaid": "3904378",
+   "district": "Cleveland Municipal",
+   "state": "OH",
+   "ers_lm": 0.065,
+   "ccd_lea_share": 0.0656,
+   "census_central_sal_share": 0.0585,
+   "census_central_exp_share": 0.1167,
+   "ers_fte_per_1000": 150.3,
+   "ccd_staff_per_1000": 174.0,
+   "ccd_staff_no_other_per_1000": 134.3,
+   "ers_school_fte_per_school": 58,
+   "ccd_school_staff_per_school": 52.5
+  },
+  {
+   "set": "near_partner",
+   "letter": "C",
+   "leaid": "0607440",
+   "district": "Capistrano Unified",
+   "state": "CA",
+   "ers_lm": 0.04,
+   "ccd_lea_share": 0.0325,
+   "census_central_sal_share": 0.0353,
+   "census_central_exp_share": 0.0479,
+   "ers_fte_per_1000": 129.7,
+   "ccd_staff_per_1000": 96.1,
+   "ccd_staff_no_other_per_1000": 74.4,
+   "ers_school_fte_per_school": 56,
+   "ccd_school_staff_per_school": 63.6
+  },
+  {
+   "set": "near_partner",
+   "letter": "D",
+   "leaid": "2502790",
+   "district": "Boston",
+   "state": "MA",
+   "ers_lm": 0.073,
+   "ccd_lea_share": 0.0616,
+   "census_central_sal_share": 0.0475,
+   "census_central_exp_share": 0.0438,
+   "ers_fte_per_1000": 139.2,
+   "ccd_staff_per_1000": 195.2,
+   "ccd_staff_no_other_per_1000": 184.2,
+   "ers_school_fte_per_school": 51,
+   "ccd_school_staff_per_school": 95.8
+  },
+  {
+   "set": "near_partner",
+   "letter": "E",
+   "leaid": "4823910",
+   "district": "HUMBLE ISD",
+   "state": "TX",
+   "ers_lm": 0.032,
+   "ccd_lea_share": 0.0432,
+   "census_central_sal_share": 0.0287,
+   "census_central_exp_share": 0.0426,
+   "ers_fte_per_1000": 117.2,
+   "ccd_staff_per_1000": 132.6,
+   "ccd_staff_no_other_per_1000": 109.5,
+   "ers_school_fte_per_school": 49,
+   "ccd_school_staff_per_school": 121.4
+  },
+  {
+   "set": "near_partner",
+   "letter": "F",
+   "leaid": "3701500",
+   "district": "Winston Salem / Forsyth County Schools",
+   "state": "NC",
+   "ers_lm": 0.057,
+   "ccd_lea_share": NaN,
+   "census_central_sal_share": 0.0243,
+   "census_central_exp_share": 0.0501,
+   "ers_fte_per_1000": 123.9,
+   "ccd_staff_per_1000": NaN,
+   "ccd_staff_no_other_per_1000": NaN,
+   "ers_school_fte_per_school": 50,
+   "ccd_school_staff_per_school": 53.9
+  },
+  {
+   "set": "near_partner",
+   "letter": "G",
+   "leaid": "0803360",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "state": "CO",
+   "ers_lm": 0.076,
+   "ccd_lea_share": 0.0609,
+   "census_central_sal_share": 0.0911,
+   "census_central_exp_share": 0.1116,
+   "ers_fte_per_1000": 143.9,
+   "ccd_staff_per_1000": 165.9,
+   "ccd_staff_no_other_per_1000": 147.1,
+   "ers_school_fte_per_school": 53,
+   "ccd_school_staff_per_school": 113.1
+  },
+  {
+   "set": "near_partner",
+   "letter": "H",
+   "leaid": "4819650",
+   "district": "FORT BEND ISD",
+   "state": "TX",
+   "ers_lm": 0.036,
+   "ccd_lea_share": 0.0455,
+   "census_central_sal_share": 0.0387,
+   "census_central_exp_share": 0.0505,
+   "ers_fte_per_1000": 107.9,
+   "ccd_staff_per_1000": 131.3,
+   "ccd_staff_no_other_per_1000": 101.3,
+   "ers_school_fte_per_school": 47,
+   "ccd_school_staff_per_school": 108.8
+  },
+  {
+   "set": "all",
+   "letter": "A",
+   "leaid": "2010140",
+   "district": "Olathe",
+   "state": "KS",
+   "ers_lm": 0.07,
+   "ccd_lea_share": 0.0063,
+   "census_central_sal_share": 0.054,
+   "census_central_exp_share": 0.0465,
+   "ers_fte_per_1000": 110.1,
+   "ccd_staff_per_1000": 146.0,
+   "ccd_staff_no_other_per_1000": 126.4,
+   "ers_school_fte_per_school": 44,
+   "ccd_school_staff_per_school": 81.0
+  },
+  {
+   "set": "all",
+   "letter": "B",
+   "leaid": "3904378",
+   "district": "Cleveland Municipal",
+   "state": "OH",
+   "ers_lm": 0.065,
+   "ccd_lea_share": 0.0656,
+   "census_central_sal_share": 0.0585,
+   "census_central_exp_share": 0.1167,
+   "ers_fte_per_1000": 150.3,
+   "ccd_staff_per_1000": 174.0,
+   "ccd_staff_no_other_per_1000": 134.3,
+   "ers_school_fte_per_school": 58,
+   "ccd_school_staff_per_school": 52.5
+  },
+  {
+   "set": "all",
+   "letter": "C",
+   "leaid": "0607440",
+   "district": "Capistrano Unified",
+   "state": "CA",
+   "ers_lm": 0.04,
+   "ccd_lea_share": 0.0325,
+   "census_central_sal_share": 0.0353,
+   "census_central_exp_share": 0.0479,
+   "ers_fte_per_1000": 129.7,
+   "ccd_staff_per_1000": 96.1,
+   "ccd_staff_no_other_per_1000": 74.4,
+   "ers_school_fte_per_school": 56,
+   "ccd_school_staff_per_school": 63.6
+  },
+  {
+   "set": "all",
+   "letter": "D",
+   "leaid": "3904380",
+   "district": "Columbus City Schools District",
+   "state": "OH",
+   "ers_lm": 0.073,
+   "ccd_lea_share": 0.0904,
+   "census_central_sal_share": 0.0588,
+   "census_central_exp_share": 0.0903,
+   "ers_fte_per_1000": 139.2,
+   "ccd_staff_per_1000": 167.6,
+   "ccd_staff_no_other_per_1000": 133.7,
+   "ers_school_fte_per_school": 51,
+   "ccd_school_staff_per_school": 58.4
+  },
+  {
+   "set": "all",
+   "letter": "E",
+   "leaid": "4832940",
+   "district": "NORTH EAST ISD",
+   "state": "TX",
+   "ers_lm": 0.032,
+   "ccd_lea_share": 0.0508,
+   "census_central_sal_share": 0.0199,
+   "census_central_exp_share": 0.1369,
+   "ers_fte_per_1000": 117.2,
+   "ccd_staff_per_1000": 142.7,
+   "ccd_staff_no_other_per_1000": 111.3,
+   "ers_school_fte_per_school": 49,
+   "ccd_school_staff_per_school": 95.4
+  },
+  {
+   "set": "all",
+   "letter": "F",
+   "leaid": "2601103",
+   "district": "Detroit Public Schools Community District",
+   "state": "MI",
+   "ers_lm": 0.057,
+   "ccd_lea_share": 0.0478,
+   "census_central_sal_share": 0.0671,
+   "census_central_exp_share": 0.0805,
+   "ers_fte_per_1000": 123.9,
+   "ccd_staff_per_1000": 141.9,
+   "ccd_staff_no_other_per_1000": 122.7,
+   "ers_school_fte_per_school": 50,
+   "ccd_school_staff_per_school": 70.5
+  },
+  {
+   "set": "all",
+   "letter": "G",
+   "leaid": "4808940",
+   "district": "AUSTIN ISD",
+   "state": "TX",
+   "ers_lm": 0.076,
+   "ccd_lea_share": 0.0636,
+   "census_central_sal_share": 0.0428,
+   "census_central_exp_share": 0.0674,
+   "ers_fte_per_1000": 143.9,
+   "ccd_staff_per_1000": 149.5,
+   "ccd_staff_no_other_per_1000": 117.9,
+   "ers_school_fte_per_school": 53,
+   "ccd_school_staff_per_school": 84.3
+  },
+  {
+   "set": "all",
+   "letter": "H",
+   "leaid": "4819650",
+   "district": "FORT BEND ISD",
+   "state": "TX",
+   "ers_lm": 0.036,
+   "ccd_lea_share": 0.0455,
+   "census_central_sal_share": 0.0387,
+   "census_central_exp_share": 0.0505,
+   "ers_fte_per_1000": 107.9,
+   "ccd_staff_per_1000": 131.3,
+   "ccd_staff_no_other_per_1000": 101.3,
+   "ers_school_fte_per_school": 47,
+   "ccd_school_staff_per_school": 108.8
+  },
+  {
+   "set": "pps",
+   "letter": "Portland 2025",
+   "leaid": "4110040",
+   "district": "Portland SD 1J",
+   "state": "OR",
+   "ers_lm": 0.078,
+   "ccd_lea_share": 0.0059,
+   "census_central_sal_share": 0.0591,
+   "census_central_exp_share": 0.0825,
+   "ers_fte_per_1000": 117.7,
+   "ccd_staff_per_1000": 264.3,
+   "ccd_staff_no_other_per_1000": 106.9,
+   "ers_school_fte_per_school": 48,
+   "ccd_school_staff_per_school": 64.3
+  }
+ ],
+ "fits": {
+  "near_partner:ccd_lea_share": {
+   "slope": 0.134,
+   "intercept": 0.0523,
+   "r": 0.15,
+   "rmse": 0.0179,
+   "n": 8
+  },
+  "near_partner:census_central_sal_share": {
+   "slope": 0.635,
+   "intercept": 0.0276,
+   "r": 0.72,
+   "rmse": 0.0119,
+   "n": 9
+  },
+  "near_partner:census_central_exp_share": {
+   "slope": 0.379,
+   "intercept": 0.0317,
+   "r": 0.63,
+   "rmse": 0.0132,
+   "n": 9
+  },
+  "all:ccd_lea_share": {
+   "slope": -0.005,
+   "intercept": 0.0588,
+   "r": -0.01,
+   "rmse": 0.0171,
+   "n": 9
+  },
+  "all:census_central_sal_share": {
+   "slope": 0.87,
+   "intercept": 0.0166,
+   "r": 0.72,
+   "rmse": 0.0118,
+   "n": 9
+  },
+  "all:census_central_exp_share": {
+   "slope": -0.053,
+   "intercept": 0.0628,
+   "r": -0.09,
+   "rmse": 0.017,
+   "n": 9
+  }
+ },
+ "best": {
+  "name": "near_partner:census_central_sal_share",
+  "slope": 0.635,
+  "intercept": 0.0276,
+  "r": 0.72,
+  "rmse": 0.0119,
+  "n": 9
+ },
+ "leave_one_out": {
+  "A": [
+   {
+    "leaid": "2010140",
+    "district": "Olathe",
+    "state": "KS",
+    "slide5_score": 4.28,
+    "near_partner": false,
+    "residual_points": 0.91
+   },
+   {
+    "leaid": "1600360",
+    "district": "BOISE INDEPENDENT DISTRICT",
+    "state": "ID",
+    "slide5_score": 8.0,
+    "near_partner": false,
+    "residual_points": 2.98
+   },
+   {
+    "leaid": "0802490",
+    "district": "Boulder Valley School District No. Re2",
+    "state": "CO",
+    "slide5_score": 10.79,
+    "near_partner": true,
+    "residual_points": 0.79
+   },
+   {
+    "leaid": "2011640",
+    "district": "Shawnee Mission Pub Sch",
+    "state": "KS",
+    "slide5_score": 11.01,
+    "near_partner": false,
+    "residual_points": 1.79
+   },
+   {
+    "leaid": "2928860",
+    "district": "SPRINGFIELD R-XII",
+    "state": "MO",
+    "slide5_score": 12.43,
+    "near_partner": false,
+    "residual_points": -0.46
+   },
+   {
+    "leaid": "3173740",
+    "district": "MILLARD PUBLIC SCHOOLS",
+    "state": "NE",
+    "slide5_score": 14.41,
+    "near_partner": false,
+    "residual_points": 0.55
+   }
+  ],
+  "B": [
+   {
+    "leaid": "3904378",
+    "district": "Cleveland Municipal",
+    "state": "OH",
+    "slide5_score": 2.7,
+    "near_partner": true,
+    "residual_points": 0.03
+   },
+   {
+    "leaid": "2721240",
+    "district": "Minneapolis Public School District",
+    "state": "MN",
+    "slide5_score": 15.21,
+    "near_partner": true,
+    "residual_points": -1.28
+   },
+   {
+    "leaid": "3605850",
+    "district": "BUFFALO CITY SCHOOL DISTRICT",
+    "state": "NY",
+    "slide5_score": 19.57,
+    "near_partner": true,
+    "residual_points": 1.85
+   },
+   {
+    "leaid": "3904375",
+    "district": "Cincinnati Public Schools",
+    "state": "OH",
+    "slide5_score": 21.55,
+    "near_partner": true,
+    "residual_points": -0.23
+   },
+   {
+    "leaid": "3600088",
+    "district": "NEW YORK CITY GEOGRAPHIC DISTRICT #11",
+    "state": "NY",
+    "slide5_score": 22.22,
+    "near_partner": true,
+    "residual_points": null
+   },
+   {
+    "leaid": "3600092",
+    "district": "NEW YORK CITY GEOGRAPHIC DISTRICT #15",
+    "state": "NY",
+    "slide5_score": 25.13,
+    "near_partner": true,
+    "residual_points": null
+   }
+  ],
+  "C": [
+   {
+    "leaid": "0607440",
+    "district": "Capistrano Unified",
+    "state": "CA",
+    "slide5_score": 5.89,
+    "near_partner": true,
+    "residual_points": -1.2
+   },
+   {
+    "leaid": "4101920",
+    "district": "Beaverton SD 48J",
+    "state": "OR",
+    "slide5_score": 8.41,
+    "near_partner": true,
+    "residual_points": -1.85
+   },
+   {
+    "leaid": "5307710",
+    "district": "Seattle School District No. 1",
+    "state": "WA",
+    "slide5_score": 8.49,
+    "near_partner": false,
+    "residual_points": -1.71
+   },
+   {
+    "leaid": "4110040",
+    "district": "Portland SD 1J",
+    "state": "OR",
+    "slide5_score": 9.82,
+    "near_partner": true,
+    "residual_points": -2.59
+   },
+   {
+    "leaid": "4835100",
+    "district": "PLANO ISD",
+    "state": "TX",
+    "slide5_score": 10.93,
+    "near_partner": false,
+    "residual_points": -1.03
+   },
+   {
+    "leaid": "0200180",
+    "district": "Anchorage School District",
+    "state": "AK",
+    "slide5_score": 12.01,
+    "near_partner": false,
+    "residual_points": -2.04
+   }
+  ],
+  "D": [
+   {
+    "leaid": "3904380",
+    "district": "Columbus City Schools District",
+    "state": "OH",
+    "slide5_score": 7.27,
+    "near_partner": false,
+    "residual_points": 0.99
+   },
+   {
+    "leaid": "2502790",
+    "district": "Boston",
+    "state": "MA",
+    "slide5_score": 7.79,
+    "near_partner": true,
+    "residual_points": 1.72
+   },
+   {
+    "leaid": "0634170",
+    "district": "San Bernardino City Unified",
+    "state": "CA",
+    "slide5_score": 21.02,
+    "near_partner": true,
+    "residual_points": 2.33
+   },
+   {
+    "leaid": "2012990",
+    "district": "Wichita",
+    "state": "KS",
+    "slide5_score": 28.1,
+    "near_partner": false,
+    "residual_points": 2.36
+   },
+   {
+    "leaid": "3174820",
+    "district": "OMAHA PUBLIC SCHOOLS",
+    "state": "NE",
+    "slide5_score": 29.66,
+    "near_partner": false,
+    "residual_points": 3.14
+   },
+   {
+    "leaid": "4030240",
+    "district": "TULSA",
+    "state": "OK",
+    "slide5_score": 31.11,
+    "near_partner": true,
+    "residual_points": 0.26
+   }
+  ],
+  "E": [
+   {
+    "leaid": "4832940",
+    "district": "NORTH EAST ISD",
+    "state": "TX",
+    "slide5_score": 5.41,
+    "near_partner": false,
+    "residual_points": -1.33
+   },
+   {
+    "leaid": "4825660",
+    "district": "KILLEEN ISD",
+    "state": "TX",
+    "slide5_score": 7.31,
+    "near_partner": false,
+    "residual_points": -2.0
+   },
+   {
+    "leaid": "1201230",
+    "district": "MANATEE",
+    "state": "FL",
+    "slide5_score": 7.7,
+    "near_partner": false,
+    "residual_points": -3.0
+   },
+   {
+    "leaid": "4823910",
+    "district": "HUMBLE ISD",
+    "state": "TX",
+    "slide5_score": 8.12,
+    "near_partner": true,
+    "residual_points": -1.8
+   },
+   {
+    "leaid": "5101890",
+    "district": "Henrico County Public Schools",
+    "state": "VA",
+    "slide5_score": 8.14,
+    "near_partner": true,
+    "residual_points": -1.87
+   },
+   {
+    "leaid": "4825740",
+    "district": "KLEIN ISD",
+    "state": "TX",
+    "slide5_score": 8.47,
+    "near_partner": true,
+    "residual_points": -1.82
+   }
+  ],
+  "F": [
+   {
+    "leaid": "2601103",
+    "district": "Detroit Public Schools Community District",
+    "state": "MI",
+    "slide5_score": 2.09,
+    "near_partner": false,
+    "residual_points": -1.36
+   },
+   {
+    "leaid": "2012990",
+    "district": "Wichita",
+    "state": "KS",
+    "slide5_score": 7.76,
+    "near_partner": false,
+    "residual_points": 0.95
+   },
+   {
+    "leaid": "3701500",
+    "district": "Winston Salem / Forsyth County Schools",
+    "state": "NC",
+    "slide5_score": 9.42,
+    "near_partner": true,
+    "residual_points": 1.97
+   },
+   {
+    "leaid": "5509600",
+    "district": "Milwaukee School District",
+    "state": "WI",
+    "slide5_score": 12.31,
+    "near_partner": false,
+    "residual_points": -0.97
+   },
+   {
+    "leaid": "2400090",
+    "district": "Baltimore City Public Schools",
+    "state": "MD",
+    "slide5_score": 17.23,
+    "near_partner": true,
+    "residual_points": -2.59
+   },
+   {
+    "leaid": "3174820",
+    "district": "OMAHA PUBLIC SCHOOLS",
+    "state": "NE",
+    "slide5_score": 17.96,
+    "near_partner": false,
+    "residual_points": 1.89
+   }
+  ],
+  "G": [
+   {
+    "leaid": "4808940",
+    "district": "AUSTIN ISD",
+    "state": "TX",
+    "slide5_score": 6.06,
+    "near_partner": false,
+    "residual_points": 2.03
+   },
+   {
+    "leaid": "0803360",
+    "district": "School District No. 1 in the county of Denver and State of C",
+    "state": "CO",
+    "slide5_score": 10.58,
+    "near_partner": true,
+    "residual_points": -2.67
+   },
+   {
+    "leaid": "4703180",
+    "district": "Davidson County",
+    "state": "TN",
+    "slide5_score": 25.91,
+    "near_partner": false,
+    "residual_points": 2.28
+   },
+   {
+    "leaid": "3500060",
+    "district": "ALBUQUERQUE",
+    "state": "NM",
+    "slide5_score": 28.07,
+    "near_partner": true,
+    "residual_points": 2.92
+   },
+   {
+    "leaid": "0634410",
+    "district": "San Francisco Unified",
+    "state": "CA",
+    "slide5_score": 29.02,
+    "near_partner": true,
+    "residual_points": 0.95
+   },
+   {
+    "leaid": "4900360",
+    "district": "Granite District",
+    "state": "UT",
+    "slide5_score": 29.28,
+    "near_partner": false,
+    "residual_points": 3.55
+   }
+  ],
+  "H": [
+   {
+    "leaid": "4819650",
+    "district": "FORT BEND ISD",
+    "state": "TX",
+    "slide5_score": 5.12,
+    "near_partner": true,
+    "residual_points": -1.88
+   },
+   {
+    "leaid": "5103130",
+    "district": "Prince William County Public Schools",
+    "state": "VA",
+    "slide5_score": 6.69,
+    "near_partner": true,
+    "residual_points": -1.57
+   },
+   {
+    "leaid": "0614550",
+    "district": "Fresno Unified",
+    "state": "CA",
+    "slide5_score": 9.68,
+    "near_partner": false,
+    "residual_points": -2.22
+   },
+   {
+    "leaid": "1201080",
+    "district": "LEE",
+    "state": "FL",
+    "slide5_score": 13.28,
+    "near_partner": false,
+    "residual_points": -1.87
+   },
+   {
+    "leaid": "0622500",
+    "district": "Long Beach Unified",
+    "state": "CA",
+    "slide5_score": 14.68,
+    "near_partner": true,
+    "residual_points": -1.97
+   },
+   {
+    "leaid": "4808940",
+    "district": "AUSTIN ISD",
+    "state": "TX",
+    "slide5_score": 15.31,
+    "near_partner": false,
+    "residual_points": -2.12
+   }
+  ]
+ }
+}

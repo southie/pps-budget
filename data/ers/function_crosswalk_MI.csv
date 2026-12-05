@@ -1,0 +1,19 @@
+state,function_code,function_name,ers_category,note
+MI,11x,Basic programs (instruction),school,K-12 classroom instruction
+MI,12x,"Added needs (special education, compensatory, CTE)",school,includes center-based special education
+MI,13x,Adult education,excluded,ERS covers K-12
+MI,21x,Pupil services,school,"counselors, social workers, nurses, psychologists, speech (ERS places psychologists and therapists in shared services)"
+MI,22x,Instructional staff support,school_on_central,"curriculum, instructional improvement, libraries, instruction-related technology: mostly central staff serving schools"
+MI,23x,General administration,lm,"board (231) and executive administration (232: superintendent, deputies)"
+MI,24x,School administration,school,principals' offices
+MI,25x,Business administration,lm,"fiscal services, purchasing, internal services"
+MI,26x,Operations and maintenance,operations,salaries not published
+MI,27x,Pupil transportation,operations,
+MI,28x-29x,Central and other support services (less athletics and food),shared_services,"mixed: 283 HR, 282 communications, 281 planning are L&M; 284 data processing is shared services. Upper bound for L&M"
+MI,293,Athletics,excluded,ERS excludes extracurricular
+MI,297,Food service,operations,
+MI,3xx,Community services,excluded,
+MI,45x,Facilities acquisition,excluded,capital
+MI,BEN-1xx,"Employee benefits, instruction (memo: inside function totals)",excluded,"memo row, already in 11x-13x"
+MI,BEN-2xx,"Employee benefits, support services (memo: inside function totals)",excluded,"memo row, already in 2xx and 45x"
+MI,CAP,Capital outlay (object 6xxx),excluded,capital

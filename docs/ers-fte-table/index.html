@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERS Staffing Table</title>
+<style>
+:root { --bg:#fff; --text:#1d1d1f; --muted:#5f6368; --line:#dadce0; --soft:#f4f6f8; --hl:#fff6e0; --link:#0b57d0;
+  --kE:#e65100; --kS:#ad1457; --kT:#6a1b9a; --kL:#2e7d32; --kB:#0d47a1; --kX:#5a5a5a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#16181b; --text:#e8eaed; --muted:#a0a4a8; --line:#3a3d41; --soft:#1f2226;
+  --hl:#3a3220; --link:#8ab4f8; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+main { max-width:1180px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:1.6rem; margin:0 0 4px; } h2 { font-size:1.2rem; margin:40px 0 8px; } h3 { margin:0; font-size:1.05rem; }
+p { margin:8px 0; } a { color:var(--link); }
+.sub { color:var(--muted); margin:0 0 20px; }
+.tw { overflow-x:auto; border:1px solid var(--line); border-radius:8px; }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }
+th:first-child, td:first-child { text-align:left; }
+thead th { background:var(--soft); vertical-align:bottom; white-space:normal; min-width:110px; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom:0; }
+.main a.colhead { font-weight:600; text-decoration:underline dotted; }
+.main a.cell { color:inherit; text-decoration:none; display:block; }
+.main a.cell:hover { text-decoration:underline; }
+.main td.active, .main thead th.active { background:var(--hl); }
+tbody th { font-weight:400; }
+tr.pps th, tr.pps td { font-weight:600; }
+tr.pps25 th, tr.pps25 td { color:var(--muted); border-top:2px solid var(--line); }
+tr.pps27 th, tr.pps27 td { font-style:italic; background:var(--soft); }
+tr.pps27 th a { color:inherit; }
+tr.med th, tr.med td { background:var(--soft); font-weight:600; }
+.dir { display:block; font-weight:400; font-size:.78rem; color:var(--muted); margin-top:2px; }
+.rank { font-weight:400; color:var(--muted); font-size:.9em; }
+.note { color:var(--muted); font-size:.9rem; }
+.small { font-size:.88rem; color:var(--muted); }
+.calc-sec { margin-top:16px; border:1px solid var(--line); border-left:4px solid var(--link); border-radius:8px; padding:14px 16px; }
+.calc-head { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:baseline; justify-content:space-between; margin-bottom:6px; }
+.calc { font-size:.92rem; } .calc thead th { min-width:0; }
+.f { font-family:ui-monospace,Consolas,monospace; font-size:.92em; background:var(--soft); padding:1px 6px; border-radius:4px; }
+.k { display:inline-block; min-width:1.4em; text-align:center; color:#fff; border-radius:4px; font:600 .8em/1.5 system-ui,sans-serif; padding:0 3px; }
+.kE { background:var(--kE); } .kS { background:var(--kS); } .kT { background:var(--kT); } .kL { background:var(--kL); } .kB { background:var(--kB); } .kX { background:var(--kX); }
+.chip { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:0 10px; font-size:.88rem; text-decoration:none; margin-left:4px; }
+.legend { list-style:none; padding:0; margin:8px 0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap:4px 16px; font-size:.92rem; }
+.slide { margin:0 0 16px; border:1px solid var(--line); border-radius:8px; padding:12px 16px; }
+.slide .legend { grid-template-columns:1fr; }
+.slide.flash { outline:3px solid var(--link); outline-offset:2px; }
+ul.plain { margin:8px 0; padding-left:20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Where the staffing table's numbers come from</h1>
+<p class="sub">Every figure is calculated from ERS's "Budget Benchmarking, Fall 2026" slides for Portland Public Schools (PPS board meeting, Dec 1, 2026).
+The calculations and notes are independent, not ERS's or PPS's. ERS's deck is on PPS's BoardBook:
+<a href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">deck</a>, <a href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724065" target="_blank" rel="noopener">memo</a>.</p>
+
+<h2 id="table">Table</h2>
+<p class="note">Select a column heading or any value to see its calculation. Portland 2026's rank is among Portland 2026 and Districts A-H:
+lowest first for students per school-based FTE, highest first for the others. Portland 2025 is shown for reference and isn't ranked. Portland 2026 uses 2026-27 budgets, and Districts A-H and Portland 2025 use 2025-26 (slide 22).</p>
+<div class="tw main"><table class="main">
+<thead><tr><th scope="col">District</th><th scope="col"><a href="#calc-enr" class="colhead" data-calc="calc-enr">Enrollment (district-managed)</a><span class="dir">rank: highest first</span></th><th scope="col"><a href="#calc-schools" class="colhead" data-calc="calc-schools">Schools</a><span class="dir">rank: highest first</span></th><th scope="col"><a href="#calc-size" class="colhead" data-calc="calc-size">Average school size</a><span class="dir">rank: highest first</span></th><th scope="col"><a href="#calc-spsb" class="colhead" data-calc="calc-spsb">Students per school-based FTE</a><span class="dir">rank: lowest first</span></th><th scope="col"><a href="#calc-splm" class="colhead" data-calc="calc-splm">Students per L&amp;M FTE</a><span class="dir">rank: highest first</span></th><th scope="col"><a href="#calc-ratio" class="colhead" data-calc="calc-ratio">Ratio: school-based FTE per L&amp;M FTE</a><span class="dir">rank: highest first</span></th></tr></thead>
+<tbody><tr class="pps"><th scope="row"><b>Portland 2026</b></th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">39,805 <span class="rank">(7th of 9)</span></a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">82 <span class="rank">(6th of 9)</span></a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">484 <span class="rank">(6th of 9)</span></a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">10.5 <span class="rank">(8th of 9)</span></a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">128 <span class="rank">(6th of 9)</span></a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">12.2 <span class="rank">(6th of 9)</span></a></td></tr><tr><th scope="row">District A</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">24,104</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">50</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">482</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">11.0</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">130</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">11.8</a></td></tr><tr><th scope="row">District B</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">30,326</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">91</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">334</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">8.3</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">102</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">12.3</a></td></tr><tr><th scope="row">District C</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">41,669</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">71</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">584</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">8.6</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">193</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">22.3</a></td></tr><tr><th scope="row">District D</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">44,311</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">112</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">397</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">9.5</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">98</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">10.4</a></td></tr><tr><th scope="row">District E</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">45,535</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">54</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">847</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">9.9</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">267</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">27.0</a></td></tr><tr><th scope="row">District F</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">49,041</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">95</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">516</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">9.7</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">142</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">14.6</a></td></tr><tr><th scope="row">District G</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">64,279</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">124</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">517</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">9.1</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">91</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">10.0</a></td></tr><tr><th scope="row">District H</th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">74,624</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">86</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">866</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">10.3</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">257</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">25.0</a></td></tr><tr class="med"><th scope="row">Median of A-H</th><td>44,923</td><td>88</td><td>517</td><td>9.6</td><td>136</td><td>13.4</td></tr><tr class="pps25"><th scope="row"><b>Portland 2025</b> <span class="rank">(not ranked)</span></th><td><a href="#calc-enr" class="cell" data-calc="calc-enr">40,511</a></td><td><a href="#calc-schools" class="cell" data-calc="calc-schools">82</a></td><td><a href="#calc-size" class="cell" data-calc="calc-size">493</a></td><td><a href="#calc-spsb" class="cell" data-calc="calc-spsb">10.1</a></td><td><a href="#calc-splm" class="cell" data-calc="calc-splm">109</a></td><td><a href="#calc-ratio" class="cell" data-calc="calc-ratio">10.8</a></td></tr></tbody>
+</table></div>
+<p class="note">The median row is the median of Districts A-H for each column, taken separately. ERS's own "Median" columns are its
+weighted medians (slide 21), so they aren't used here.</p>
+
+<div id="calcs">
+<section class="calc-sec" id="calc-enr" hidden>
+  <div class="calc-head"><h3>Enrollment (district-managed)</h3><div>From <a class="chip" href="#slide-5" data-slide="5">slide 5</a> <a class="chip" href="#slide-6" data-slide="6">slide 6</a></div></div>
+  
+<p>Copied from slide 5's first row: <span class="f"><span class="k kE">E</span> enrollment (district-managed)</span>. These are K-12 students in the
+district's own schools. Charters and pre-K are left out (slide 22), and comparison districts are 2025-26. Slide 6's K-12 enrollment row
+gives the same figures rounded to thousands. Portland 2026's 39,805 is also the enrollment slide 6's bars are scaled to.</p><div class="tw"><table class="calc"><thead><tr><th></th><th>E: enrollment</th><th>Slide 6 (thousands)</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td><b>39,805</b></td><td>40K</td></tr><tr><td><b>Portland 2025</b></td><td><b>40,511</b></td><td>41K</td></tr><tr><td>District A</td><td><b>24,104</b></td><td>24K</td></tr><tr><td>District B</td><td><b>30,326</b></td><td>30K</td></tr><tr><td>District C</td><td><b>41,669</b></td><td>42K</td></tr><tr><td>District D</td><td><b>44,311</b></td><td>44K</td></tr><tr><td>District E</td><td><b>45,535</b></td><td>46K</td></tr><tr><td>District F</td><td><b>49,041</b></td><td>49K</td></tr><tr><td>District G</td><td><b>64,279</b></td><td>64K</td></tr><tr><td>District H</td><td><b>74,624</b></td><td>75K</td></tr></tbody></table></div>
+</section>
+<section class="calc-sec" id="calc-schools" hidden>
+  <div class="calc-head"><h3>Schools</h3><div>From <a class="chip" href="#slide-5" data-slide="5">slide 5</a></div></div>
+  
+<p>ERS gives no school counts. Each district's count follows from two rows of slide 5:
+<span class="f">Schools = <span class="k kE">E</span> enrollment &divide; <span class="k kS">S</span> average school size</span></p>
+<p>Slide 22 says school-level figures leave out alternative schools. If <span class="k kE">E</span> includes alternative-school students and <span class="k kS">S</span>
+doesn't, these counts are slightly high.</p><div class="tw"><table class="calc"><thead><tr><th></th><th>E: enrollment</th><th>S: average size</th><th>E / S</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td>39,805</td><td>484</td><td><b>82.2</b></td></tr><tr><td><b>Portland 2025</b></td><td>40,511</td><td>493</td><td><b>82.2</b></td></tr><tr><td>District A</td><td>24,104</td><td>482</td><td><b>50.0</b></td></tr><tr><td>District B</td><td>30,326</td><td>334</td><td><b>90.8</b></td></tr><tr><td>District C</td><td>41,669</td><td>584</td><td><b>71.4</b></td></tr><tr><td>District D</td><td>44,311</td><td>397</td><td><b>111.6</b></td></tr><tr><td>District E</td><td>45,535</td><td>847</td><td><b>53.8</b></td></tr><tr><td>District F</td><td>49,041</td><td>516</td><td><b>95.0</b></td></tr><tr><td>District G</td><td>64,279</td><td>517</td><td><b>124.3</b></td></tr><tr><td>District H</td><td>74,624</td><td>866</td><td><b>86.2</b></td></tr></tbody></table></div>
+</section>
+<section class="calc-sec" id="calc-size" hidden>
+  <div class="calc-head"><h3>Average school size</h3><div>From <a class="chip" href="#slide-5" data-slide="5">slide 5</a></div></div>
+  
+<p>Copied from slide 5's last row: <span class="f"><span class="k kS">S</span> average school size</span>. Per slide 22, alternative schools are left out.</p><div class="tw"><table class="calc"><thead><tr><th></th><th>S: average school size</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td><b>484</b></td></tr><tr><td><b>Portland 2025</b></td><td><b>493</b></td></tr><tr><td>District A</td><td><b>482</b></td></tr><tr><td>District B</td><td><b>334</b></td></tr><tr><td>District C</td><td><b>584</b></td></tr><tr><td>District D</td><td><b>397</b></td></tr><tr><td>District E</td><td><b>847</b></td></tr><tr><td>District F</td><td><b>516</b></td></tr><tr><td>District G</td><td><b>517</b></td></tr><tr><td>District H</td><td><b>866</b></td></tr></tbody></table></div>
+</section>
+<section class="calc-sec" id="calc-spsb" hidden>
+  <div class="calc-head"><h3>Students per school-based FTE</h3><div>From <a class="chip" href="#slide-18" data-slide="18">slide 18</a> <a class="chip" href="#slide-5" data-slide="5">slide 5</a> <a class="chip" href="#slide-6" data-slide="6">slide 6</a></div></div>
+  
+<p><span class="f">Students per school-based FTE = 484 &divide; <span class="k kB">B</span> slide 18 bar</span></p>
+<p>Slide 18's title reads "School-Based Staff FTE / Average School Size", which suggests staff per school. The bars can't be that.
+With each district's own school size, the share of each district's staff that would have to be in schools comes out as below.
+District B would need more school staff than it has staff, and E and H would have only half their staff in schools.
+With every district multiplied by Portland 2026's 484, the shares are 76-90%. That range is consistent with slide 8, where
+Portland's school-reported plus school-on-central staff are 85.1% + 1.2% = 86.3%. So each bar is
+<span class="f"><span class="k kB">B</span> = school-based FTE &divide; students &times; 484</span>. Its inverse, times 484, is students per
+school-based FTE.</p>
+<p class="small">Share if per actual school = B &divide; (T &divide; 39,805 &times; S). Share if per student &times; 484 = B &divide; (T &divide; 39,805 &times; 484).
+T is slide 6. Bars are whole numbers, so each result is accurate to about 1%. Portland 2025 also uses 484. With its own 2025 average size
+of 493 it would be 10.3.</p><div class="tw"><table class="calc"><thead><tr><th></th><th>B: slide 18 bar</th><th>484 / B</th><th>School share if per actual school</th><th>School share if per student x 484</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td>46</td><td><b>10.52</b></td><td>85%</td><td>85%</td></tr><tr><td><b>Portland 2025</b></td><td>48</td><td><b>10.08</b></td><td>83%</td><td>84%</td></tr><tr><td>District A</td><td>44</td><td><b>11.00</b></td><td>83%</td><td>83%</td></tr><tr><td>District B</td><td>58</td><td><b>8.34</b></td><td>116%</td><td>80%</td></tr><tr><td>District C</td><td>56</td><td><b>8.64</b></td><td>74%</td><td>89%</td></tr><tr><td>District D</td><td>51</td><td><b>9.49</b></td><td>92%</td><td>76%</td></tr><tr><td>District E</td><td>49</td><td><b>9.88</b></td><td>49%</td><td>86%</td></tr><tr><td>District F</td><td>50</td><td><b>9.68</b></td><td>78%</td><td>83%</td></tr><tr><td>District G</td><td>53</td><td><b>9.13</b></td><td>71%</td><td>76%</td></tr><tr><td>District H</td><td>47</td><td><b>10.30</b></td><td>50%</td><td>90%</td></tr></tbody></table></div>
+</section>
+<section class="calc-sec" id="calc-splm" hidden>
+  <div class="calc-head"><h3>Students per L&amp;M FTE</h3><div>From <a class="chip" href="#slide-5" data-slide="5">slide 5</a> <a class="chip" href="#slide-6" data-slide="6">slide 6</a> <a class="chip" href="#slide-10" data-slide="10">slide 10</a></div></div>
+  
+<p>Slide 6 gives total FTE as if every district had Portland 2026's enrollment (39,805). Undoing that scaling and taking slide 10's share gives
+each district's L&M FTE:</p>
+<p><span class="f">Actual total FTE = <span class="k kT">T</span> &times; <span class="k kE">E</span> &divide; 39,805</span><br>
+<span class="f">L&amp;M FTE = <span class="k kL">L</span> &times; actual total FTE</span><br>
+<span class="f">Students per L&amp;M FTE = <span class="k kE">E</span> &divide; L&amp;M FTE = 39,805 &divide; (<span class="k kL">L</span> &times; <span class="k kT">T</span>)</span></p>
+<p>Check: this gives Portland 2026 311 L&amp;M FTE. Slide 10's note says 312. For Portland 2025 it gives
+372 against the note's 368, inside the rounding of 7.8%. Slide 10's shares are rounded to 0.1 point, so each
+result is accurate to about 1-2% (E's 3.2% to about 1.6%).</p><div class="tw"><table class="calc"><thead><tr><th></th><th>E: enrollment</th><th>T: slide 6</th><th>Actual total FTE</th><th>L: slide 10</th><th>L&amp;M FTE</th><th>E / L&amp;M FTE</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td>39,805</td><td>4,437</td><td>4,437</td><td>7.0%</td><td>311</td><td><b>128.2</b></td></tr><tr><td><b>Portland 2025</b></td><td>40,511</td><td>4,687</td><td>4,770</td><td>7.8%</td><td>372</td><td><b>108.9</b></td></tr><tr><td>District A</td><td>24,104</td><td>4,383</td><td>2,654</td><td>7.0%</td><td>186</td><td><b>129.7</b></td></tr><tr><td>District B</td><td>30,326</td><td>5,981</td><td>4,557</td><td>6.5%</td><td>296</td><td><b>102.4</b></td></tr><tr><td>District C</td><td>41,669</td><td>5,161</td><td>5,403</td><td>4.0%</td><td>216</td><td><b>192.8</b></td></tr><tr><td>District D</td><td>44,311</td><td>5,540</td><td>6,167</td><td>7.3%</td><td>450</td><td><b>98.4</b></td></tr><tr><td>District E</td><td>45,535</td><td>4,665</td><td>5,337</td><td>3.2%</td><td>171</td><td><b>266.6</b></td></tr><tr><td>District F</td><td>49,041</td><td>4,932</td><td>6,076</td><td>5.7%</td><td>346</td><td><b>141.6</b></td></tr><tr><td>District G</td><td>64,279</td><td>5,729</td><td>9,251</td><td>7.6%</td><td>703</td><td><b>91.4</b></td></tr><tr><td>District H</td><td>74,624</td><td>4,295</td><td>8,052</td><td>3.6%</td><td>290</td><td><b>257.4</b></td></tr></tbody></table></div>
+</section>
+<section class="calc-sec" id="calc-ratio" hidden>
+  <div class="calc-head"><h3>Ratio: school-based FTE per L&amp;M FTE</h3><div>From <a class="chip" href="#slide-5" data-slide="5">slide 5</a> <a class="chip" href="#slide-6" data-slide="6">slide 6</a> <a class="chip" href="#slide-10" data-slide="10">slide 10</a> <a class="chip" href="#slide-18" data-slide="18">slide 18</a></div></div>
+  
+<p><span class="f">Ratio = students per L&amp;M FTE &divide; students per school-based FTE</span><br>
+equivalently <span class="f">school-based FTE &divide; L&amp;M FTE</span>, where school-based FTE = <span class="k kB">B</span> &divide; 484 &times; <span class="k kE">E</span>.</p>
+<p>The number of schools cancels, so this is also L&amp;M FTE per school compared with school-based FTE per school. One caveat:
+the school-based figure leaves out alternative schools (slide 22) and the L&amp;M figure doesn't.</p><div class="tw"><table class="calc"><thead><tr><th></th><th>Students per L&amp;M FTE</th><th>Students per school-based FTE</th><th>Ratio</th><th>School-based FTE</th><th>L&amp;M FTE</th><th>L&amp;M FTE per school</th><th>School-based FTE per school</th></tr></thead><tbody><tr><td><b>Portland 2026</b></td><td>128.2</td><td>10.52</td><td><b>12.18</b></td><td>3,783</td><td>311</td><td>3.8</td><td>46.0</td></tr><tr><td><b>Portland 2025</b></td><td>108.9</td><td>10.08</td><td><b>10.80</b></td><td>4,018</td><td>372</td><td>4.5</td><td>48.9</td></tr><tr><td>District A</td><td>129.7</td><td>11.00</td><td><b>11.79</b></td><td>2,191</td><td>186</td><td>3.7</td><td>43.8</td></tr><tr><td>District B</td><td>102.4</td><td>8.34</td><td><b>12.27</b></td><td>3,634</td><td>296</td><td>3.3</td><td>40.0</td></tr><tr><td>District C</td><td>192.8</td><td>8.64</td><td><b>22.31</b></td><td>4,821</td><td>216</td><td>3.0</td><td>67.6</td></tr><tr><td>District D</td><td>98.4</td><td>9.49</td><td><b>10.37</b></td><td>4,669</td><td>450</td><td>4.0</td><td>41.8</td></tr><tr><td>District E</td><td>266.6</td><td>9.88</td><td><b>27.00</b></td><td>4,610</td><td>171</td><td>3.2</td><td>85.8</td></tr><tr><td>District F</td><td>141.6</td><td>9.68</td><td><b>14.63</b></td><td>5,066</td><td>346</td><td>3.6</td><td>53.3</td></tr><tr><td>District G</td><td>91.4</td><td>9.13</td><td><b>10.01</b></td><td>7,039</td><td>703</td><td>5.7</td><td>56.6</td></tr><tr><td>District H</td><td>257.4</td><td>10.30</td><td><b>25.00</b></td><td>7,247</td><td>290</td><td>3.4</td><td>84.1</td></tr></tbody></table></div>
+</section></div>
+
+<h2 id="key">Key to the letters</h2>
+<ul class="legend"><li><span class="k kE">E</span> District-managed enrollment (slide 5)</li><li><span class="k kS">S</span> Average school size (slide 5)</li><li><span class="k kT">T</span> Total FTE, scaled to Portland 2026 enrollment (slide 6)</li><li><span class="k kL">L</span> Share of staff in Leadership &amp; Management (slide 10)</li><li><span class="k kB">B</span> School-based staff bar (slide 18)</li><li><span class="k kX">X</span> Context used in the calculations</li></ul>
+<ul class="plain note">
+<li>Slide 6 is scaled to Portland 2026's enrollment of 39,805. Multiplying by E / 39,805 gives each district's actual total FTE.
+This reproduces the 312 L&amp;M FTE that slide 10 gives for Portland 2026.</li>
+<li>Slide 18's bars are school-based FTE per student &times; 484, not staff per actual school (see the Students per school-based FTE calculation).</li>
+<li>Slide 22 says school-level figures (slides 17-18 and average school size) leave out alternative schools. It also says charters,
+pre-K, operations staff, after-school coaches and substitutes are left out everywhere.</li>
+</ul>
+
+<h2 id="annotated">Notes on the slides used</h2>
+<p class="note">What each lettered figure is on ERS's slides and how the table uses it. The slides themselves are in
+<a href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">ERS's deck on PPS's BoardBook</a>.</p>
+
+<section id="slide-5" class="slide">
+  <h3>Slide 5 <a class="chip" href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">open the deck</a></h3>
+  <ul class="legend"><li><span class="k kE">E</span> District-managed enrollment (K-12, charters and pre-K excluded). Used for: the Enrollment column; Schools = E / S; Students per L&amp;M FTE; Portland 2026&#x27;s 39,805 is the enrollment slide 6 is scaled to.</li><li><span class="k kS">S</span> Average school size (alternative schools excluded, slide 22). Used for: Schools = E / S; the Average school size column; Portland 2026&#x27;s 484 is slide 18&#x27;s multiplier.</li></ul>
+</section>
+<section id="slide-6" class="slide">
+  <h3>Slide 6 <a class="chip" href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">open the deck</a></h3>
+  <ul class="legend"><li><span class="k kT">T</span> Total FTE as if each district had Portland 2026&#x27;s enrollment (39,805). Actual total FTE = T x E / 39,805. Used for: Students per L&amp;M FTE.</li><li><span class="k kX">X</span> The title and the &quot;How to read&quot; box say the bars are scaled to &quot;your district&#x27;s enrollment&quot; (Portland 2026: E = 39,805).</li></ul>
+</section>
+<section id="slide-10" class="slide">
+  <h3>Slide 10 <a class="chip" href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">open the deck</a></h3>
+  <ul class="legend"><li><span class="k kL">L</span> Share of all staff in Leadership &amp; Management. L&amp;M FTE = L x actual total FTE. Used for: Students per L&amp;M FTE. (Portland 2021 and ERS&#x27;s weighted Median are not used.)</li><li><span class="k kX">X</span> Check: the note gives Portland 2026 312 L&amp;M FTE; L x T x E / 39,805 gives 311 (7.0% is rounded).</li></ul>
+</section>
+<section id="slide-18" class="slide">
+  <h3>Slide 18 <a class="chip" href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060" target="_blank" rel="noopener">open the deck</a></h3>
+  <ul class="legend"><li><span class="k kB">B</span> School-based FTE per student x 484 (Portland 2026&#x27;s average school size), not FTE per actual school. Used for: Students per school-based FTE = 484 / B.</li><li><span class="k kX">X</span> The chart title reads as FTE per school, but with each district&#x27;s own school size the bars are impossible (District B would need 116% of its staff in schools).</li></ul>
+</section>
+</main>
+<script>
+(function () {
+  var secs = document.querySelectorAll('.calc-sec');
+  function show(id, scroll) {
+    secs.forEach(function (s) { s.hidden = s.id !== id; });
+    document.querySelectorAll('.main th, .main td').forEach(function (c) { c.classList.remove('active'); });
+    var col = -1;
+    document.querySelectorAll('.main thead th').forEach(function (th, i) {
+      var a = th.querySelector('a'); if (a && a.dataset.calc === id) { col = i; th.classList.add('active'); }
+    });
+    if (col > 0) document.querySelectorAll('.main tbody tr').forEach(function (tr) {
+      var c = tr.children[col]; if (c) c.classList.add('active');
+    });
+    var el = document.getElementById(id);
+    if (el && scroll) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (scroll && history.replaceState) history.replaceState(null, '', '#' + id);
+  }
+  document.querySelectorAll('[data-calc]').forEach(function (a) {
+    a.addEventListener('click', function (ev) { ev.preventDefault(); show(a.dataset.calc, true); });
+  });
+  document.querySelectorAll('[data-slide]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var f = document.getElementById('slide-' + a.dataset.slide);
+      if (!f) return; f.classList.add('flash'); setTimeout(function () { f.classList.remove('flash'); }, 1600);
+    });
+  });
+  var h = location.hash.slice(1);
+  show(/^calc-/.test(h) ? h : 'calc-enr', /^calc-/.test(h));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+state,school_year,state_dist_code,district,leaid,k12_total,prek,charter_k12,k12_district_managed,source_url
+OR,2025-26,2063,Adel SD 21,4100990,13.0,,0.0,13.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2113,Adrian SD 61,4101020,296.0,,0.0,296.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1899,Alsea SD 7J,4101200,221.0,,221.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2252,Amity SD 4J,4101230,798.0,,0.0,798.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2111,Annex SD 29,4101350,121.0,,121.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2005,Arlington SD 3,4101470,112.0,,112.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2115,Arock SD 81,4101500,15.0,,0.0,15.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2041,Ashland SD 5,4101560,2203.0,,0.0,2203.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2051,Ashwood SD 8,4101590,1.0,,0.0,1.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1933,Astoria SD 1,4101620,1731.0,,0.0,1731.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2208,Athena-Weston SD 29RJ,4101660,479.0,,0.0,479.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1894,Baker SD 5J,4101710,5867.0,,4343.0,1524.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1969,Bandon SD 54,4101800,617.0,,0.0,617.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2240,Banks SD 13,4101830,1066.0,,0.0,1066.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2243,Beaverton SD 48J,4101920,36564.0,,813.0,35751.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1976,Bend-LaPine Administrative SD 1,4101980,16505.0,,409.0,16096.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2088,Bethel SD 52,4102040,4914.0,,0.0,4914.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2095,Blachly SD 90,4102160,371.0,,371.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2052,Black Butte SD 41,4102190,29.0,,0.0,29.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1974,Brookings-Harbor SD 17C,4102310,1220.0,,0.0,1220.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1896,Burnt River SD 30J,4101740,54.0,,54.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2046,Butte Falls SD 91,4102580,100.0,,100.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1995,Camas Valley SD 21J,4102610,188.0,,188.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1929,Canby SD 86,4102640,4075.0,,0.0,4075.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2139,Cascade SD 5,4102780,2799.0,,0.0,2799.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2185,Centennial SD 28J,4102800,5298.0,,0.0,5298.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1972,Central Curry SD 1,4105760,366.0,,0.0,366.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2105,Central Linn SD 552,4102910,451.0,,0.0,451.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2042,Central Point SD 6,4102940,4747.0,,0.0,4747.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2191,Central SD 13J,4102840,2951.0,,0.0,2951.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1902,Clackamas ESD,4180505,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1945,Clatskanie SD 6J,4103260,739.0,,0.0,739.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1927,Colton SD 53,4103270,579.0,,2.0,577.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2006,Condon SD 25J,4103330,130.0,,0.0,130.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1965,Coos Bay SD 9,4103660,2854.0,,248.0,2606.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1964,Coquille SD 8,4103390,1201.0,,0.0,1201.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2186,Corbett SD 39,4103420,1187.0,,1187.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1901,Corvallis SD 509J,4103480,5858.0,,108.0,5750.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2216,Cove SD 15,4103540,271.0,,271.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2086,Creswell SD 40,4103690,1073.0,,0.0,1073.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1970,Crook County SD,4103720,3240.0,,205.0,3035.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2089,Crow-Applegate-Lorane SD 66,4103780,353.0,,0.0,353.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2050,Culver SD 4,4103840,624.0,,0.0,624.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2190,Dallas SD 2,4103860,2879.0,,478.0,2401.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2187,David Douglas SD 40,4103940,8559.0,,158.0,8401.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2253,Dayton SD 8,4103990,822.0,,0.0,822.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2011,Dayville SD 16J,4104020,43.0,,0.0,43.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2017,Diamond SD 7,4104170,12.0,,0.0,12.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2021,Double O SD 28,4104290,6.0,,0.0,6.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1993,Douglas County SD 15,4103960,238.0,,238.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1991,Douglas County SD 4,4110710,5362.0,,0.0,5362.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1980,Douglas ESD,4100025,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2019,Drewsey SD 13,4104380,6.0,,0.0,6.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2229,Dufur SD 29,4104410,359.0,,0.0,359.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2043,Eagle Point SD 9,4104500,4047.0,,409.0,3638.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2203,Echo SD 5,4104530,332.0,,0.0,332.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2217,Elgin SD 23,4104590,352.0,,0.0,352.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1998,Elkton SD 34,4104620,203.0,,203.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2221,Enterprise SD 21,4105080,425.0,,0.0,425.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1930,Estacada SD 108,4104700,3354.0,,1378.0,1976.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2082,Eugene SD 4J,4104740,15476.0,,869.0,14607.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2193,Falls City SD 57,4100003,177.0,,0.0,177.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2084,Fern Ridge SD 28J,4104950,1359.0,,84.0,1275.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2241,Forest Grove SD 15,4105160,5601.0,,199.0,5402.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2248,Fossil SD 21J,4105250,3312.0,,3312.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2020,Frenchglen SD 16,4105310,1.0,,0.0,1.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2245,Gaston SD 511J,4105430,425.0,,0.0,425.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2137,Gervais SD 1,4100015,1217.0,,313.0,904.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1931,Gladstone SD 115,4105610,1564.0,,0.0,1564.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2000,Glendale SD 77,4105640,269.0,,269.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1992,Glide SD 12,4105670,757.0,,0.0,757.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2054,Grants Pass SD 7,4105910,5402.0,,0.0,5402.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2100,Greater Albany Public SD 8J,4101120,8393.0,,0.0,8393.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2183,Gresham-Barlow SD 10J,4106000,11261.0,,1339.0,9922.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2014,Harney County SD 3,4102490,670.0,,0.0,670.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2015,Harney County SD 4,4103600,1084.0,,900.0,184.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2023,Harney County Union High SD 1J,4103630,1593.0,,1510.0,83.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2114,Harper SD 66,4106120,269.0,,269.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2099,Harrisburg SD 7J,4100019,869.0,,0.0,869.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2201,Helix SD 1,4106270,188.0,,188.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2206,Hermiston SD 8,4106300,5230.0,,0.0,5230.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1975,High Desert ESD,4180070,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2239,Hillsboro SD 1J,4100023,18240.0,,468.0,17772.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2024,Hood River County SD,4106510,3549.0,,0.0,3549.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1895,Huntington SD 16J,4106600,75.0,,75.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2215,Imbler SD 11,4106630,284.0,,284.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2200,InterMountain ESD,4100036,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,3997,Ione SD R2,4100047,129.0,,129.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2053,Jefferson County SD 509J,4106740,2687.0,,0.0,2687.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2140,Jefferson SD 14J,4106710,656.0,,0.0,656.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1934,Jewell SD 8,4106750,108.0,,0.0,108.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2008,John Day SD 3,4106780,468.0,,0.0,468.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2107,Jordan Valley SD 3,4106820,57.0,,0.0,57.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2219,Joseph SD 6,4106870,249.0,,243.0,6.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2091,Junction City SD 69,4106930,1526.0,,0.0,1526.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2109,Juntura SD 12,4106960,12.0,,0.0,12.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2057,Klamath County SD,4107020,6737.0,,0.0,6737.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2056,Klamath Falls City Schools,4107080,2552.0,,0.0,2552.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2262,Knappa SD 4,4100040,412.0,,0.0,412.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2212,La Grande SD 1,4107200,1986.0,,0.0,1986.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2059,Lake County SD 7,4107280,628.0,,0.0,628.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1923,Lake Oswego SD 7J,4107230,6753.0,,23.0,6730.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2064,Lane ESD,4100032,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2101,Lebanon Community SD 9,4107380,3888.0,,373.0,3515.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2097,Lincoln County SD,4107500,4639.0,,412.0,4227.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2098,Linn Benton Lincoln ESD,4100033,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2012,Long Creek SD 17,4107530,21.0,,0.0,21.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2092,Lowell SD 71,4107590,882.0,,555.0,327.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2085,Mapleton SD 32,4107710,143.0,,0.0,143.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2094,Marcola SD 79J,4107740,987.0,,714.0,273.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2090,McKenzie SD 68,4107980,192.0,,192.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2256,McMinnville SD 40,4108010,6033.0,,0.0,6033.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2048,Medford SD 549C,4108040,13529.0,,2095.0,11434.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2205,Milton-Freewater Unified SD 7,4108160,1544.0,,0.0,1544.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2249,Mitchell SD 55,4108280,1807.0,,1751.0,56.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1925,Molalla River SD 35,4108310,2495.0,,218.0,2277.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1898,Monroe SD 1J,4108430,351.0,,0.0,351.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2010,Monument SD 8,4108460,59.0,,0.0,59.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2147,Morrow SD 1,4108520,2185.0,,0.0,2185.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2145,Mt Angel SD 91,4108550,675.0,,0.0,675.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2148,Multnomah ESD,4180180,15.0,,0.0,15.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1968,Myrtle Point SD 41,4100640,547.0,,0.0,547.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2198,Neah-Kah-Nie SD 56,4108650,705.0,,0.0,705.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2199,Nestucca Valley SD 101J,4108700,488.0,,0.0,488.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2254,Newberg SD 29J,4108720,3866.0,,0.0,3866.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1966,North Bend SD 13,4108820,2698.0,,837.0,1861.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1924,North Clackamas SD 12,4108830,16793.0,,1338.0,15455.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1996,North Douglas SD 22,4104350,329.0,,0.0,329.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2061,North Lake SD 14,4111400,211.0,,0.0,211.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2141,North Marion SD 15,4108880,1571.0,,0.0,1571.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2214,North Powder SD 8J,4108940,246.0,,246.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2143,North Santiam SD 29J,4100020,2078.0,,0.0,2078.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,4131,North Wasco County SD 21,4100048,2839.0,,189.0,2650.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2230,Northwest Regional ESD,4100022,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2110,Nyssa SD 26,4109000,2292.0,,0.0,2292.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1990,Oakland SD 1,4109120,679.0,,0.0,679.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2093,Oakridge SD 76,4109150,490.0,,0.0,490.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,3476,ODE JDEP District,4100045,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,3477,ODE YCEP District,4100043,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2108,Ontario SD 8C,4109270,2056.0,,0.0,2056.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1928,Oregon City SD 62,4109330,6967.0,,949.0,6018.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1926,Oregon Trail SD 46,4110890,4142.0,,252.0,3890.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2060,Paisley SD 11,4109430,299.0,,299.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2181,Parkrose SD 3,4109480,2715.0,,0.0,2715.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2207,Pendleton SD 16,4109510,2835.0,,67.0,2768.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2192,Perrydale SD 21,4109530,316.0,,0.0,316.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1900,Philomath SD 17J,4109600,1633.0,,204.0,1429.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2039,Phoenix-Talent SD 4,4109630,2240.0,,75.0,2165.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2202,Pilot Rock SD 2,4109660,275.0,,0.0,275.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2016,Pine Creek SD 5,4109690,2.0,,0.0,2.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1897,Pine Eagle SD 61,4109720,208.0,,208.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2047,Pinehurst SD 94,4109750,16.0,,0.0,16.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2081,Pleasant Hill SD 1,4109870,955.0,,0.0,955.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2062,Plush SD 18,4109960,9.0,,0.0,9.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1973,Port Orford-Langlois SD 2CJ,4110020,228.0,,0.0,228.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2180,Portland SD 1J,4110040,41251.0,,1302.0,39949.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1967,Powers SD 31,4110080,112.0,,0.0,112.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2009,Prairie City SD 4,4110110,1567.0,,1315.0,252.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2045,Prospect SD 59,4110200,224.0,,224.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1946,Rainier SD 13,4103265,765.0,,0.0,765.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1977,Redmond SD 2J,4110350,7005.0,,904.0,6101.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2001,Reedsport SD 105,4110410,535.0,,535.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2182,Reynolds SD 7,4110520,9529.0,,1252.0,8277.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1999,Riddle SD 70,4110530,353.0,,0.0,353.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2188,Riverdale SD 51J,4110560,574.0,,0.0,574.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2044,Rogue River SD 35,4110680,1019.0,,225.0,794.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2142,Salem-Keizer SD 24J,4110820,36650.0,,630.0,36020.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2104,Santiam Canyon SD 129J,4108100,3076.0,,2511.0,565.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1944,Scappoose SD 1J,4110980,3636.0,,274.0,3362.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2103,Scio SD 95,4111040,1999.0,,1330.0,669.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1935,Seaside SD 10,4111100,1425.0,,34.0,1391.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2257,Sheridan SD 48J,4111220,1023.0,,352.0,671.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2195,Sherman County SD,4111250,281.0,,0.0,281.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2244,Sherwood SD 88J,4111290,4769.0,,217.0,4552.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2138,Silver Falls SD 4J,4111450,3658.0,,225.0,3433.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1978,Sisters SD 6,4111490,1171.0,,0.0,1171.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2096,Siuslaw SD 97J,4105100,1178.0,,0.0,1178.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2022,South Harney SD 33,4105020,9.0,,0.0,9.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2087,South Lane SD 45J3,4111580,2636.0,,509.0,2127.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1994,South Umpqua SD 19,4111610,1393.0,,0.0,1393.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2225,South Wasco County SD 1,4100021,209.0,,0.0,209.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2025,Southern Oregon ESD,4100029,0.0,,0.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2247,Spray SD 1,4111640,58.0,,10.0,48.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2083,Springfield SD 19,4111670,8636.0,,214.0,8422.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1948,St Helens SD 502,4111720,2662.0,,158.0,2504.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2144,St Paul SD 45,4111760,287.0,,0.0,287.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2209,Stanfield SD 61,4111790,520.0,,0.0,520.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2018,Suntex SD 10,4111910,5.0,,0.0,5.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2003,Sutherlin SD 130,4111940,1260.0,,0.0,1260.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2102,Sweet Home SD 55,4111970,2200.0,,146.0,2054.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2055,Three Rivers/Josephine County SD,4106900,4518.0,,451.0,4067.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2242,Tigard-Tualatin SD 23J,4112240,10944.0,,217.0,10727.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2197,Tillamook SD 9,4112320,2011.0,,0.0,2011.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2222,Troy SD 54,4112360,5.0,,0.0,5.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2210,Ukiah SD 80R,4112540,28.0,,28.0,0.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2204,Umatilla SD 6R,4112600,1462.0,,0.0,1462.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2213,Union SD 5,4112690,381.0,,0.0,381.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2116,Vale SD 84,4100014,871.0,,0.0,871.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1947,Vernonia SD 47J,4112930,583.0,,0.0,583.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2220,Wallowa SD 12,4112990,199.0,,0.0,199.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1936,Warrenton-Hammond SD 30,4113080,841.0,,0.0,841.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1922,West Linn-Wilsonville SD 3J,4113170,8583.0,,106.0,8477.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2117,Willamette ESD,4100035,13.0,,0.0,13.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2255,Willamina SD 30J,4113350,750.0,,0.0,750.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2002,Winston-Dillard SD 116,4113490,1259.0,,0.0,1259.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2146,Woodburn SD 103,4113530,5107.0,,160.0,4947.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,2251,Yamhill Carlton SD 1,4100016,919.0,,0.0,919.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx
+OR,2025-26,1997,Yoncalla SD 32,4113650,255.0,,0.0,255.0,https://www.oregon.gov/ode/reports-and-data/students/Documents/fallmembershipreport_20252026.xlsx

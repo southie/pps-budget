@@ -1,0 +1,757 @@
+letter,leaid,lea_name,ncessch,school_name,level,grades,enrollment
+A,0802490,Boulder Valley School District No. Re2,080249000131,Nederland Middle-Senior High School,high,6.0-12.0,235.0
+A,0802490,Boulder Valley School District No. Re2,080249000465,New Vista High School,high,9.0-12.0,327.0
+A,0802490,Boulder Valley School District No. Re2,080249001632,Monarch High School,high,9.0-12.0,1431.0
+A,0802490,Boulder Valley School District No. Re2,080249000107,Centaurus High School,high,9.0-12.0,1557.0
+A,0802490,Boulder Valley School District No. Re2,080249000103,Broomfield High School,high,9.0-12.0,1693.0
+A,0802490,Boulder Valley School District No. Re2,080249000114,Fairview High School,high,9.0-12.0,1863.0
+A,0802490,Boulder Valley School District No. Re2,080249000101,Boulder High School,high,9.0-12.0,1939.0
+A,0802490,Boulder Valley School District No. Re2,080249000106,Casey Middle School,middle,6.0-8.0,363.0
+A,0802490,Boulder Valley School District No. Re2,080249000104,Manhattan Middle School of the Arts and Academics,middle,6.0-8.0,482.0
+A,0802490,Boulder Valley School District No. Re2,080249000132,Nevin Platt Middle School,middle,6.0-8.0,483.0
+A,0802490,Boulder Valley School District No. Re2,080249000102,Broomfield Heights Middle School,middle,6.0-8.0,490.0
+A,0802490,Boulder Valley School District No. Re2,080249000134,Southern Hills Middle School,middle,6.0-8.0,502.0
+A,0802490,Boulder Valley School District No. Re2,080249000108,Centennial Middle School,middle,6.0-8.0,598.0
+A,0802490,Boulder Valley School District No. Re2,080249000122,Angevine Middle School,middle,6.0-8.0,619.0
+A,0802490,Boulder Valley School District No. Re2,080249000125,Louisville Middle School,middle,6.0-8.0,626.0
+A,0802490,Boulder Valley School District No. Re2,080249006571,Mapleton Early Childhood Center,other,-1.0--1.0,68.0
+A,0802490,Boulder Valley School District No. Re2,080249000117,Gold Hill Elementary School,primary,0.0-5.0,10.0
+A,0802490,Boulder Valley School District No. Re2,080249000119,Jamestown Elementary School,primary,0.0-5.0,17.0
+A,0802490,Boulder Valley School District No. Re2,080249000115,Flatirons Elementary School,primary,0.0-5.0,163.0
+A,0802490,Boulder Valley School District No. Re2,080249000130,Nederland Elementary School,primary,-1.0-5.0,196.0
+A,0802490,Boulder Valley School District No. Re2,080249000129,Mesa Elementary School,primary,-1.0-5.0,250.0
+A,0802490,Boulder Valley School District No. Re2,080249000118,Heatherwood Elementary School,primary,-1.0-5.0,252.0
+A,0802490,Boulder Valley School District No. Re2,080249001630,Boulder Community School/Integrated Studies,primary,0.0-5.0,255.0
+A,0802490,Boulder Valley School District No. Re2,080249001243,High Peaks Elementary School,primary,0.0-5.0,257.0
+A,0802490,Boulder Valley School District No. Re2,080249000139,Whittier Elementary School,primary,0.0-5.0,269.0
+A,0802490,Boulder Valley School District No. Re2,080249000120,Kohl Elementary School,primary,-1.0-5.0,273.0
+A,0802490,Boulder Valley School District No. Re2,080249001227,Community Montessori School,primary,-1.0-6.0,277.0
+A,0802490,Boulder Valley School District No. Re2,080249000100,Birch Elementary School,primary,-1.0-5.0,299.0
+A,0802490,Boulder Valley School District No. Re2,080249000112,Eisenhower Elementary School,primary,-1.0-5.0,308.0
+A,0802490,Boulder Valley School District No. Re2,080249000111,Douglass Elementary School,primary,-1.0-5.0,313.0
+A,0802490,Boulder Valley School District No. Re2,080249001376,Coal Creek Elementary School,primary,-1.0-5.0,313.0
+A,0802490,Boulder Valley School District No. Re2,080249000099,Bear Creek Elementary School,primary,-1.0-5.0,318.0
+A,0802490,Boulder Valley School District No. Re2,080249001403,Alicia Sanchez International School,primary,-1.0-5.0,321.0
+A,0802490,Boulder Valley School District No. Re2,080249000128,Creekside Elementary School at Martin Park,primary,-1.0-5.0,359.0
+A,0802490,Boulder Valley School District No. Re2,080249000109,Columbine Elementary School,primary,-1.0-5.0,369.0
+A,0802490,Boulder Valley School District No. Re2,080249000113,Emerald Elementary School,primary,-1.0-5.0,383.0
+A,0802490,Boulder Valley School District No. Re2,080249000110,Crest View Elementary School,primary,0.0-5.0,390.0
+A,0802490,Boulder Valley School District No. Re2,080249000135,University Hill Elementary School,primary,-1.0-5.0,405.0
+A,0802490,Boulder Valley School District No. Re2,080249001518,Superior Elementary School,primary,0.0-5.0,418.0
+A,0802490,Boulder Valley School District No. Re2,080249000116,Foothill Elementary School,primary,0.0-5.0,419.0
+A,0802490,Boulder Valley School District No. Re2,080249006154,Fireside Elementary School,primary,-1.0-5.0,431.0
+A,0802490,Boulder Valley School District No. Re2,080249001365,Ryan Elementary School,primary,-1.0-5.0,436.0
+A,0802490,Boulder Valley School District No. Re2,080249006200,Pioneer Bilingual Elementary School,primary,-1.0-5.0,439.0
+A,0802490,Boulder Valley School District No. Re2,080249000124,Louisville Elementary School,primary,-1.0-5.0,449.0
+A,0802490,Boulder Valley School District No. Re2,080249000121,Lafayette Elementary School,primary,-1.0-5.0,497.0
+A,0802490,Boulder Valley School District No. Re2,080249001771,Eldorado K-8 School,primary,-1.0-8.0,529.0
+A,0802490,Boulder Valley School District No. Re2,080249001573,Monarch K-8 School,primary,-1.0-8.0,698.0
+A,0802490,Boulder Valley School District No. Re2,080249006716,Meadowlark School,primary,-1.0-8.0,747.0
+A,0802490,Boulder Valley School District No. Re2,080249001758,Aspen Creek K-8 School,primary,-1.0-8.0,844.0
+B,3904378,Cleveland Municipal,390437805603,Facing History High School@Charles Mooney,high,9.0-12.0,134.0
+B,3904378,Cleveland Municipal,390437805888,Lincoln West School of Science & Health,high,9.0-12.0,210.0
+B,3904378,Cleveland Municipal,390437805476,MC^2 STEM High School,high,9.0-12.0,215.0
+B,3904378,Cleveland Municipal,390437805538,Cleveland School of Architecture & Design,high,9.0-12.0,215.0
+B,3904378,Cleveland Municipal,390437805946,Campus International High School,high,9.0-12.0,227.0
+B,3904378,Cleveland Municipal,390437800444,Collinwood High School,high,9.0-12.0,228.0
+B,3904378,Cleveland Municipal,390437805950,Davis Aerospace & Maritime High School,high,9.0-12.0,257.0
+B,3904378,Cleveland Municipal,390437800485,Cleveland Early College High,high,9.0-12.0,262.0
+B,3904378,Cleveland Municipal,390437805339,The School of One,high,8.0-12.0,264.0
+B,3904378,Cleveland Municipal,390437805831,Cleveland High School for the Digital Arts,high,9.0-12.0,311.0
+B,3904378,Cleveland Municipal,390437805573,New Technology West,high,9.0-12.0,312.0
+B,3904378,Cleveland Municipal,390437805873,Lincoln West School Of Global Studies,high,9.0-12.0,314.0
+B,3904378,Cleveland Municipal,390437805414,Ginn Academy,high,9.0-12.0,330.0
+B,3904378,Cleveland Municipal,390437805951,Rhodes School of Environmental Studies,high,9.0-12.0,330.0
+B,3904378,Cleveland Municipal,390437800468,Glenville High School,high,9.0-12.0,339.0
+B,3904378,Cleveland Municipal,390437805821,Bard Early College Cleveland,high,9.0-12.0,344.0
+B,3904378,Cleveland Municipal,390437804208,Cleveland School Of The Arts High School,high,9.0-12.0,380.0
+B,3904378,Cleveland Municipal,390437805561,Cleveland School of Science & Medicine,high,9.0-12.0,384.0
+B,3904378,Cleveland Municipal,390437804151,Garrett Morgan School of Engineering & Innovation,high,9.0-12.0,425.0
+B,3904378,Cleveland Municipal,390437805920,John Adams College & Career Academy,high,9.0-12.0,437.0
+B,3904378,Cleveland Municipal,390437806035,Garrett Morgan School of Leadership and Innovation,high,9.0-12.0,440.0
+B,3904378,Cleveland Municipal,390437805868,John Marshall School of Engineering,high,9.0-12.0,459.0
+B,3904378,Cleveland Municipal,390437805867,John Marshall School of Business and Civic Leadership,high,9.0-12.0,485.0
+B,3904378,Cleveland Municipal,390437805865,John Marshall School of Information Technology,high,9.0-12.0,486.0
+B,3904378,Cleveland Municipal,390437800456,East Technical High School,high,9.0-12.0,487.0
+B,3904378,Cleveland Municipal,390437805947,Rhodes College and Career Academy,high,8.0-12.0,588.0
+B,3904378,Cleveland Municipal,390437800509,Max S Hayes High School,high,9.0-12.0,593.0
+B,3904378,Cleveland Municipal,390437805840,John F Kennedy High School,high,9.0-12.0,652.0
+B,3904378,Cleveland Municipal,390437800425,Bolton,other,-1.0-9.0,200.0
+B,3904378,Cleveland Municipal,390437800507,Mary B Martin School,other,-1.0-9.0,219.0
+B,3904378,Cleveland Municipal,390437800462,Albert Bushnell Hart,other,-1.0-9.0,249.0
+B,3904378,Cleveland Municipal,390437800448,Denison,other,-1.0-9.0,255.0
+B,3904378,Cleveland Municipal,390437805641,Euclid Park Elementary School,other,-1.0-9.0,266.0
+B,3904378,Cleveland Municipal,390437800524,Newton D Baker School,other,-1.0-9.0,324.0
+B,3904378,Cleveland Municipal,390437800542,Tremont Montessori School,other,-1.0-9.0,330.0
+B,3904378,Cleveland Municipal,390437800500,Franklin D. Roosevelt,other,-1.0-9.0,371.0
+B,3904378,Cleveland Municipal,390437800474,Harvey Rice Elementary School,other,-1.0-10.0,427.0
+B,3904378,Cleveland Municipal,390437800495,Luis Munoz Marin School,other,-1.0-9.0,483.0
+B,3904378,Cleveland Municipal,390437805624,Natividad Pagan International Newcomers Academy,other,-1.0-12.0,628.0
+B,3904378,Cleveland Municipal,390437800443,Clark School,other,-1.0-9.0,650.0
+B,3904378,Cleveland Municipal,390437800491,Kenneth W Clement,primary,0.0-8.0,143.0
+B,3904378,Cleveland Municipal,390437800544,Valley View Elementary School,primary,0.0-8.0,157.0
+B,3904378,Cleveland Municipal,390437800453,East Clark,primary,-1.0-8.0,158.0
+B,3904378,Cleveland Municipal,390437800730,Louisa May Alcott Elementary School,primary,0.0-5.0,159.0
+B,3904378,Cleveland Municipal,390437800434,Alfred Benesch,primary,0.0-8.0,214.0
+B,3904378,Cleveland Municipal,390437800729,Hannah Gibbons-Nottingham Elementary School,primary,-1.0-8.0,222.0
+B,3904378,Cleveland Municipal,390437800508,Mary M Bethune,primary,-1.0-8.0,229.0
+B,3904378,Cleveland Municipal,390437800527,Stephanie Tubbs Jones,primary,-1.0-8.0,230.0
+B,3904378,Cleveland Municipal,390437800499,Mary Church Terrell,primary,-1.0-8.0,235.0
+B,3904378,Cleveland Municipal,390437800505,Marion-Sterling Elementary School,primary,-1.0-8.0,236.0
+B,3904378,Cleveland Municipal,390437800513,Miles School,primary,-1.0-8.0,248.0
+B,3904378,Cleveland Municipal,390437800547,Walton School,primary,-1.0-8.0,252.0
+B,3904378,Cleveland Municipal,390437800436,Charles Dickens School,primary,-1.0-8.0,253.0
+B,3904378,Cleveland Municipal,390437800440,Whitney M Young,primary,-1.0-8.0,273.0
+B,3904378,Cleveland Municipal,390437800447,Daniel E Morgan School,primary,-1.0-8.0,274.0
+B,3904378,Cleveland Municipal,390437800525,Oliver Hazard Perry Elementary School,primary,-1.0-8.0,281.0
+B,3904378,Cleveland Municipal,390437800550,Waverly Elementary School,primary,-1.0-8.0,281.0
+B,3904378,Cleveland Municipal,390437805433,Douglas MacArthur,primary,-1.0-8.0,281.0
+B,3904378,Cleveland Municipal,390437800413,Adlai Stevenson School,primary,-1.0-8.0,295.0
+B,3904378,Cleveland Municipal,390437800449,Dike School of Arts,primary,-1.0-8.0,296.0
+B,3904378,Cleveland Municipal,390437800435,Charles A Mooney School,primary,-1.0-8.0,305.0
+B,3904378,Cleveland Municipal,390437805395,Warner Girls Leadership Academy,primary,-1.0-8.0,306.0
+B,3904378,Cleveland Municipal,390437800420,Anton Grdina,primary,-1.0-8.0,311.0
+B,3904378,Cleveland Municipal,390437800518,Mound Elementary School,primary,-1.0-8.0,318.0
+B,3904378,Cleveland Municipal,390437800464,George Washington Carver,primary,-1.0-8.0,327.0
+B,3904378,Cleveland Municipal,390437805637,Willson School,primary,-1.0-8.0,333.0
+B,3904378,Cleveland Municipal,390437800557,William C Bryant Elementary School,primary,-1.0-8.0,338.0
+B,3904378,Cleveland Municipal,390437800546,Wade Park,primary,-1.0-8.0,339.0
+B,3904378,Cleveland Municipal,390437800514,Miles Park School,primary,-1.0-8.0,343.0
+B,3904378,Cleveland Municipal,390437800504,Marion C Seltzer Elementary School,primary,-1.0-8.0,356.0
+B,3904378,Cleveland Municipal,390437800424,Benjamin Franklin,primary,-1.0-8.0,364.0
+B,3904378,Cleveland Municipal,390437800522,Nathan Hale School,primary,-1.0-8.0,364.0
+B,3904378,Cleveland Municipal,390437800515,Stonebrook-White Montessori,primary,-1.0-8.0,373.0
+B,3904378,Cleveland Municipal,390437800451,Memorial School,primary,-1.0-8.0,375.0
+B,3904378,Cleveland Municipal,390437800533,Robert H Jamison School,primary,-1.0-8.0,376.0
+B,3904378,Cleveland Municipal,390437800528,Paul L Dunbar Elementary School,primary,-1.0-8.0,384.0
+B,3904378,Cleveland Municipal,390437800418,Andrew J Rickoff,primary,-1.0-8.0,391.0
+B,3904378,Cleveland Municipal,390437800469,Halle,primary,-1.0-8.0,410.0
+B,3904378,Cleveland Municipal,390437800442,Clara E Westropp School,primary,-1.0-8.0,415.0
+B,3904378,Cleveland Municipal,390437805972,William Rainey Harper,primary,-1.0-8.0,423.0
+B,3904378,Cleveland Municipal,390437800430,Buhrer,primary,-1.0-8.0,424.0
+B,3904378,Cleveland Municipal,390437800534,Robinson G Jones Elementary School,primary,-1.0-8.0,445.0
+B,3904378,Cleveland Municipal,390437800540,Sunbeam,primary,-1.0-8.0,450.0
+B,3904378,Cleveland Municipal,390437800421,Artemus Ward,primary,-1.0-8.0,487.0
+B,3904378,Cleveland Municipal,390437800526,Orchard School,primary,-1.0-8.0,492.0
+B,3904378,Cleveland Municipal,390437800531,Riverside School,primary,-1.0-8.0,493.0
+B,3904378,Cleveland Municipal,390437800536,Scranton School,primary,-1.0-8.0,495.0
+B,3904378,Cleveland Municipal,390437800417,Almira,primary,-1.0-8.0,500.0
+B,3904378,Cleveland Municipal,390437800555,Wilbur Wright School,primary,-1.0-8.0,521.0
+B,3904378,Cleveland Municipal,390437805531,Garfield Elementary School,primary,-1.0-8.0,536.0
+B,3904378,Cleveland Municipal,390437800551,Joseph M Gallagher School,primary,-1.0-8.0,591.0
+B,3904378,Cleveland Municipal,390437805591,Campus International School,primary,0.0-8.0,690.0
+C,0607440,Capistrano Unified,060744000689,Dana Hills High,high,9.0-12.0,1725.0
+C,0607440,Capistrano Unified,060744000685,Capistrano Valley High,high,9.0-12.0,1991.0
+C,0607440,Capistrano Unified,060744008750,Tesoro High,high,9.0-12.0,2030.0
+C,0607440,Capistrano Unified,060744002328,Aliso Niguel High,high,9.0-12.0,2563.0
+C,0607440,Capistrano Unified,060744011854,San Juan Hills High,high,9.0-12.0,2641.0
+C,0607440,Capistrano Unified,060744000701,San Clemente High,high,9.0-12.0,2740.0
+C,0607440,Capistrano Unified,060744012093,Carl Hankey Middle,middle,6.0-8.0,181.0
+C,0607440,Capistrano Unified,060744011701,Arroyo Vista Middle,middle,6.0-8.0,329.0
+C,0607440,Capistrano Unified,060744014392,Esencia Middle,middle,6.0-8.0,349.0
+C,0607440,Capistrano Unified,060744011266,Vista del Mar Middle,middle,6.0-8.0,499.0
+C,0607440,Capistrano Unified,060744008539,Las Flores Middle,middle,6.0-8.0,593.0
+C,0607440,Capistrano Unified,060744000704,Shorecliffs Middle,middle,6.0-8.0,634.0
+C,0607440,Capistrano Unified,060744000696,Niguel Hills Middle,middle,6.0-8.0,693.0
+C,0607440,Capistrano Unified,060744002334,Aliso Viejo Middle,middle,6.0-8.0,803.0
+C,0607440,Capistrano Unified,060744008538,Don Juan Avila Middle,middle,6.0-8.0,863.0
+C,0607440,Capistrano Unified,060744007587,Bernice Ayer Middle,middle,6.0-8.0,919.0
+C,0607440,Capistrano Unified,060744000694,Marco Forster Middle,middle,6.0-8.0,930.0
+C,0607440,Capistrano Unified,060744011233,Ladera Ranch Middle,middle,6.0-8.0,1064.0
+C,0607440,Capistrano Unified,060744007270,Fred Newhart Middle,middle,6.0-8.0,1105.0
+C,0607440,Capistrano Unified,060744008752,Marblehead Elementary,primary,0.0-5.0,195.0
+C,0607440,Capistrano Unified,060744000691,Carl Hankey Elementary,primary,0.0-5.0,284.0
+C,0607440,Capistrano Unified,060744008540,Kinoshita Elementary,primary,0.0-5.0,302.0
+C,0607440,Capistrano Unified,060744000690,Del Obispo Elementary,primary,0.0-5.0,310.0
+C,0607440,Capistrano Unified,060744008541,Tijeras Creek Elementary,primary,0.0-5.0,315.0
+C,0607440,Capistrano Unified,060744000692,Harold Ambuehl Elementary,primary,0.0-5.0,324.0
+C,0607440,Capistrano Unified,060744003373,Clarence Lobo Elementary,primary,0.0-5.0,328.0
+C,0607440,Capistrano Unified,060744007187,Las Flores Elementary,primary,0.0-5.0,328.0
+C,0607440,Capistrano Unified,060744003367,Hidden Hills Elementary,primary,0.0-5.0,330.0
+C,0607440,Capistrano Unified,060744000698,Palisades Elementary,primary,0.0-5.0,332.0
+C,0607440,Capistrano Unified,060744009523,George White Elementary,primary,0.0-5.0,378.0
+C,0607440,Capistrano Unified,060744009745,Philip J. Reilly Elementary,primary,0.0-5.0,421.0
+C,0607440,Capistrano Unified,060744009118,Marian Bergeson Elementary,primary,0.0-5.0,423.0
+C,0607440,Capistrano Unified,060744003389,Wood Canyon Elementary,primary,0.0-5.0,425.0
+C,0607440,Capistrano Unified,060744007188,Wagon Wheel Elementary,primary,0.0-5.0,441.0
+C,0607440,Capistrano Unified,060744000705,Viejo Elementary,primary,0.0-5.0,447.0
+C,0607440,Capistrano Unified,060744010569,Laguna Niguel Elementary,primary,0.0-5.0,456.0
+C,0607440,Capistrano Unified,060744000699,Richard Henry Dana Elementary,primary,0.0-5.0,461.0
+C,0607440,Capistrano Unified,060744000686,Castille Elementary,primary,0.0-5.0,482.0
+C,0607440,Capistrano Unified,060744000745,Arroyo Vista Elementary,primary,0.0-5.0,508.0
+C,0607440,Capistrano Unified,060744000687,Concordia Elementary,primary,0.0-5.0,533.0
+C,0607440,Capistrano Unified,060744011268,Canyon Vista Elementary,primary,0.0-5.0,533.0
+C,0607440,Capistrano Unified,060744000695,Moulton Elementary,primary,0.0-5.0,538.0
+C,0607440,Capistrano Unified,060744003383,John Malcom Elementary,primary,0.0-5.0,553.0
+C,0607440,Capistrano Unified,060744006094,Oak Grove Elementary,primary,0.0-5.0,569.0
+C,0607440,Capistrano Unified,060744003361,Bathgate Elementary,primary,0.0-5.0,570.0
+C,0607440,Capistrano Unified,060744011248,Ladera Ranch Elementary,primary,0.0-5.0,580.0
+C,0607440,Capistrano Unified,060744009119,Truman Benedict Elementary,primary,0.0-5.0,602.0
+C,0607440,Capistrano Unified,060744008751,Chaparral Elementary,primary,0.0-5.0,604.0
+C,0607440,Capistrano Unified,060744000702,San Juan Elementary,primary,0.0-5.0,662.0
+C,0607440,Capistrano Unified,060744008537,Don Juan Avila Elementary,primary,0.0-5.0,672.0
+C,0607440,Capistrano Unified,060744011267,Vista del Mar Elementary,primary,0.0-5.0,692.0
+C,0607440,Capistrano Unified,060744000693,Las Palmas Elementary,primary,0.0-5.0,743.0
+C,0607440,Capistrano Unified,060744010984,Oso Grande Elementary,primary,0.0-5.0,867.0
+C,0607440,Capistrano Unified,060744014361,Esencia,primary,0.0-5.0,996.0
+D,3904380,Columbus City Schools District,390438004524,Columbus Africentric Early College High School,high,9.0-12.0,332.0
+D,3904380,Columbus City Schools District,390438000677,Marion-Franklin High School,high,9.0-12.0,430.0
+D,3904380,Columbus City Schools District,390438000624,East High School,high,9.0-12.0,431.0
+D,3904380,Columbus City Schools District,390438005592,Columbus International High School,high,9.0-12.0,540.0
+D,3904380,Columbus City Schools District,390438002560,Eastmoor Academy,high,9.0-12.0,584.0
+D,3904380,Columbus City Schools District,390438000590,Beechcroft High School,high,9.0-12.0,587.0
+D,3904380,Columbus City Schools District,390438000603,Centennial High School,high,9.0-12.0,702.0
+D,3904380,Columbus City Schools District,390438004236,Fort Hayes Arts and Academic HS,high,9.0-12.0,752.0
+D,3904380,Columbus City Schools District,390438000728,Walnut Ridge High School,high,9.0-12.0,775.0
+D,3904380,Columbus City Schools District,390438000672,Linden-McKinley STEM Academy,high,7.0-12.0,795.0
+D,3904380,Columbus City Schools District,390438000683,Mifflin High School,high,9.0-12.0,801.0
+D,3904380,Columbus City Schools District,390438000680,Columbus Alternative High School,high,9.0-12.0,820.0
+D,3904380,Columbus City Schools District,390438000733,West High School,high,9.0-12.0,846.0
+D,3904380,Columbus City Schools District,390438000654,Independence High School,high,9.0-12.0,852.0
+D,3904380,Columbus City Schools District,390438000714,South High School,high,7.0-12.0,873.0
+D,3904380,Columbus City Schools District,390438000595,Briggs High School,high,9.0-12.0,956.0
+D,3904380,Columbus City Schools District,390438000738,Whetstone High School,high,9.0-12.0,1017.0
+D,3904380,Columbus City Schools District,390438000691,Northland High School,high,9.0-12.0,1029.0
+D,3904380,Columbus City Schools District,390438005572,Columbus City Preparatory School for Boys,middle,6.0-8.0,106.0
+D,3904380,Columbus City Schools District,390438005610,Columbus City Preparatory School for Girls,middle,6.0-8.0,196.0
+D,3904380,Columbus City Schools District,390438005985,Columbus Africentric Early College Middle School,middle,6.0-8.0,198.0
+D,3904380,Columbus City Schools District,390438000598,Buckeye Middle School,middle,6.0-8.0,326.0
+D,3904380,Columbus City Schools District,390438000605,Champion Middle School,middle,6.0-8.0,338.0
+D,3904380,Columbus City Schools District,390438000660,Johnson Park Middle School,middle,6.0-8.0,349.0
+D,3904380,Columbus City Schools District,390438000684,Mifflin Alternative Middle School,middle,6.0-8.0,356.0
+D,3904380,Columbus City Schools District,390438000744,Yorktown Middle School,middle,6.0-8.0,362.0
+D,3904380,Columbus City Schools District,390438000737,Westmoor Middle School,middle,6.0-8.0,416.0
+D,3904380,Columbus City Schools District,390438000650,Hilltonia Middle School,middle,6.0-8.0,420.0
+D,3904380,Columbus City Schools District,390438000682,Medina Middle School,middle,6.0-8.0,438.0
+D,3904380,Columbus City Schools District,390438000731,Wedgewood Middle School,middle,6.0-8.0,476.0
+D,3904380,Columbus City Schools District,390438000703,Ridgeview Middle School,middle,6.0-8.0,485.0
+D,3904380,Columbus City Schools District,390438000711,Sherwood Middle School,middle,6.0-8.0,498.0
+D,3904380,Columbus City Schools District,390438000632,Arts Impact Middle School (Aims),middle,6.0-8.0,507.0
+D,3904380,Columbus City Schools District,390438006201,World Language Middle School,middle,6.0-8.0,536.0
+D,3904380,Columbus City Schools District,390438000620,Dominion Middle School,middle,6.0-8.0,745.0
+D,3904380,Columbus City Schools District,390438000743,Woodward Park Middle School,middle,6.0-8.0,836.0
+D,3904380,Columbus City Schools District,390438005934,Early Childhood Education and Family Center,other,-1.0--1.0,22.0
+D,3904380,Columbus City Schools District,390438005887,Linden Park Neighborhood Early Childhood Education Center,other,-1.0--1.0,64.0
+D,3904380,Columbus City Schools District,390438004432,Special Education Center,other,2.0-12.0,178.0
+D,3904380,Columbus City Schools District,390438005270,Eastgate Elementary School,primary,-1.0-5.0,171.0
+D,3904380,Columbus City Schools District,390438000611,Colerain Elementary School,primary,-1.0-5.0,181.0
+D,3904380,Columbus City Schools District,390438000622,Duxberry Park Alternative Elementary School,primary,-1.0-5.0,183.0
+D,3904380,Columbus City Schools District,390438000696,Ohio Avenue Elementary School,primary,-1.0-5.0,201.0
+D,3904380,Columbus City Schools District,390438000635,Fairwood Alternative Elementary School,primary,-1.0-6.0,202.0
+D,3904380,Columbus City Schools District,390438000612,Como Elementary School,primary,-1.0-5.0,225.0
+D,3904380,Columbus City Schools District,390438000668,Lincoln Park Elementary School,primary,-1.0-6.0,232.0
+D,3904380,Columbus City Schools District,390438000715,South Mifflin STEM Academy (K-6),primary,-1.0-6.0,233.0
+D,3904380,Columbus City Schools District,390438004315,Eakin Elementary School,primary,-1.0-5.0,242.0
+D,3904380,Columbus City Schools District,390438000721,Sullivant Elementary School,primary,-1.0-5.0,265.0
+D,3904380,Columbus City Schools District,390438004431,Lindbergh Elementary School,primary,-1.0-5.0,267.0
+D,3904380,Columbus City Schools District,390438000585,Avondale Elementary School,primary,-1.0-5.0,270.0
+D,3904380,Columbus City Schools District,390438005884,Northgate Intermediate,primary,4.0-5.0,273.0
+D,3904380,Columbus City Schools District,390438000607,Watkins Elementary School,primary,-1.0-5.0,278.0
+D,3904380,Columbus City Schools District,390438000732,Weinland Park Elementary School,primary,-1.0-5.0,279.0
+D,3904380,Columbus City Schools District,390438000736,Westgate Alternative Elementary School,primary,-1.0-5.0,279.0
+D,3904380,Columbus City Schools District,390438000636,Hubbard Elementary School,primary,-1.0-5.0,280.0
+D,3904380,Columbus City Schools District,390438000658,Innis Elementary School,primary,0.0-5.0,281.0
+D,3904380,Columbus City Schools District,390438004520,Woodcrest Elementary School,primary,-1.0-5.0,286.0
+D,3904380,Columbus City Schools District,390438000686,Moler Elementary School,primary,-1.0-6.0,287.0
+D,3904380,Columbus City Schools District,390438000689,North Linden Elementary School,primary,-1.0-5.0,292.0
+D,3904380,Columbus City Schools District,390438000694,Oakland Park Alternative Elementary,primary,-1.0-5.0,295.0
+D,3904380,Columbus City Schools District,390438000575,Valleyview Elementary School,primary,0.0-5.0,298.0
+D,3904380,Columbus City Schools District,390438000614,Cranbrook Elementary School,primary,-1.0-5.0,298.0
+D,3904380,Columbus City Schools District,390438000674,Livingston Elementary School,primary,-1.0-6.0,298.0
+D,3904380,Columbus City Schools District,390438000593,Binns Elementary School,primary,-1.0-5.0,299.0
+D,3904380,Columbus City Schools District,390438000596,Broadleigh Elementary School,primary,-1.0-5.0,302.0
+D,3904380,Columbus City Schools District,390438000698,Parkmoor Elementary School,primary,-1.0-5.0,304.0
+D,3904380,Columbus City Schools District,390438004319,Oakmont  Elementary School,primary,0.0-5.0,307.0
+D,3904380,Columbus City Schools District,390438000601,Cassady Alternative Elementary School,primary,-1.0-5.0,308.0
+D,3904380,Columbus City Schools District,390438000717,Southwood Elementary School,primary,-1.0-6.0,309.0
+D,3904380,Columbus City Schools District,390438004433,Valley Forge Elementary School,primary,-1.0-5.0,310.0
+D,3904380,Columbus City Schools District,390438000626,East Linden Elementary School,primary,-1.0-5.0,311.0
+D,3904380,Columbus City Schools District,390438000649,Highland Elementary School,primary,-1.0-5.0,313.0
+D,3904380,Columbus City Schools District,390438000735,West Mound Elementary School,primary,-1.0-5.0,316.0
+D,3904380,Columbus City Schools District,390438000719,Stewart Alternative Elementary School,primary,-1.0-6.0,319.0
+D,3904380,Columbus City Schools District,390438000693,Northtowne Elementary School,primary,-1.0-5.0,321.0
+D,3904380,Columbus City Schools District,390438000602,Cedarwood Alternative Elementary School,primary,-1.0-5.0,326.0
+D,3904380,Columbus City Schools District,390438000741,Winterset Elementary School,primary,-1.0-5.0,326.0
+D,3904380,Columbus City Schools District,390438000665,Leawood Elementary School,primary,-1.0-5.0,331.0
+D,3904380,Columbus City Schools District,390438000676,Maize Road Elementary School,primary,-1.0-5.0,334.0
+D,3904380,Columbus City Schools District,390438000705,Salem Elementary School,primary,-1.0-5.0,342.0
+D,3904380,Columbus City Schools District,390438000740,Windsor STEM Academy (K-6),primary,-1.0-6.0,345.0
+D,3904380,Columbus City Schools District,390438000582,Alpine Elementary School,primary,-1.0-3.0,348.0
+D,3904380,Columbus City Schools District,390438000734,West Broad Elementary School,primary,-1.0-5.0,356.0
+D,3904380,Columbus City Schools District,390438000625,East Columbus Elementary School,primary,-1.0-5.0,364.0
+D,3904380,Columbus City Schools District,390438005313,Parsons Elementary School,primary,-1.0-5.0,365.0
+D,3904380,Columbus City Schools District,390438000647,Hamilton STEM Academy (K-6),primary,-1.0-6.0,369.0
+D,3904380,Columbus City Schools District,390438000599,Burroughs Elementary School,primary,-1.0-5.0,371.0
+D,3904380,Columbus City Schools District,390438000712,Siebert Elementary School,primary,-1.0-6.0,373.0
+D,3904380,Columbus City Schools District,390438000685,Columbus Africentric Early College ES,primary,-1.0-5.0,374.0
+D,3904380,Columbus City Schools District,390438004316,Forest Park Elementary School,primary,-1.0-5.0,375.0
+D,3904380,Columbus City Schools District,390438000709,Shady Lane Elementary School,primary,-1.0-5.0,382.0
+D,3904380,Columbus City Schools District,390438000655,Indian Springs Elementary School,primary,0.0-5.0,396.0
+D,3904380,Columbus City Schools District,390438000584,Avalon Elementary School,primary,0.0-3.0,399.0
+D,3904380,Columbus City Schools District,390438000670,Linden STEM Academy (K-6),primary,-1.0-6.0,400.0
+D,3904380,Columbus City Schools District,390438000619,Devonshire Alternative Elementary School,primary,-1.0-5.0,414.0
+D,3904380,Columbus City Schools District,390438004320,Gables Elementary School,primary,0.0-5.0,446.0
+D,3904380,Columbus City Schools District,390438000634,Fairmoor Elementary School,primary,-1.0-5.0,461.0
+D,3904380,Columbus City Schools District,390438000653,Huy/A.G. Bell Elementary School,primary,-1.0-5.0,463.0
+D,3904380,Columbus City Schools District,390438000559,Columbus Spanish Immersion K-7 School,primary,-1.0-5.0,471.0
+D,3904380,Columbus City Schools District,390438004318,Ecole Kenwood French Immersion,primary,-1.0-5.0,474.0
+D,3904380,Columbus City Schools District,390438000643,Georgian Heights Alt Elementary School,primary,-1.0-5.0,484.0
+D,3904380,Columbus City Schools District,390438000707,Scottwood Elementary School,primary,-1.0-5.0,484.0
+D,3904380,Columbus City Schools District,390438000628,Easthaven Elementary School,primary,-1.0-5.0,489.0
+D,3904380,Columbus City Schools District,390438000609,Clinton Elementary School,primary,0.0-5.0,491.0
+D,3904380,Columbus City Schools District,390438000697,Olde Orchard Alt Elementary School,primary,-1.0-5.0,521.0
+D,3904380,Columbus City Schools District,390438000617,Starling PK-8,primary,-1.0-8.0,525.0
+D,3904380,Columbus City Schools District,390438004434,Liberty Elementary School,primary,-1.0-5.0,545.0
+D,3904380,Columbus City Schools District,390438000592,Berwick Alternative K-8 School,primary,-1.0-8.0,691.0
+D,3904380,Columbus City Schools District,390438000656,Indianola Informal K-8 School,primary,0.0-8.0,721.0
+E,4832940,NORTH EAST ISD,483294007513,INTERNATIONAL SCHOOL OF AMERICA,high,9.0-12.0,493.0
+E,4832940,NORTH EAST ISD,483294003646,MACARTHUR H S,high,9.0-12.0,2033.0
+E,4832940,NORTH EAST ISD,483294003645,LEGACY OF EDUCATIONAL EXCELLENCE H S,high,9.0-12.0,2285.0
+E,4832940,NORTH EAST ISD,483294003630,CHURCHILL H S,high,9.0-12.0,2308.0
+E,4832940,NORTH EAST ISD,483294003655,ROOSEVELT H S,high,9.0-12.0,2431.0
+E,4832940,NORTH EAST ISD,483294003647,MADISON H S,high,9.0-12.0,2616.0
+E,4832940,NORTH EAST ISD,483294011973,JOHNSON H S,high,9.0-12.0,3196.0
+E,4832940,NORTH EAST ISD,483294008116,REAGAN H S,high,9.0-12.0,3403.0
+E,4832940,NORTH EAST ISD,483294000290,DRISCOLL MIDDLE,middle,6.0-8.0,535.0
+E,4832940,NORTH EAST ISD,483294003642,JACKSON MIDDLE,middle,6.0-8.0,640.0
+E,4832940,NORTH EAST ISD,483294005562,WOOD MIDDLE,middle,6.0-8.0,641.0
+E,4832940,NORTH EAST ISD,483294003638,GARNER MIDDLE,middle,6.0-8.0,782.0
+E,4832940,NORTH EAST ISD,483294007801,BUSH MIDDLE,middle,6.0-8.0,823.0
+E,4832940,NORTH EAST ISD,483294003643,KRUEGER MIDDLE,middle,6.0-8.0,857.0
+E,4832940,NORTH EAST ISD,483294011133,HARRIS MIDDLE,middle,6.0-8.0,903.0
+E,4832940,NORTH EAST ISD,483294003636,EISENHOWER MIDDLE,middle,6.0-8.0,951.0
+E,4832940,NORTH EAST ISD,483294003649,NIMITZ MIDDLE,middle,6.0-8.0,995.0
+E,4832940,NORTH EAST ISD,483294003659,WHITE MIDDLE,middle,6.0-8.0,1000.0
+E,4832940,NORTH EAST ISD,483294008447,TEJEDA MIDDLE,middle,6.0-8.0,1014.0
+E,4832940,NORTH EAST ISD,483294012865,HILL MIDDLE,middle,6.0-8.0,1057.0
+E,4832940,NORTH EAST ISD,483294005783,BRADLEY MIDDLE,middle,6.0-8.0,1148.0
+E,4832940,NORTH EAST ISD,483294011132,LOPEZ MIDDLE,middle,6.0-8.0,1294.0
+E,4832940,NORTH EAST ISD,483294013540,NEISD - PK4SA,other,-1.0--1.0,18.0
+E,4832940,NORTH EAST ISD,483294013947,PRE-K ACADEMY AT WEST AVENUE,other,-1.0--1.0,391.0
+E,4832940,NORTH EAST ISD,483294003660,WILSHIRE EL,primary,-1.0-5.0,183.0
+E,4832940,NORTH EAST ISD,483294003648,MONTGOMERY EL,primary,-1.0-5.0,248.0
+E,4832940,NORTH EAST ISD,483294003650,NORTHWOOD EL,primary,-1.0-5.0,303.0
+E,4832940,NORTH EAST ISD,483294000295,SERNA EL,primary,-1.0-5.0,312.0
+E,4832940,NORTH EAST ISD,483294003631,CLEAR SPRING EL,primary,-1.0-5.0,314.0
+E,4832940,NORTH EAST ISD,483294003634,DELLVIEW EL,primary,-1.0-5.0,326.0
+E,4832940,NORTH EAST ISD,483294006766,REDLAND OAKS EL,primary,-1.0-5.0,355.0
+E,4832940,NORTH EAST ISD,483294003639,HARMONY HILLS EL,primary,-1.0-5.0,382.0
+E,4832940,NORTH EAST ISD,483294021108,OAK MEADOW EL,primary,-1.0-5.0,395.0
+E,4832940,NORTH EAST ISD,483294003653,REGENCY PLACE EL,primary,-1.0-5.0,419.0
+E,4832940,NORTH EAST ISD,483294003628,CASTLE HILLS EL,primary,-1.0-5.0,439.0
+E,4832940,NORTH EAST ISD,483294009130,ROYAL RIDGE EL,primary,-1.0-5.0,441.0
+E,4832940,NORTH EAST ISD,483294003651,OAK GROVE EL,primary,-1.0-5.0,445.0
+E,4832940,NORTH EAST ISD,483294010430,CANYON RIDGE EL,primary,-1.0-5.0,449.0
+E,4832940,NORTH EAST ISD,483294012658,LAS LOMAS EL,primary,-1.0-5.0,451.0
+E,4832940,NORTH EAST ISD,483294003661,WINDCREST EL,primary,-1.0-5.0,473.0
+E,4832940,NORTH EAST ISD,483294008448,WETMORE EL,primary,-1.0-5.0,479.0
+E,4832940,NORTH EAST ISD,483294003652,OLMOS EL,primary,-1.0-5.0,486.0
+E,4832940,NORTH EAST ISD,483294003654,RIDGEVIEW EL,primary,-1.0-5.0,487.0
+E,4832940,NORTH EAST ISD,483294003627,CAMELOT EL,primary,-1.0-5.0,492.0
+E,4832940,NORTH EAST ISD,483294007516,HUEBNER EL,primary,-1.0-5.0,495.0
+E,4832940,NORTH EAST ISD,483294005784,NORTHERN HILLS EL,primary,-1.0-5.0,501.0
+E,4832940,NORTH EAST ISD,483294003637,EL DORADO EL,primary,-1.0-5.0,517.0
+E,4832940,NORTH EAST ISD,483294003640,HIDDEN FOREST EL,primary,-1.0-5.0,529.0
+E,4832940,NORTH EAST ISD,483294007515,LONGS CREEK EL,primary,-1.0-5.0,541.0
+E,4832940,NORTH EAST ISD,483294006590,JACKSON-KELLER EL,primary,0.0-5.0,552.0
+E,4832940,NORTH EAST ISD,483294003662,WOODSTONE EL,primary,-1.0-5.0,554.0
+E,4832940,NORTH EAST ISD,483294003633,COLONIAL HILLS EL,primary,-1.0-5.0,565.0
+E,4832940,NORTH EAST ISD,483294003635,EAST TERRELL HILLS EL,primary,-1.0-5.0,584.0
+E,4832940,NORTH EAST ISD,483294005561,THOUSAND OAKS EL,primary,-1.0-5.0,598.0
+E,4832940,NORTH EAST ISD,483294010433,WILDERNESS OAK EL,primary,-1.0-5.0,603.0
+E,4832940,NORTH EAST ISD,483294006767,ENCINO PARK EL,primary,-1.0-5.0,607.0
+E,4832940,NORTH EAST ISD,483294008705,HARDY OAK EL,primary,-1.0-5.0,612.0
+E,4832940,NORTH EAST ISD,483294021007,FOX RUN EL,primary,-1.0-5.0,620.0
+E,4832940,NORTH EAST ISD,483294012435,TUSCANY HEIGHTS,primary,-1.0-5.0,623.0
+E,4832940,NORTH EAST ISD,483294003657,WALZEM EL,primary,-1.0-5.0,625.0
+E,4832940,NORTH EAST ISD,483294005559,STAHL EL,primary,-1.0-5.0,644.0
+E,4832940,NORTH EAST ISD,483294012442,CIBOLO GREEN,primary,-1.0-5.0,735.0
+E,4832940,NORTH EAST ISD,483294012657,VINEYARD RANCH EL,primary,-1.0-5.0,743.0
+E,4832940,NORTH EAST ISD,483294007182,STONE OAK EL,primary,-1.0-5.0,804.0
+E,4832940,NORTH EAST ISD,483294003644,LARKSPUR EL,primary,-1.0-5.0,849.0
+E,4832940,NORTH EAST ISD,483294010431,STEUBING RANCH EL,primary,-1.0-5.0,856.0
+E,4832940,NORTH EAST ISD,483294003632,COKER EL,primary,-1.0-5.0,861.0
+E,4832940,NORTH EAST ISD,483294009131,ROAN FOREST EL,primary,-1.0-5.0,873.0
+E,4832940,NORTH EAST ISD,483294010432,BULVERDE CREEK,primary,-1.0-5.0,916.0
+F,2601103,Detroit Public Schools Community District,260110307415,Frederick Douglass Academy for Young Men,high,9.0-12.0,68.0
+F,2601103,Detroit Public Schools Community District,260110300279,Davis Aerospace Technical High School at Golightly,high,9.0-12.0,96.0
+F,2601103,Detroit Public Schools Community District,260110308271,Crockett Midtown High School of Science and Medicine,high,9.0-12.0,191.0
+F,2601103,Detroit Public Schools Community District,260110304802,Northwestern High School,high,9.0-12.0,305.0
+F,2601103,Detroit Public Schools Community District,260110300079,Communication and Media Arts High School,high,9.0-12.0,349.0
+F,2601103,Detroit Public Schools Community District,260110301423,Detroit Lions Academy,high,6.0-12.0,400.0
+F,2601103,Detroit Public Schools Community District,260110304670,Central High School,high,9.0-12.0,403.0
+F,2601103,Detroit Public Schools Community District,260110308084,Osborn High School,high,9.0-12.0,403.0
+F,2601103,Detroit Public Schools Community District,260110304813,Pershing High School,high,9.0-12.0,415.0
+F,2601103,Detroit Public Schools Community District,260110304693,Denby High School,high,9.0-12.0,464.0
+F,2601103,Detroit Public Schools Community District,260110300093,Detroit School of Arts,high,9.0-12.0,523.0
+F,2601103,Detroit Public Schools Community District,260110307984,Cody High School,high,9.0-12.0,563.0
+F,2601103,Detroit Public Schools Community District,260110304830,Southeastern High School,high,9.0-12.0,602.0
+F,2601103,Detroit Public Schools Community District,260110304734,Henry Ford High School,high,9.0-12.0,607.0
+F,2601103,Detroit Public Schools Community District,260110308306,East English Village Preparatory Academy at Finney,high,9.0-12.0,639.0
+F,2601103,Detroit Public Schools Community District,260110304793,Mumford High School,high,9.0-12.0,850.0
+F,2601103,Detroit Public Schools Community District,260110304703,Martin Luther King Jr Senior High School,high,9.0-12.0,976.0
+F,2601103,Detroit Public Schools Community District,260110304906,Renaissance High School,high,9.0-12.0,1197.0
+F,2601103,Detroit Public Schools Community District,260110304857,Western International High School,high,9.0-12.0,1959.0
+F,2601103,Detroit Public Schools Community District,260110304669,Cass Technical High School,high,9.0-12.0,2493.0
+F,2601103,Detroit Public Schools Community District,260110304641,Ann Arbor Trail Magnet School,middle,3.0-8.0,68.0
+F,2601103,Detroit Public Schools Community District,260110301298,Blackwell Institute,middle,3.0-8.0,92.0
+F,2601103,Detroit Public Schools Community District,260110308052,J E Clark Preparatory Academy,middle,3.0-8.0,125.0
+F,2601103,Detroit Public Schools Community District,260110307754,Clippert Academy,middle,6.0-8.0,424.0
+F,2601103,Detroit Public Schools Community District,260110307972,Detroit International Academy for Young Women,other,-1.0-12.0,248.0
+F,2601103,Detroit Public Schools Community District,260110308932,The School at Marygrove,other,0.0-12.0,606.0
+F,2601103,Detroit Public Schools Community District,260110308803,Academy of The Americas High School,other,4.0-12.0,874.0
+F,2601103,Detroit Public Schools Community District,260110301922,Keidan Special Education Center,primary,-1.0-8.0,105.0
+F,2601103,Detroit Public Schools Community District,260110304675,Chrysler Elementary School,primary,-1.0-5.0,137.0
+F,2601103,Detroit Public Schools Community District,260110304722,Greenfield Union ElementaryMiddle School,primary,1.0-8.0,185.0
+F,2601103,Detroit Public Schools Community District,260110308930,Barton Elementary School,primary,-1.0-7.0,221.0
+F,2601103,Detroit Public Schools Community District,260110304853,Wayne Elementary School,primary,-1.0-5.0,234.0
+F,2601103,Detroit Public Schools Community District,260110304717,Gardner Elementary School,primary,-1.0-5.0,239.0
+F,2601103,Detroit Public Schools Community District,260110304774,Mark Twain ElementaryMiddle School,primary,-1.0-8.0,251.0
+F,2601103,Detroit Public Schools Community District,260110308933,Edmonson Montessori,primary,-1.0-8.0,262.0
+F,2601103,Detroit Public Schools Community District,260110304667,Carstens ElementaryMiddle School,primary,-1.0-8.0,266.0
+F,2601103,Detroit Public Schools Community District,260110304704,Edison Elementary School,primary,-1.0-5.0,279.0
+F,2601103,Detroit Public Schools Community District,260110304732,Harms Elementary School,primary,-1.0-8.0,279.0
+F,2601103,Detroit Public Schools Community District,260110304696,Dossin ElementaryMiddle School,primary,-1.0-8.0,283.0
+F,2601103,Detroit Public Schools Community District,260110304779,Maybury Elementary School,primary,-1.0-5.0,284.0
+F,2601103,Detroit Public Schools Community District,260110304683,Cooke STEM Academy,primary,-1.0-6.0,296.0
+F,2601103,Detroit Public Schools Community District,260110304817,Pulaski ElementaryMiddle School,primary,0.0-8.0,296.0
+F,2601103,Detroit Public Schools Community District,260110300081,Paul Robeson Malcolm X Academy,primary,-1.0-8.0,303.0
+F,2601103,Detroit Public Schools Community District,260110304809,Pasteur Elementary School,primary,-1.0-6.0,310.0
+F,2601103,Detroit Public Schools Community District,260110304799,Nichols ElementaryMiddle School,primary,-1.0-8.0,311.0
+F,2601103,Detroit Public Schools Community District,260110304855,SampsonWebber Leadership Academy,primary,-1.0-8.0,330.0
+F,2601103,Detroit Public Schools Community District,260110304848,Vernor Elementary School,primary,-1.0-8.0,340.0
+F,2601103,Detroit Public Schools Community District,260110308093,Hamilton Academy,primary,-1.0-8.0,358.0
+F,2601103,Detroit Public Schools Community District,260110304772,Mann Learning Community,primary,-1.0-5.0,359.0
+F,2601103,Detroit Public Schools Community District,260110304643,Bagley Elementary School of Journalism and Technology,primary,-1.0-6.0,374.0
+F,2601103,Detroit Public Schools Community District,260110304744,Hutchinson ElementaryMiddle School,primary,-1.0-8.0,379.0
+F,2601103,Detroit Public Schools Community District,260110304880,Carleton Elementary School,primary,-1.0-5.0,379.0
+F,2601103,Detroit Public Schools Community District,260110304835,Coleman A Young Elementary School,primary,-1.0-5.0,382.0
+F,2601103,Detroit Public Schools Community District,260110304773,Marion Law Academy,primary,-1.0-8.0,386.0
+F,2601103,Detroit Public Schools Community District,260110304637,AL Holmes Academy of Blended Learning,primary,-1.0-8.0,401.0
+F,2601103,Detroit Public Schools Community District,260110304658,Bunche Preparatory Academy,primary,-1.0-8.0,401.0
+F,2601103,Detroit Public Schools Community District,260110304832,Spain ElementaryMiddle School,primary,-1.0-8.0,403.0
+F,2601103,Detroit Public Schools Community District,260110301293,Palmer Park Preparatory Academy,primary,-1.0-8.0,405.0
+F,2601103,Detroit Public Schools Community District,260110304660,Burns ElementaryMiddle School,primary,-1.0-8.0,411.0
+F,2601103,Detroit Public Schools Community District,260110300085,Golightly Education Center,primary,-1.0-8.0,412.0
+F,2601103,Detroit Public Schools Community District,260110304775,Marquette ElementaryMiddle School,primary,-1.0-8.0,422.0
+F,2601103,Detroit Public Schools Community District,260110307756,Garvey Academy,primary,-1.0-8.0,434.0
+F,2601103,Detroit Public Schools Community District,260110304668,Carver STEM Academy,primary,-1.0-8.0,435.0
+F,2601103,Detroit Public Schools Community District,260110308081,Brewer Academy,primary,-1.0-8.0,441.0
+F,2601103,Detroit Public Schools Community District,260110304691,Thurgood Marshall Elementary School,primary,-1.0-8.0,451.0
+F,2601103,Detroit Public Schools Community District,260110304800,Nolan ElementaryMiddle School,primary,-1.0-8.0,453.0
+F,2601103,Detroit Public Schools Community District,260110304845,Thirkell ElementaryMiddle School,primary,-1.0-8.0,455.0
+F,2601103,Detroit Public Schools Community District,260110304796,Neinas Dual Language Learning Academy,primary,-1.0-8.0,457.0
+F,2601103,Detroit Public Schools Community District,260110304851,Bow ElementaryMiddle School,primary,-1.0-8.0,459.0
+F,2601103,Detroit Public Schools Community District,260110304778,Mason Academy,primary,-1.0-8.0,476.0
+F,2601103,Detroit Public Schools Community District,260110304663,Burton International Academy,primary,-1.0-8.0,482.0
+F,2601103,Detroit Public Schools Community District,260110304695,Dixon Elementary School,primary,-1.0-8.0,485.0
+F,2601103,Detroit Public Schools Community District,260110308927,Academy of the Americas at Logan,primary,0.0-3.0,495.0
+F,2601103,Detroit Public Schools Community District,260110304650,Bennett Elementary School,primary,-1.0-5.0,498.0
+F,2601103,Detroit Public Schools Community District,260110304892,Noble ElementaryMiddle School,primary,-1.0-8.0,512.0
+F,2601103,Detroit Public Schools Community District,260110304646,Roberto Clemente Learning Academy,primary,-1.0-5.0,521.0
+F,2601103,Detroit Public Schools Community District,260110304707,Emerson ElementaryMiddle School,primary,-1.0-8.0,532.0
+F,2601103,Detroit Public Schools Community District,260110308041,Henderson Academy,primary,-1.0-8.0,558.0
+F,2601103,Detroit Public Schools Community District,260110304838,Edward  Duke  Ellington at Beckham,primary,-1.0-8.0,560.0
+F,2601103,Detroit Public Schools Community District,260110304826,Schulze Academy for Technology and Arts,primary,-1.0-8.0,630.0
+F,2601103,Detroit Public Schools Community District,260110304701,Durfee ElementaryMiddle School,primary,-1.0-8.0,632.0
+F,2601103,Detroit Public Schools Community District,260110304816,Priest ElementaryMiddle School,primary,-1.0-8.0,673.0
+F,2601103,Detroit Public Schools Community District,260110301609,Charles Wright Academy of Arts and Science,primary,-1.0-8.0,692.0
+F,2601103,Detroit Public Schools Community District,260110304724,Mary McLeod Bethune ElementaryMiddle School,primary,-1.0-8.0,692.0
+F,2601103,Detroit Public Schools Community District,260110307755,Foreign Language Immersion and Cultural Studies,primary,-1.0-8.0,715.0
+F,2601103,Detroit Public Schools Community District,260110304719,Gompers ElementaryMiddle School,primary,-1.0-8.0,749.0
+F,2601103,Detroit Public Schools Community District,260110301676,Brenda Scott Academy for Theatre Arts,primary,-1.0-8.0,754.0
+F,2601103,Detroit Public Schools Community District,260110309058,Fisher Magnet Academy,primary,-1.0-8.0,758.0
+F,2601103,Detroit Public Schools Community District,260110304692,Davison ElementaryMiddle School,primary,-1.0-8.0,765.0
+F,2601103,Detroit Public Schools Community District,260110307481,Bates Academy,primary,-1.0-8.0,773.0
+F,2601103,Detroit Public Schools Community District,260110304841,Ronald Brown Academy,primary,-1.0-8.0,834.0
+F,2601103,Detroit Public Schools Community District,260110308222,Mackenzie ElementaryMiddle School,primary,-1.0-8.0,876.0
+F,2601103,Detroit Public Schools Community District,260110304756,John R King Academic and Performing Arts Academy,primary,-1.0-8.0,879.0
+F,2601103,Detroit Public Schools Community District,260110308262,Munger ElementaryMiddle School,primary,-1.0-8.0,954.0
+F,2601103,Detroit Public Schools Community District,260110308245,Earhart ElementaryMiddle School,primary,-1.0-8.0,1002.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006640,Denver School of Innovation and Sustainable Design,high,9.0-12.0,60.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006821,Robert F. Smith STEAM Academy,high,9.0-12.0,89.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006568,Denver Montessori Junior/Senior High School,high,6.0-12.0,162.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006328,Manual High School,high,9.0-12.0,348.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001917,Denver Center for International Studies,high,6.0-12.0,354.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006527,Northeast Early College,high,9.0-12.0,507.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006551,West High School,high,9.0-12.0,519.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001869,Bruce Randolph School,high,6.0-12.0,663.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000367,John F Kennedy High School,high,9.0-12.0,681.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000305,Abraham Lincoln High School,high,9.0-12.0,965.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001406,Dr. Martin Luther King Jr. Early College,high,6.0-12.0,1027.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001574,Denver School of the Arts,high,6.0-12.0,1044.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006528,Montbello High School,high,9.0-12.0,1112.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000352,George Washington High School,high,9.0-12.0,1326.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000417,Thomas Jefferson High School,high,9.0-12.0,1390.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000389,North High School,high,9.0-12.0,1653.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000408,South High School,high,9.0-12.0,1950.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006660,Northfield High School,high,9.0-12.0,2137.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000338,East High School,high,9.0-12.0,2476.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006547,West Middle School,middle,6.0-8.0,188.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006687,Manual Middle School,middle,6.0-8.0,257.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006682,Bear Valley International School,middle,6.0-8.0,313.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006849,Montbello Middle School,middle,6.0-8.0,315.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000357,Grant Beacon Middle School,middle,6.0-8.0,339.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006686,Kepner Beacon Middle School,middle,6.0-8.0,467.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000386,Morey Middle School,middle,6.0-8.0,479.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006790,Denver Green School Northfield,middle,6.0-8.0,558.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006490,Lake Middle School,middle,6.0-8.0,592.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000379,Merrill Middle School,middle,6.0-8.0,611.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000364,Hill Campus of Arts and Sciences,middle,6.0-8.0,651.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000403,Skinner Middle School,middle,6.0-8.0,673.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000361,Hamilton Middle School,middle,6.0-8.0,775.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006562,McAuliffe International School,middle,6.0-8.0,1329.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006685,Sandra Todd-Williams Academy,other,-1.0--1.0,143.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006582,Pascual Ledoux Academy,other,-1.0--1.0,236.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006442,Kunsmiller Creative Arts Academy,other,1.0-12.0,670.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000362,International Academy of Denver at Harrington,primary,-1.0-5.0,152.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000401,Schmitt Elementary School,primary,-1.0-5.0,157.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006891,Responsive Arts & STEAM Academy FNE,primary,-1.0-1.0,161.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000329,Columbian Elementary School,primary,-1.0-5.0,171.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000390,Palmer Elementary School,primary,-1.0-5.0,197.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000424,Castro Elementary School,primary,0.0-5.0,241.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000426,Whittier ECE-8 School,primary,-1.0-8.0,242.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000369,Kaiser Elementary School,primary,-1.0-5.0,243.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006477,Center for Talent Development at Greenlee,primary,-1.0-5.0,244.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000372,Hallett Academy,primary,-1.0-5.0,250.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000313,Beach Court Elementary School,primary,-1.0-5.0,275.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006364,Cole Arts and Science Academy,primary,-1.0-5.0,275.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006524,Stephen Knight Center for Early Education,primary,-1.0-0.0,276.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000327,Colfax Elementary School,primary,-1.0-5.0,280.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000307,Asbury Elementary School,primary,0.0-5.0,292.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000388,Newlon Elementary School,primary,-1.0-5.0,293.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000368,Johnson Elementary School,primary,-1.0-5.0,294.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000418,Traylor Academy,primary,-1.0-5.0,300.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000349,Force Elementary School,primary,-1.0-5.0,303.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000377,McKinley-Thatcher Elementary School,primary,-1.0-5.0,305.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006522,Escalante-Biggs Academy,primary,-1.0-0.0,306.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006559,Creativity Challenge Community,primary,0.0-5.0,306.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000332,Cowell Elementary School,primary,-1.0-5.0,308.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000375,Lincoln Elementary School,primary,-1.0-6.0,310.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000337,Eagleton Elementary School,primary,-1.0-5.0,317.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000410,Steck Elementary School,primary,-1.0-5.0,323.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000318,Bromwell Elementary School,primary,-1.0-5.0,329.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000354,Godsman Elementary School,primary,-1.0-5.0,332.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000387,Munroe Elementary School,primary,-1.0-5.0,332.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000311,Barnum Elementary School,primary,-1.0-5.0,334.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001738,Grant Ranch ECE-8 School,primary,-1.0-8.0,334.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000400,Charles M. Schenck (CMS) Community School,primary,0.0-5.0,339.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006574,Denver Center for International Studies at Fairmont,primary,-1.0-5.0,344.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000330,Columbine Elementary School,primary,-1.0-5.0,346.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000385,Dora Moore ECE-8 School,primary,-1.0-8.0,349.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001767,Polaris Elementary School,primary,1.0-5.0,350.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000371,Knapp Elementary School,primary,-1.0-5.0,351.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006525,Oakland Elementary,primary,-1.0-5.0,352.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000384,Montclair School of Academics and Enrichment,primary,-1.0-5.0,353.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000306,John H. Amesse Elementary,primary,-1.0-5.0,358.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000421,Valverde Elementary School,primary,-1.0-5.0,359.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001522,Denison Montessori School,primary,-1.0-6.0,364.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000328,College View Elementary School,primary,-1.0-5.0,368.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000325,Cheltenham Elementary School,primary,-1.0-5.0,373.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000336,Doull Elementary School,primary,-1.0-5.0,381.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000414,Swansea Elementary School,primary,-1.0-5.0,381.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000351,Garden Place Academy,primary,-1.0-6.0,385.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000355,Goldrick Elementary School,primary,-1.0-5.0,385.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000309,Ashley Elementary School,primary,-1.0-5.0,387.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001867,Lowry Elementary School,primary,-1.0-5.0,400.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000331,Cory Elementary School,primary,1.0-5.0,407.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001750,Academia Ana Marie Sandoval,primary,-1.0-6.0,409.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000323,Carson Elementary School,primary,-1.0-5.0,412.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000419,University Park Elementary School,primary,0.0-5.0,413.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000420,Valdez Elementary School,primary,-1.0-5.0,423.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001679,Southmoor Elementary School,primary,-1.0-5.0,431.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000411,Stedman Elementary School,primary,-1.0-5.0,447.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000412,Steele Elementary School,primary,0.0-5.0,452.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000320,Bryant Webster Dual Language ECE-8 School,primary,-1.0-8.0,454.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000407,Smith Elementary School,primary,-1.0-5.0,457.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000341,Ellis Elementary School,primary,-1.0-5.0,467.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000324,Centennial A School for Expeditionary Learning,primary,-1.0-5.0,477.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006389,Trevista at Horace Mann,primary,-1.0-5.0,482.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006521,Barney Ford Elementary School,primary,-1.0-5.0,487.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006570,Isabella Bird Community School,primary,-1.0-5.0,487.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000365,Holm Elementary School,primary,-1.0-5.0,510.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001864,Lena Archuleta Elementary School,primary,1.0-5.0,515.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000415,Teller Elementary School,primary,-1.0-5.0,518.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000319,Brown International Academy,primary,-1.0-5.0,530.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000399,Samuels Elementary School,primary,-1.0-5.0,532.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006662,Joe Shoemaker School,primary,-1.0-5.0,543.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001380,Marrama Elementary School,primary,-1.0-5.0,547.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000398,Sabin World School,primary,-1.0-5.0,559.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000317,Bradley International School,primary,-1.0-5.0,574.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000340,Edison Elementary School,primary,-1.0-5.0,583.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001928,Farrell B. Howell ECE-8 School,primary,-1.0-8.0,585.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006453,Denver Green School Southeast,primary,0.0-8.0,586.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006603,Willow Elementary School,primary,-1.0-5.0,596.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001739,Marie L. Greenwood Academy,primary,-1.0-8.0,597.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000359,Gust Elementary School,primary,-1.0-5.0,602.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001635,Maxwell Elementary School,primary,-1.0-5.0,638.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006733,Inspire Elementary,primary,-1.0-5.0,645.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001957,Westerly Creek Elementary,primary,-1.0-5.0,647.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006518,Swigert International School,primary,-1.0-5.0,673.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000378,McMeen Elementary School,primary,-1.0-5.0,706.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001776,Green Valley Elementary School,primary,-1.0-5.0,714.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336000391,Park Hill School,primary,-1.0-5.0,717.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001524,Slavens K-8 School,primary,0.0-8.0,762.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006398,Place Bridge Academy,primary,-1.0-8.0,824.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001276,McGlone Academy,primary,-1.0-8.0,842.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336006332,William (Bill) Roberts ECE-8 School,primary,0.0-8.0,872.0
+G,0803360,School District No. 1 in the county of Denver and State of C,080336001933,Florida Pitt-Waller ECE-8 School,primary,-1.0-8.0,886.0
+H,4819650,FORT BEND ISD,481965005468,WILLOWRIDGE H S,high,9.0-12.0,1242.0
+H,4819650,FORT BEND ISD,481965009241,THURGOOD MARSHALL H S,high,9.0-12.0,1698.0
+H,4819650,FORT BEND ISD,481965006540,KEMPNER H S,high,9.0-12.0,1850.0
+H,4819650,FORT BEND ISD,481965001818,DULLES H S,high,9.0-12.0,2165.0
+H,4819650,FORT BEND ISD,481965007885,HIGHTOWER H S,high,9.0-12.0,2312.0
+H,4819650,FORT BEND ISD,481965008562,GEORGE BUSH H S,high,9.0-12.0,2428.0
+H,4819650,FORT BEND ISD,481965005870,CLEMENTS H S,high,9.0-12.0,2641.0
+H,4819650,FORT BEND ISD,481965007000,STEPHEN F AUSTIN H S,high,9.0-12.0,2655.0
+H,4819650,FORT BEND ISD,481965012240,RIDGE POINT H S,high,9.0-12.0,2816.0
+H,4819650,FORT BEND ISD,481965000894,LAWRENCE E ELKINS H S,high,9.0-12.0,2848.0
+H,4819650,FORT BEND ISD,481965010669,WILLIAM B TRAVIS H S,high,9.0-12.0,3114.0
+H,4819650,FORT BEND ISD,481965007283,HODGES BEND MIDDLE,middle,6.0-8.0,765.0
+H,4819650,FORT BEND ISD,481965007282,CHRISTA MCAULIFFE MIDDLE,middle,6.0-8.0,806.0
+H,4819650,FORT BEND ISD,481965001823,MISSOURI CITY MIDDLE,middle,6.0-8.0,933.0
+H,4819650,FORT BEND ISD,481965001827,SUGAR LAND MIDDLE,middle,6.0-8.0,936.0
+H,4819650,FORT BEND ISD,481965007281,QUAIL VALLEY MIDDLE,middle,6.0-8.0,1002.0
+H,4819650,FORT BEND ISD,481965007284,LAKE OLYMPIA MIDDLE,middle,6.0-8.0,1078.0
+H,4819650,FORT BEND ISD,481965005871,DULLES MIDDLE,middle,6.0-8.0,1254.0
+H,4819650,FORT BEND ISD,481965011219,DAVID CROCKETT MIDDLE,middle,6.0-8.0,1268.0
+H,4819650,FORT BEND ISD,481965006105,FIRST COLONY MIDDLE,middle,6.0-8.0,1270.0
+H,4819650,FORT BEND ISD,481965008564,SARTARTIA MIDDLE,middle,6.0-8.0,1365.0
+H,4819650,FORT BEND ISD,481965010671,BILLY BAINES MIDDLE,middle,6.0-8.0,1383.0
+H,4819650,FORT BEND ISD,481965007285,MACARIO GARCIA MIDDLE,middle,6.0-8.0,1443.0
+H,4819650,FORT BEND ISD,481965012214,JAMES BOWIE MIDDLE,middle,6.0-8.0,1473.0
+H,4819650,FORT BEND ISD,481965008565,FORT SETTLEMENT MIDDLE,middle,6.0-8.0,1504.0
+H,4819650,FORT BEND ISD,481965012242,RONALD THORNTON MIDDLE,middle,6.0-8.0,1760.0
+H,4819650,FORT BEND ISD,481965013932,ALMETA CRAWFORD H S,other,9.0-11.0,1028.0
+H,4819650,FORT BEND ISD,481965013920,HUNTERS GLEN EARLY LITERACY CENTER,primary,-1.0-1.0,218.0
+H,4819650,FORT BEND ISD,481965006107,HUNTERS GLEN EL,primary,2.0-5.0,249.0
+H,4819650,FORT BEND ISD,481965001826,RIDGEMONT EL,primary,2.0-5.0,337.0
+H,4819650,FORT BEND ISD,481965016954,EDGAR GLOVER JR EL,primary,0.0-5.0,338.0
+H,4819650,FORT BEND ISD,481965001820,LAKEVIEW EL,primary,-1.0-5.0,340.0
+H,4819650,FORT BEND ISD,481965009242,BARBARA JORDAN EL,primary,-1.0-5.0,410.0
+H,4819650,FORT BEND ISD,481965013681,RIDGEMONT EARLY LITERACY CENTER,primary,-1.0-1.0,410.0
+H,4819650,FORT BEND ISD,481965006853,BARRINGTON PLACE EL,primary,-1.0-5.0,424.0
+H,4819650,FORT BEND ISD,481965001822,MEADOWS EL,primary,-1.0-5.0,425.0
+H,4819650,FORT BEND ISD,481965005467,RIDGEGATE EL,primary,0.0-5.0,432.0
+H,4819650,FORT BEND ISD,481965001821,LANTERN LANE EL,primary,-1.0-5.0,434.0
+H,4819650,FORT BEND ISD,481965023000,MISSION BEND GLEN EL,primary,-1.0-5.0,460.0
+H,4819650,FORT BEND ISD,481965001828,TOWNEWEST EL,primary,-1.0-5.0,462.0
+H,4819650,FORT BEND ISD,481965016956,ARIZONA FLEMING EL,primary,-1.0-5.0,462.0
+H,4819650,FORT BEND ISD,481965006955,LEXINGTON CREEK EL,primary,-1.0-5.0,506.0
+H,4819650,FORT BEND ISD,481965021247,MISSION WEST EL,primary,-1.0-5.0,513.0
+H,4819650,FORT BEND ISD,481965010674,DR LYNN ARMSTRONG EL,primary,-1.0-5.0,517.0
+H,4819650,FORT BEND ISD,481965005714,COLONY BEND EL,primary,-1.0-5.0,526.0
+H,4819650,FORT BEND ISD,481965001819,E A JONES EL,primary,-1.0-5.0,536.0
+H,4819650,FORT BEND ISD,481965006255,HIGHLANDS EL,primary,-1.0-5.0,541.0
+H,4819650,FORT BEND ISD,481965022999,BLUE RIDGE BRIARGATE EL,primary,-1.0-5.0,567.0
+H,4819650,FORT BEND ISD,481965006699,AUSTIN PARKWAY EL,primary,-1.0-5.0,574.0
+H,4819650,FORT BEND ISD,481965005987,SUGAR MILL EL,primary,-1.0-5.0,577.0
+H,4819650,FORT BEND ISD,481965001824,QUAIL VALLEY EL,primary,-1.0-5.0,584.0
+H,4819650,FORT BEND ISD,481965008566,RITA DRABEK EL,primary,-1.0-5.0,591.0
+H,4819650,FORT BEND ISD,481965006541,PECAN GROVE EL,primary,-1.0-5.0,639.0
+H,4819650,FORT BEND ISD,481965010673,MARY AUSTIN HOLLEY EL,primary,-1.0-5.0,648.0
+H,4819650,FORT BEND ISD,481965011221,ROSA PARKS EL,primary,-1.0-5.0,648.0
+H,4819650,FORT BEND ISD,481965021246,COLONY MEADOWS EL,primary,-1.0-5.0,653.0
+H,4819650,FORT BEND ISD,481965007606,COMMONWEALTH EL,primary,-1.0-5.0,667.0
+H,4819650,FORT BEND ISD,481965007286,WALTER MOSES BURTON EL,primary,-1.0-5.0,668.0
+H,4819650,FORT BEND ISD,481965001817,DULLES EL,primary,-1.0-5.0,675.0
+H,4819650,FORT BEND ISD,481965005988,SETTLERS WAY EL,primary,-1.0-5.0,698.0
+H,4819650,FORT BEND ISD,481965010672,SCANLAN OAKS EL,primary,-1.0-5.0,714.0
+H,4819650,FORT BEND ISD,481965007607,BRAZOS BEND EL,primary,-1.0-5.0,716.0
+H,4819650,FORT BEND ISD,481965014120,ALYSSA FERGUSON EL,primary,-1.0-5.0,722.0
+H,4819650,FORT BEND ISD,481965011222,CORNERSTONE EL,primary,-1.0-5.0,743.0
+H,4819650,FORT BEND ISD,481965013913,SONAL S BHUCHAR EL,primary,-1.0-5.0,752.0
+H,4819650,FORT BEND ISD,481965013336,JAMES PATTERSON EL,primary,-1.0-5.0,782.0
+H,4819650,FORT BEND ISD,481965000985,WALKER STATION EL,primary,-1.0-5.0,793.0
+H,4819650,FORT BEND ISD,481965006106,PALMER EL,primary,-1.0-5.0,802.0
+H,4819650,FORT BEND ISD,481965011220,OAKLAND EL,primary,-1.0-5.0,811.0
+H,4819650,FORT BEND ISD,481965011961,JAN SCHIFF EL,primary,-1.0-5.0,811.0
+H,4819650,FORT BEND ISD,481965008212,OYSTER CREEK EL,primary,-1.0-5.0,824.0
+H,4819650,FORT BEND ISD,481965008786,LULA BELLE GOODMAN EL,primary,-1.0-5.0,857.0
+H,4819650,FORT BEND ISD,481965013337,DONALD LEONETTI EL,primary,-1.0-5.0,891.0
+H,4819650,FORT BEND ISD,481965012016,JUAN SEGUIN EL,primary,-1.0-5.0,901.0
+H,4819650,FORT BEND ISD,481965012210,CAROLYN AND VERNON MADDEN EL,primary,-1.0-5.0,924.0
+H,4819650,FORT BEND ISD,481965007886,SIENNA CROSSING EL,primary,-1.0-5.0,1035.0
+H,4819650,FORT BEND ISD,481965013166,ANNE MCCORMICK SULLIVAN EL,primary,-1.0-5.0,1053.0
+H,4819650,FORT BEND ISD,481965013453,MALALA YOUSAFZAI,primary,-1.0-5.0,1118.0
+H,4819650,FORT BEND ISD,481965012010,HERITAGE ROSE EL,primary,-1.0-5.0,1245.0
+H,4819650,FORT BEND ISD,481965013335,JAMES C NEILL EL,primary,-1.0-5.0,1253.0
+PPS,4110040,Portland SD 1J,411004000964,Jefferson High School,high,9.0-12.0,456.0
+PPS,4110040,Portland SD 1J,411004000956,Benson Polytechnic High School,high,9.0-12.0,896.0
+PPS,4110040,Portland SD 1J,411004000958,Cleveland High School,high,9.0-12.0,1421.0
+PPS,4110040,Portland SD 1J,411004001821,Roosevelt High School,high,9.0-12.0,1450.0
+PPS,4110040,Portland SD 1J,411004000966,Lincoln High School,high,9.0-12.0,1611.0
+PPS,4110040,Portland SD 1J,411004000975,Ida B. Wells-Barnett High School,high,9.0-12.0,1650.0
+PPS,4110040,Portland SD 1J,411004000968,Leodis V. McDaniel High School,high,9.0-12.0,1681.0
+PPS,4110040,Portland SD 1J,411004000960,Franklin High School,high,9.0-12.0,1807.0
+PPS,4110040,Portland SD 1J,411004000962,Grant High School,high,9.0-12.0,2149.0
+PPS,4110040,Portland SD 1J,411004001315,Harriet Tubman Middle School,middle,6.0-8.0,329.0
+PPS,4110040,Portland SD 1J,411004000885,Harrison Park School,middle,6.0-8.0,372.0
+PPS,4110040,Portland SD 1J,411004000893,George Middle School,middle,6.0-8.0,400.0
+PPS,4110040,Portland SD 1J,411004000925,Ockley Green Middle School,middle,6.0-8.0,409.0
+PPS,4110040,Portland SD 1J,411004000912,Lane Middle School,middle,6.0-8.0,417.0
+PPS,4110040,Portland SD 1J,411004001079,da Vinci Middle School,middle,6.0-8.0,427.0
+PPS,4110040,Portland SD 1J,411004000874,Beaumont Middle School,middle,6.0-8.0,435.0
+PPS,4110040,Portland SD 1J,411004000896,Gray Middle School,middle,6.0-8.0,439.0
+PPS,4110040,Portland SD 1J,411004000922,Mt Tabor Middle School,middle,6.0-8.0,466.0
+PPS,4110040,Portland SD 1J,411004000902,Hosford Middle School,middle,6.0-8.0,537.0
+PPS,4110040,Portland SD 1J,411004000932,Roseway Heights School,middle,6.0-8.0,561.0
+PPS,4110040,Portland SD 1J,411004000936,Sellwood Middle School,middle,6.0-8.0,575.0
+PPS,4110040,Portland SD 1J,411004001922,Kellogg Middle School,middle,6.0-8.0,592.0
+PPS,4110040,Portland SD 1J,411004000947,West Sylvan Middle School,middle,6.0-8.0,670.0
+PPS,4110040,Portland SD 1J,411004001365,Jackson Middle School,middle,6.0-8.0,715.0
+PPS,4110040,Portland SD 1J,411004000872,Rosa Parks Elementary School,primary,-1.0-5.0,172.0
+PPS,4110040,Portland SD 1J,411004000949,Whitman Elementary School,primary,0.0-5.0,198.0
+PPS,4110040,Portland SD 1J,411004000938,Skyline Elementary School,primary,0.0-8.0,226.0
+PPS,4110040,Portland SD 1J,411004000926,Peninsula Elementary School,primary,0.0-5.0,235.0
+PPS,4110040,Portland SD 1J,411004000953,Woodmere Elementary School,primary,0.0-5.0,241.0
+PPS,4110040,Portland SD 1J,411004000886,Creston Elementary School,primary,0.0-5.0,246.0
+PPS,4110040,Portland SD 1J,411004000905,Irvington Elementary School,primary,0.0-5.0,249.0
+PPS,4110040,Portland SD 1J,411004000869,Arleta Elementary School,primary,0.0-5.0,252.0
+PPS,4110040,Portland SD 1J,411004000915,Lent Elementary School,primary,0.0-5.0,256.0
+PPS,4110040,Portland SD 1J,411004000914,Lee Elementary School,primary,0.0-5.0,257.0
+PPS,4110040,Portland SD 1J,411004000945,Vestal Elementary School,primary,0.0-5.0,257.0
+PPS,4110040,Portland SD 1J,411004000916,Lewis Elementary School,primary,0.0-5.0,267.0
+PPS,4110040,Portland SD 1J,411004000883,Chief Joseph Elementary School,primary,0.0-5.0,278.0
+PPS,4110040,Portland SD 1J,411004000371,Rieke Elementary School,primary,0.0-5.0,279.0
+PPS,4110040,Portland SD 1J,411004000865,Abernethy Elementary School,primary,0.0-5.0,285.0
+PPS,4110040,Portland SD 1J,411004000940,Stephenson Elementary School,primary,0.0-5.0,285.0
+PPS,4110040,Portland SD 1J,411004000933,Sabin Elementary School,primary,-1.0-5.0,293.0
+PPS,4110040,Portland SD 1J,411004000873,Beach Elementary School,primary,-1.0-5.0,295.0
+PPS,4110040,Portland SD 1J,411004000898,Grout Elementary School,primary,0.0-5.0,295.0
+PPS,4110040,Portland SD 1J,411004000918,Maplewood Elementary School,primary,0.0-5.0,296.0
+PPS,4110040,Portland SD 1J,411004001395,Forest Park Elementary School,primary,0.0-5.0,302.0
+PPS,4110040,Portland SD 1J,411004000931,Rigler Elementary School,primary,0.0-5.0,303.0
+PPS,4110040,Portland SD 1J,411004000880,Buckman Elementary School,primary,0.0-5.0,306.0
+PPS,4110040,Portland SD 1J,411004000952,Woodlawn Elementary School,primary,-1.0-5.0,306.0
+PPS,4110040,Portland SD 1J,411004000911,Dr. Martin Luther King Jr. School,primary,-1.0-5.0,312.0
+PPS,4110040,Portland SD 1J,411004000876,Boise-Eliot Elementary School,primary,-1.0-5.0,313.0
+PPS,4110040,Portland SD 1J,411004000920,Marysville Elementary School,primary,0.0-5.0,318.0
+PPS,4110040,Portland SD 1J,411004001102,Winterhaven School,primary,0.0-8.0,322.0
+PPS,4110040,Portland SD 1J,411004000881,Capitol Hill Elementary School,primary,0.0-5.0,323.0
+PPS,4110040,Portland SD 1J,411004011371,Clark Elementary School,primary,0.0-5.0,330.0
+PPS,4110040,Portland SD 1J,411004000937,Sitton Elementary School,primary,0.0-5.0,339.0
+PPS,4110040,Portland SD 1J,411004000919,Markham Elementary School,primary,0.0-5.0,341.0
+PPS,4110040,Portland SD 1J,411004000882,Chapman Elementary School,primary,0.0-5.0,353.0
+PPS,4110040,Portland SD 1J,411004000894,Glencoe Elementary School,primary,0.0-5.0,357.0
+PPS,4110040,Portland SD 1J,411004000906,James John Elementary School,primary,0.0-5.0,367.0
+PPS,4110040,Portland SD 1J,411004000871,Atkinson Elementary School,primary,0.0-5.0,372.0
+PPS,4110040,Portland SD 1J,411004000917,Llewellyn Elementary School,primary,0.0-5.0,373.0
+PPS,4110040,Portland SD 1J,411004000909,Kelly Elementary School,primary,0.0-5.0,385.0
+PPS,4110040,Portland SD 1J,411004000887,Duniway Elementary School,primary,0.0-5.0,387.0
+PPS,4110040,Portland SD 1J,411004000954,Woodstock Elementary School,primary,0.0-5.0,393.0
+PPS,4110040,Portland SD 1J,411004000870,Astor Elementary School,primary,0.0-8.0,413.0
+PPS,4110040,Portland SD 1J,411004000878,Bridlemile Elementary School,primary,0.0-5.0,418.0
+PPS,4110040,Portland SD 1J,411004001868,Rose City Park,primary,0.0-5.0,448.0
+PPS,4110040,Portland SD 1J,411004000884,Cesar Chavez K-8 School,primary,0.0-8.0,453.0
+PPS,4110040,Portland SD 1J,411004000941,Sunnyside Environmental School,primary,0.0-8.0,461.0
+PPS,4110040,Portland SD 1J,411004000877,Bridger Creative Science School,primary,0.0-8.0,474.0
+PPS,4110040,Portland SD 1J,411004000935,Scott Elementary School,primary,0.0-5.0,493.0
+PPS,4110040,Portland SD 1J,411004000867,Alameda Elementary School,primary,0.0-5.0,498.0
+PPS,4110040,Portland SD 1J,411004000899,Hayhurst Elementary School,primary,0.0-8.0,525.0
+PPS,4110040,Portland SD 1J,411004000930,Richmond Elementary School,primary,-1.0-5.0,530.0
+PPS,4110040,Portland SD 1J,411004000901,Beverly Cleary School,primary,0.0-8.0,535.0
+PPS,4110040,Portland SD 1J,411004000944,Vernon Elementary School,primary,-1.0-8.0,564.0
+PPS,4110040,Portland SD 1J,411004000890,Faubion Elementary School,primary,-1.0-8.0,585.0
+PPS,4110040,Portland SD 1J,411004000866,Ainsworth Elementary School,primary,0.0-5.0,587.0
+PPS,4110040,Portland SD 1J,411004000913,Laurelhurst Elementary School,primary,0.0-8.0,660.0

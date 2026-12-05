@@ -1,0 +1,63 @@
+{
+  "source": "PPS Board of Education meeting, October 20, 2026: Superintendent's Report (BoardBook document 14581905), slides 4 and 7-10; top-line FTE split from PPS's November 2, 2026 press conference",
+  "transcribed": "2026-12-02",
+  "enrollment_admr": {
+    "2026-27": 42312,
+    "2027-28": 41164,
+    "note": "Actual daily membership (ADMr), slide 4; 'early preliminary data'"
+  },
+  "reduction_target_total": 65000000,
+  "reduction_targets": {
+    "operations": 13546986,
+    "central_office": 9568953,
+    "specialized_programs": 9569317,
+    "schools": 32314744,
+    "note": "Slides 7-8, the 'additional 5% to building/central office' column (the proportionate 8.1% shares were operations 10,296,986, central office 6,318,953, specialized programs 12,819,317, schools 35,564,744). Specialized programs are special education and MPG."
+  },
+  "licensed_fte_cost": 145000,
+  "school_scenarios": {
+    "Status quo": {
+      "closures": 0,
+      "school_reduction": 32314744,
+      "reinvested_fte": 0.0,
+      "fte_reduced": 223.0
+    },
+    "Scenario A": {
+      "closures": 14,
+      "school_reduction": 18314744,
+      "reinvested_fte": 96.7,
+      "fte_reduced": 126.3
+    },
+    "Scenario B": {
+      "closures": 11,
+      "school_reduction": 21314744,
+      "reinvested_fte": 76.0,
+      "fte_reduced": 147.0
+    },
+    "note": "Slide 10: the schools' reduction target in FTE at $145,000 per licensed FTE. Scenarios A and B assume operational savings of $14M and $11M from closures, reinvested in schools."
+  },
+  "pps_rates_2026_27": {
+    "source": "PPS 2026-27 Adopted Budget, Vol. 1, p. 105 (General Fund salaries and budgeted FTE by employee type; payroll costs)",
+    "salaries_thousands": {
+      "licensed": 276175,
+      "classified": 65416,
+      "nonrep": 35185,
+      "administrator": 33957,
+      "other": 24531
+    },
+    "fte": {
+      "licensed": 2718.1,
+      "classified": 1255.72,
+      "nonrep": 307.62,
+      "administrator": 199.9
+    },
+    "payroll_costs_thousands": 245251
+  },
+  "top_line_fte": {
+    "total": 450,
+    "school_based": 286,
+    "school_core": 223,
+    "central_office": 170,
+    "source": "Up to 450 FTE (superintendent, 0:00:04); about 223 school-based (Oct 20 report slide 10 and 0:10:45) plus 'another 60 or so' in schools, 'takes us up to 286'; 'anything outside of that number is central office ... management ... admin ... specialists ... roughly about a 170 FTE equivalent' (0:14:18). PPS press conference, November 2, 2026 (machine transcript)."
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPS budget benchmarking</title>
+<style>
+:root { --bg:#fff; --text:#1d1d1f; --muted:#5f6368; --line:#dadce0; --link:#0b57d0; }
+@media (prefers-color-scheme: dark) { :root { --bg:#16181b; --text:#e8eaed; --muted:#9aa0a6; --line:#3c4043; --link:#8ab4f8; } }
+body { background:var(--bg); color:var(--text); font:16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; margin:0; }
+main { max-width:760px; margin:0 auto; padding:32px 16px 48px; }
+h1 { font-size:1.6rem; margin:0 0 8px; }
+p { margin:0 0 12px; }
+.muted { color:var(--muted); font-size:.92rem; }
+a { color:var(--link); }
+ul { list-style:none; padding:0; margin:24px 0; }
+li { border-top:1px solid var(--line); padding:14px 0; }
+li:last-child { border-bottom:1px solid var(--line); }
+li a { font-weight:600; font-size:1.08rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>PPS budget benchmarking</h1>
+<p>A public-data check of Education Resource Strategies' (ERS) Fall 2026 staffing benchmark of Portland Public Schools,
+presented to PPS's board on December 1, 2026
+(<a href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060">deck</a>,
+<a href="https://meetings.boardbook.org/Documents/WebViewer/915?file=14724065">memo</a>), and comparisons of our own
+from districts' budget books and state data.</p>
+<p class="muted">Independent analysis, not affiliated with PPS or ERS. Every figure links to its calculation and sources.</p>
+<ul>
+<li><a href="or-district-comparison/">Oregon district staffing comparison</a><br>
+Leadership and management (L&amp;M) and school-based FTE per 1,000 students for 16 Oregon districts from their 2024-25 to
+2026-27 budget books, budgeted L&amp;M dollars by function, and L&amp;M cost by object from ODE's 2024-25 actual spending.
+Washington's large districts as an option.</li>
+<li><a href="ers-fte-table/">ERS staffing table</a><br>
+The schools and staffing table from ERS's slides alone, each column linked to its calculation and the slide figures it
+uses, and an estimated row for PPS's proposed 2027-28 reductions.</li>
+</ul>
+<p class="muted">Source code and data: <a href="https://github.com/southie/pps-budget">github.com/southie/pps-budget</a>.</p>
+</main>
+</body>
+</html>

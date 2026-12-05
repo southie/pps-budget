@@ -1,0 +1,423 @@
+state,job_class,office_category,position_type,note
+WA,!! Unknown activity / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,00 Unknown activity / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,11 Board of Directors / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,11 Board of Directors / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,11 Board of Directors / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,12 Superintendent's Office / 11 Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,12 Superintendent's Office / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,12 Superintendent's Office / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,12 Superintendent's Office / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,12 Superintendent's Office / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,12 Superintendent's Office / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,12 Superintendent's Office / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,12 Superintendent's Office / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,13 Business Office / 11 Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,13 Business Office / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,13 Business Office / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,13 Business Office / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,13 Business Office / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,13 Business Office / 97 Service Worker,excluded,,"service workers: custodians, food service, security (operations)"
+WA,13 Business Office / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,13 Business Office / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,14 Human Resources / 11 Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,14 Human Resources / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,14 Human Resources / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,14 Human Resources / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,14 Human Resources / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,14 Human Resources / 40 Other Support Personnel,lm,individual_contributor,support staff in central administration
+WA,14 Human Resources / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,14 Human Resources / 90 Classified on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,14 Human Resources / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,14 Human Resources / 92 Crafts/Trades,excluded,,"crafts, trades and laborers: maintenance (operations)"
+WA,14 Human Resources / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,14 Human Resources / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,14 Human Resources / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,14 Human Resources / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,15 Public Relations / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,15 Public Relations / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,15 Public Relations / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,15 Public Relations / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,15 Public Relations / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,15 Public Relations / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,21 Supervision (Instruction) / 11 Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,21 Supervision (Instruction) / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,21 Supervision (Instruction) / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,21 Supervision (Instruction) / 21 Elementary Principal,school_on_central,,school administrators assigned to the district office
+WA,21 Supervision (Instruction) / 22 Elementary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,21 Supervision (Instruction) / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,21 Supervision (Instruction) / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,21 Supervision (Instruction) / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,21 Supervision (Instruction) / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,21 Supervision (Instruction) / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,21 Supervision (Instruction) / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,21 Supervision (Instruction) / 64 Contractor Educational Staff Associate,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,21 Supervision (Instruction) / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,21 Supervision (Instruction) / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,21 Supervision (Instruction) / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,21 Supervision (Instruction) / 97 Service Worker,excluded,,"service workers: custodians, food service, security (operations)"
+WA,21 Supervision (Instruction) / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,21 Supervision (Instruction) / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,22 Learning Resources / 32 Secondary Teacher,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 34 Elementary Specialist Teacher,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 40 Other Support Personnel,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 41 Library Media Specialist,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 45 Speech-Language Pathologist/Audiologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,22 Learning Resources / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,22 Learning Resources / 90 Classified on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,22 Learning Resources / 91 Aide,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 94 Office/Clerical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 96 Professional,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 97 Service Worker,shared_services,,"warehouse, delivery and print workers"
+WA,22 Learning Resources / 98 Technical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,22 Learning Resources / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,23 Principal's Office / 11 Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,23 Principal's Office / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,23 Principal's Office / 21 Elementary Principal,school_on_central,,school administrators assigned to the district office
+WA,23 Principal's Office / 22 Elementary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,23 Principal's Office / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,23 Principal's Office / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,23 Principal's Office / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,23 Principal's Office / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,23 Principal's Office / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,23 Principal's Office / 96 Professional,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 97 Service Worker,school_on_central,,service workers serving students (e.g. pupil management)
+WA,23 Principal's Office / 98 Technical,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,23 Principal's Office / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,24 Guidance and Counseling / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,24 Guidance and Counseling / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 41 Library Media Specialist,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 43 Occupational Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,24 Guidance and Counseling / 44 Social Worker,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 49 Behavior Analyst,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 52 Substitute Teacher,excluded,,ERS excludes after-school coaches and substitutes
+WA,24 Guidance and Counseling / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,24 Guidance and Counseling / 64 Contractor Educational Staff Associate,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,24 Guidance and Counseling / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,24 Guidance and Counseling / 96 Professional,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 98 Technical,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,24 Guidance and Counseling / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,25 Pupil Management / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,25 Pupil Management / 22 Elementary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,25 Pupil Management / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,25 Pupil Management / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,25 Pupil Management / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,25 Pupil Management / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 44 Social Worker,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,25 Pupil Management / 96 Professional,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,25 Pupil Management / 97 Service Worker,school_on_central,,service workers serving students (e.g. pupil management)
+WA,25 Pupil Management / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,26 Health/Related Services / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,26 Health/Related Services / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 39 Orientation and Mobility Specialist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 43 Occupational Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 44 Social Worker,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 45 Speech-Language Pathologist/Audiologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 46 Psychologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 47 Nurse,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 48 Physical Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 49 Behavior Analyst,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,26 Health/Related Services / 64 Contractor Educational Staff Associate,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,26 Health/Related Services / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 92 Crafts/Trades,excluded,,"crafts, trades and laborers: maintenance (operations)"
+WA,26 Health/Related Services / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,26 Health/Related Services / 96 Professional,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 97 Service Worker,school_on_central,,service workers serving students (e.g. pupil management)
+WA,26 Health/Related Services / 98 Technical,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,26 Health/Related Services / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,27 Teaching / 22 Elementary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,27 Teaching / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,27 Teaching / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,27 Teaching / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,27 Teaching / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 41 Library Media Specialist,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 43 Occupational Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,27 Teaching / 45 Speech-Language Pathologist/Audiologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,27 Teaching / 49 Behavior Analyst,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 52 Substitute Teacher,excluded,,ERS excludes after-school coaches and substitutes
+WA,27 Teaching / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,27 Teaching / 63 Contractor Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 64 Contractor Educational Staff Associate,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,27 Teaching / 90 Classified on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,27 Teaching / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,27 Teaching / 95 Operator,excluded,,"operators: bus drivers, vehicle operators, dispatchers (operations)"
+WA,27 Teaching / 96 Professional,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 97 Service Worker,school_on_central,,service workers serving students (e.g. pupil management)
+WA,27 Teaching / 98 Technical,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,27 Teaching / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,28 Extracurricular / 13 Other District Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 25 Other School Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 31 Elementary Homeroom Teacher,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 32 Secondary Teacher,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 33 Other Teacher,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 34 Elementary Specialist Teacher,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 40 Other Support Personnel,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 51 Extracurricular,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 90 Classified on Leave/Leave Buy Back,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 91 Aide,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,28 Extracurricular / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,31 Instructional Professional Development / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,31 Instructional Professional Development / 21 Elementary Principal,school_on_central,,school administrators assigned to the district office
+WA,31 Instructional Professional Development / 22 Elementary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,31 Instructional Professional Development / 23 Secondary Principal,school_on_central,,school administrators assigned to the district office
+WA,31 Instructional Professional Development / 24 Secondary Vice Principal,school_on_central,,school administrators assigned to the district office
+WA,31 Instructional Professional Development / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,31 Instructional Professional Development / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 41 Library Media Specialist,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 43 Occupational Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,31 Instructional Professional Development / 44 Social Worker,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 45 Speech-Language Pathologist/Audiologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,31 Instructional Professional Development / 46 Psychologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,31 Instructional Professional Development / 47 Nurse,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 48 Physical Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,31 Instructional Professional Development / 49 Behavior Analyst,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 52 Substitute Teacher,excluded,,ERS excludes after-school coaches and substitutes
+WA,31 Instructional Professional Development / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,31 Instructional Professional Development / 64 Contractor Educational Staff Associate,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,31 Instructional Professional Development / 90 Classified on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,31 Instructional Professional Development / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,31 Instructional Professional Development / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,31 Instructional Professional Development / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,31 Instructional Professional Development / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,32 Instructional Technology / 94 Office/Clerical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,32 Instructional Technology / 96 Professional,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,32 Instructional Technology / 98 Technical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,32 Instructional Technology / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,33 Curriculum / 12 Deputy/Assistant Superintendent,lm,exec_director,superintendent and deputy/assistant superintendents
+WA,33 Curriculum / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,33 Curriculum / 25 Other School Administrator,school_on_central,,school administrators assigned to the district office
+WA,33 Curriculum / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,33 Curriculum / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,33 Curriculum / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,33 Curriculum / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,33 Curriculum / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,33 Curriculum / 94 Office/Clerical,lm,sec_clerk,secretaries and clerks at the district office
+WA,33 Curriculum / 96 Professional,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,33 Curriculum / 97 Service Worker,excluded,,"service workers: custodians, food service, security (operations)"
+WA,33 Curriculum / 98 Technical,lm,individual_contributor,"analysts, accountants, specialists in central functions"
+WA,33 Curriculum / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,34 Professional Learning (State) / 31 Elementary Homeroom Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 32 Secondary Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 33 Other Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 34 Elementary Specialist Teacher,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 40 Other Support Personnel,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 41 Library Media Specialist,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 42 Counselor,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 43 Occupational Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,34 Professional Learning (State) / 44 Social Worker,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 45 Speech-Language Pathologist/Audiologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,34 Professional Learning (State) / 46 Psychologist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,34 Professional Learning (State) / 47 Nurse,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 48 Physical Therapist,shared_services,,ERS places psychologists and therapists (and contracted ESAs) in Shared Services
+WA,34 Professional Learning (State) / 49 Behavior Analyst,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,34 Professional Learning (State) / 51 Extracurricular,excluded,,ERS excludes after-school coaches and substitutes
+WA,34 Professional Learning (State) / 52 Substitute Teacher,excluded,,ERS excludes after-school coaches and substitutes
+WA,34 Professional Learning (State) / 61 Certificated on Leave/Leave Buy Back,excluded,,"paid leave and leave buy back, not a working assignment"
+WA,35 Pupil Safety / 13 Other District Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 25 Other School Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 40 Other Support Personnel,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 91 Aide,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,35 Pupil Safety / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,44 Operations (Food Services) / 95 Operator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,44 Operations (Food Services) / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,51 Supervision (Pupil Transportation) / 95 Operator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,51 Supervision (Pupil Transportation) / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,61 Supervision (Maintenance and Operation) / 13 Other District Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,61 Supervision (Maintenance and Operation) / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,61 Supervision (Maintenance and Operation) / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,61 Supervision (Maintenance and Operation) / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,61 Supervision (Maintenance and Operation) / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 91 Aide,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 92 Crafts/Trades,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 93 Laborer,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 95 Operator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,62 Grounds Maintenance / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 90 Classified on Leave/Leave Buy Back,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 92 Crafts/Trades,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 93 Laborer,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,63 Operation of Buildings / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 92 Crafts/Trades,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 93 Laborer,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,64 Maintenance / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,65 Utilities / 92 Crafts/Trades,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,65 Utilities / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,65 Utilities / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,65 Utilities / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,65 Utilities / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,67 Building and Property Security / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,67 Building and Property Security / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,67 Building and Property Security / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,72 Information Systems / 13 Other District Administrator,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,72 Information Systems / 94 Office/Clerical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,72 Information Systems / 96 Professional,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,72 Information Systems / 98 Technical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,72 Information Systems / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,73 Printing / 94 Office/Clerical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,73 Printing / 95 Operator,shared_services,,machine operators in IT or printing
+WA,73 Printing / 96 Professional,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,73 Printing / 98 Technical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,73 Printing / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,74 Warehousing and Distribution / 92 Crafts/Trades,excluded,,"crafts, trades and laborers: maintenance (operations)"
+WA,74 Warehousing and Distribution / 93 Laborer,excluded,,"crafts, trades and laborers: maintenance (operations)"
+WA,74 Warehousing and Distribution / 94 Office/Clerical,shared_services,,"IT, instructional technology, printing, warehousing, library services: as-needed support"
+WA,74 Warehousing and Distribution / 95 Operator,excluded,,"operators: bus drivers, vehicle operators, dispatchers (operations)"
+WA,74 Warehousing and Distribution / 97 Service Worker,shared_services,,"warehouse, delivery and print workers"
+WA,74 Warehousing and Distribution / 99 Director/Supervisor,lm,coordinator_manager,"directors, supervisors and coordinators of districtwide programs; the state code can't separate ERS's next layer under the superintendent's direct reports (exec) or principal supervisors"
+WA,75 Motor Pool / 92 Crafts/Trades,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,75 Motor Pool / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,75 Motor Pool / 95 Operator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,75 Motor Pool / 97 Service Worker,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,75 Motor Pool / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 13 Other District Administrator,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 40 Other Support Personnel,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 91 Aide,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 94 Office/Clerical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 96 Professional,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 98 Technical,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,91 Public Activities / 99 Director/Supervisor,excluded,,"ERS excludes operations, security, extracurricular coaches and community activities"
+WA,94 Unknown activity / 91 Aide,school_on_central,,"teachers, coaches, counselors, nurses, aides and other staff serving schools from the district office"
+WA,94 Unknown activity / 97 Service Worker,excluded,,"service workers: custodians, food service, security (operations)"
+WA,Pre-K / 11 Superintendent,excluded,,ERS excludes pre-K
+WA,Pre-K / 13 Other District Administrator,excluded,,ERS excludes pre-K
+WA,Pre-K / 21 Elementary Principal,excluded,,ERS excludes pre-K
+WA,Pre-K / 22 Elementary Vice Principal,excluded,,ERS excludes pre-K
+WA,Pre-K / 23 Secondary Principal,excluded,,ERS excludes pre-K
+WA,Pre-K / 25 Other School Administrator,excluded,,ERS excludes pre-K
+WA,Pre-K / 31 Elementary Homeroom Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 32 Secondary Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 33 Other Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 34 Elementary Specialist Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 39 Orientation and Mobility Specialist,excluded,,ERS excludes pre-K
+WA,Pre-K / 40 Other Support Personnel,excluded,,ERS excludes pre-K
+WA,Pre-K / 41 Library Media Specialist,excluded,,ERS excludes pre-K
+WA,Pre-K / 42 Counselor,excluded,,ERS excludes pre-K
+WA,Pre-K / 43 Occupational Therapist,excluded,,ERS excludes pre-K
+WA,Pre-K / 44 Social Worker,excluded,,ERS excludes pre-K
+WA,Pre-K / 45 Speech-Language Pathologist/Audiologist,excluded,,ERS excludes pre-K
+WA,Pre-K / 46 Psychologist,excluded,,ERS excludes pre-K
+WA,Pre-K / 47 Nurse,excluded,,ERS excludes pre-K
+WA,Pre-K / 48 Physical Therapist,excluded,,ERS excludes pre-K
+WA,Pre-K / 49 Behavior Analyst,excluded,,ERS excludes pre-K
+WA,Pre-K / 52 Substitute Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 61 Certificated on Leave/Leave Buy Back,excluded,,ERS excludes pre-K
+WA,Pre-K / 63 Contractor Teacher,excluded,,ERS excludes pre-K
+WA,Pre-K / 64 Contractor Educational Staff Associate,excluded,,ERS excludes pre-K
+WA,Pre-K / 90 Classified on Leave/Leave Buy Back,excluded,,ERS excludes pre-K
+WA,Pre-K / 91 Aide,excluded,,ERS excludes pre-K
+WA,Pre-K / 92 Crafts/Trades,excluded,,ERS excludes pre-K
+WA,Pre-K / 93 Laborer,excluded,,ERS excludes pre-K
+WA,Pre-K / 94 Office/Clerical,excluded,,ERS excludes pre-K
+WA,Pre-K / 95 Operator,excluded,,ERS excludes pre-K
+WA,Pre-K / 96 Professional,excluded,,ERS excludes pre-K
+WA,Pre-K / 97 Service Worker,excluded,,ERS excludes pre-K
+WA,Pre-K / 98 Technical,excluded,,ERS excludes pre-K
+WA,Pre-K / 99 Director/Supervisor,excluded,,ERS excludes pre-K
+WA,Program 81 Public Radio/Television / 33 Other Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 81 Public Radio/Television / 91 Aide,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 81 Public Radio/Television / 94 Office/Clerical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 81 Public Radio/Television / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 81 Public Radio/Television / 98 Technical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 81 Public Radio/Television / 99 Director/Supervisor,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 13 Other District Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 25 Other School Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 31 Elementary Homeroom Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 32 Secondary Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 33 Other Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 40 Other Support Personnel,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 52 Substitute Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 61 Certificated on Leave/Leave Buy Back,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 90 Classified on Leave/Leave Buy Back,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 91 Aide,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 92 Crafts/Trades,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 94 Office/Clerical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 97 Service Worker,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 98 Technical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 89 Other Community Services / 99 Director/Supervisor,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 13 Other District Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 32 Secondary Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 90 Classified on Leave/Leave Buy Back,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 91 Aide,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 93 Laborer,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 94 Office/Clerical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 95 Operator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 97 Service Worker,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 98 Technical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 98 School Food Services / 99 Director/Supervisor,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 11 Superintendent,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 12 Deputy/Assistant Superintendent,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 13 Other District Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 25 Other School Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 40 Other Support Personnel,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 90 Classified on Leave/Leave Buy Back,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 91 Aide,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 92 Crafts/Trades,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 93 Laborer,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 94 Office/Clerical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 95 Operator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 97 Service Worker,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 98 Technical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program 99 Pupil Transportation / 99 Director/Supervisor,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 12 Deputy/Assistant Superintendent,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 13 Other District Administrator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 32 Secondary Teacher,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 40 Other Support Personnel,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 92 Crafts/Trades,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 93 Laborer,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 94 Office/Clerical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 95 Operator,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 98 Technical,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program CP Capital Projects Funds / 99 Director/Supervisor,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,Program SB Associated Student Body / 96 Professional,excluded,,"ERS excludes operations (food, transportation), community services and capital projects"
+WA,*,school_on_central,,any class not listed

@@ -1,0 +1,4 @@
+# downloads: rebuilt by the tools in tools/
+data/raw/
+__pycache__/
+*.pyc

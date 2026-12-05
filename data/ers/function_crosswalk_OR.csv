@@ -1,0 +1,64 @@
+state,function_code,function_name,ers_category,note
+OR,1111,"Elementary, K-5 or K-6",school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1113,Elementary Extra-curricular,excluded,extracurricular: ERS excludes it
+OR,1121,Middle/Junior High Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1122,Middle/Junior High School  Extracurricular,excluded,extracurricular
+OR,1131,High School Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1132,High School  Extra-curricular,excluded,extracurricular
+OR,1140,Pre-kindergarten Programs,excluded,pre-kindergarten: ERS excludes pre-K
+OR,1210,Programs for the Talented and Gifted,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1220,Restrictive programs for students with disabilities,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1250,Less restrictive programs for students with disabilities,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1260,Treatment and Habilitation,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1271,Remediation,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1272,Title I,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1280,Alternative Education,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1291,English Second Language Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1292,Teen Parent Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1293,Migrant Education,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1294,Youth Corrections Education,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1295,English Language Learner (ELL),school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1299,Other Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,1300,Adult/Continuing Education Programs,excluded,adult and continuing education
+OR,1400,Summer School Programs,school,"instruction; at the district office, school_on_central (itinerant and special program teachers)"
+OR,2110,Attendance and Social Work Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2120,Guidance Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2130,Health Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2140,Psychological Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2150,Speech Pathology and Audiology Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2160,Other Student Treatment Services,school,"student support (attendance, guidance, health, psychologists, speech): at the district office, school_on_central"
+OR,2190,Service Direction: Student Support Services,lm,"service direction, student support services: directors of student services and special education (ERS academic leadership)"
+OR,2210,Improvement of Instruction Services,shared_services,"improvement of instruction (curriculum, coaches; debatable: curriculum directors are L&M in ERS); in the summary's upper bound"
+OR,2220,Educational Media Services,school,"educational media (libraries); at the district office, school_on_central"
+OR,2230,Assessment and Testing,shared_services,assessment and testing
+OR,2240,Instructional Staff Development,shared_services,"instructional staff development (debatable, as 2210); in the summary's upper bound"
+OR,2310,Board of Education Services,lm,board of education
+OR,2320,Executive Administration Services,lm,executive administration (superintendent and deputies)
+OR,2410,Office of the Principal Services,school,"school administration (principal's office); at the district office, school_on_central"
+OR,2490,Other Support Services-School Administration,school,"school administration (principal's office); at the district office, school_on_central"
+OR,2510,Direction of Business Support Services,lm,direction of business support services
+OR,2520,Fiscal Services,lm,"fiscal services (budget, accounting, payroll)"
+OR,2540,Operation and Maintenance of Plant Services,operations,operation and maintenance of plant (includes security)
+OR,2550,Student Transportation Services,operations,student transportation
+OR,2570,Internal Services,lm,"internal services (purchasing, warehousing, printing): central business"
+OR,2610,Direction of Central Support Services,lm,direction of central support services
+OR,2620,Planning; Research; Development; Evaluation Services; Grant,lm,"planning, research, development, evaluation, grant writing"
+OR,2630,Information Services,lm,"information services (public information, communications)"
+OR,2640,Staff Services,lm,staff services (HR)
+OR,2660,Technology Services,shared_services,technology services (IT): ERS shared services; in the summary's upper bound
+OR,2670,Records Management Services,lm,records management
+OR,2680,Interpretation and Translation Services,shared_services,interpretation and translation services
+OR,2690,Other Support Services - Central,lm,other central support services
+OR,2700,Supplemental Retirement Program,excluded,"supplemental retirement program (retiree costs, no current staff)"
+OR,3100,Food Services,operations,food services
+OR,3200,Other Enterprise Services,excluded,other enterprise services
+OR,3300,Community Services,excluded,community services
+OR,3500,Custody and Care of Children Services,excluded,custody and care of children (child care)
+OR,4110,Service Area Direction,excluded,facilities acquisition and construction
+OR,4120,Site Acquisition and Development Services,excluded,facilities acquisition and construction
+OR,4150,Building Acquisition; Construction; and Improvement Services,excluded,facilities acquisition and construction
+OR,4180,Other Capital Items,excluded,facilities acquisition and construction
+OR,4190,Other Facilities Construction Services,excluded,facilities acquisition and construction
+OR,5100,Debt Service,excluded,"debt service, transfers, apportionment"
+OR,5200,Transfers of Funds,excluded,"debt service, transfers, apportionment"
+OR,5300,Apportionment of Funds by ESD or LEA,excluded,"debt service, transfers, apportionment"

@@ -1,0 +1,49 @@
+state,job_class,office_category,position_type,note
+MD,"Superintendents, Deputy, Associate, and Assistant Superintendents",lm,exec_director,ERS: superintendent and direct reports and the next layer
+MD,Directors (Administration-related),lm,exec_director,"directors in administration and mid-level administration; assumed to be the third layer under the superintendent and deputies/associates (ERS's examples: Executive Director of Finance, Chief of Communications)"
+MD,Coordinators (Administration-related),lm,coordinator_manager,
+MD,Supervisors (Administration-related),lm,coordinator_manager,includes supervisors of instruction; principal supervisors can't be separated (ERS codes those apart)
+MD,Other Administrators (Administration-related),lm,coordinator_manager,
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Student Personnel Services)",lm,coordinator_manager,
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Health Services)",lm,coordinator_manager,
+MD,"Directors, Coordinators, Supervisors, and Administrators (Other budget categories)",lm,coordinator_manager,"instruction and special education program directors and coordinators (Table 2 less Tables 8-12); some may be top-layer (special education director), coded coordinator/manager"
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Operation of Plant)",excluded,,ERS excludes operations staffing (custodial and security)
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Maintenance of Plant)",excluded,,ERS excludes operations staffing (maintenance)
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Student Transportation Services)",excluded,,ERS excludes operations staffing (transportation)
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Food Services)",excluded,,ERS excludes operations staffing (food services)
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (Community Services)",excluded,,"community recreation and child care, not K-12 (ERS excludes non-K-12 programs)"
+MD,"Directors, Coordinators, Supervisors, and Other Administrators (School Construction)",excluded,,capital construction staff: treated as facilities operations
+MD,Secretaries and Clerks (Administration-related),lm,sec_clerk,"the central-office part is the fetcher's estimate (Table 8's clerks split in proportion to central and school administrators); the rest are counted at schools"
+MD,Secretaries and Clerks (Student Personnel Services),lm,sec_clerk,
+MD,Secretaries and Clerks (Health Services),lm,sec_clerk,
+MD,Secretaries and Clerks (Other budget categories),school_on_central,,"clerks budgeted to instruction and special education; level not given, assumed mostly school-based (guidance, special education and media clerks)"
+MD,Secretaries and Clerks (Operation of Plant),excluded,,ERS excludes operations staffing
+MD,Secretaries and Clerks (Maintenance of Plant),excluded,,ERS excludes operations staffing
+MD,Secretaries and Clerks (Student Transportation Services),excluded,,ERS excludes operations staffing
+MD,Secretaries and Clerks (Food Services),excluded,,ERS excludes operations staffing
+MD,Secretaries and Clerks (Community Services),excluded,,not K-12
+MD,Secretaries and Clerks (School Construction),excluded,,treated as facilities operations
+MD,Other Professionals (Other budget categories),lm,individual_contributor,"noninstructional professionals (MSDE: research specialists, admission officers and the like; also accountants, HR, IT and data staff); level not given. Includes IT professionals (ERS: Shared Services) and any school-based noninstructional professionals, which can't be separated"
+MD,Other Professional Personnel (Student Personnel Services),school_on_central,,"attendance and admission officers, registrars and auditors serving schools"
+MD,Support Staff (Other budget categories),shared_services,,"technicians and other support staff outside operations: mostly technology support (ERS: help desk and tech support are Shared Services)"
+MD,Technical Personnel (Operation of Plant),excluded,,ERS excludes operations staffing (includes security)
+MD,Service Workers (Operation of Plant),excluded,,ERS excludes custodial staff
+MD,Skilled Personnel and Laborers (Operation of Plant),excluded,,ERS excludes operations staffing
+MD,Technical Personnel (Maintenance of Plant),excluded,,ERS excludes maintenance
+MD,Service Workers (Maintenance of Plant),excluded,,ERS excludes maintenance
+MD,Skilled Personnel and Laborers (Maintenance of Plant),excluded,,ERS excludes maintenance
+MD,Service Workers and Skilled Laborers (Student Transportation Services),excluded,,ERS excludes transportation
+MD,Technical Personnel (Student Transportation Services),excluded,,ERS excludes transportation
+MD,Bus Drivers and Other Transportation Personnel,excluded,,ERS excludes transportation
+MD,Service Workers (Food Services),excluded,,ERS excludes food services
+MD,Skilled Personnel and Laborers (Food Services),excluded,,ERS excludes food services
+MD,Technical Personnel (Food Services),excluded,,ERS excludes food services
+MD,Skilled Laborers (Community Services),excluded,,not K-12
+MD,Service Workers (Community Services),excluded,,not K-12
+MD,Technical Personnel (School Construction),excluded,,treated as facilities operations
+MD,Skilled Laborers (School Construction),excluded,,treated as facilities operations
+MD,Psychological Personnel,shared_services,,ERS places psychologists and therapists in Shared Services (central-office part; school-level ones stay school-reported)
+MD,Psychological Personnel (noninstructional),shared_services,,
+MD,Therapists,shared_services,,ERS places psychologists and therapists in Shared Services (central-office part)
+MD,Therapists (noninstructional),shared_services,,
+MD,*,school_on_central,,"any other class at the central office: central instructional staff (teachers, staff developers, coaches, aides), pupil personnel workers and social workers, nurses, and noninstructional teachers and aides"

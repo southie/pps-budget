@@ -1,0 +1,14 @@
+state,job_class,office_category,position_type,note
+MI,Local Education Agency Administrators,lm,coordinator_manager,"CEPI's District Superintendent, Assistant Superintendent and District Administrator codes together: can't be split, so ERS's exec_director layer is inside this class and reads 0; most FTE in large districts are District Administrators (managers), so coordinator_manager. Compare exec + coordinator_manager combined"
+MI,LEA Directors (and Assistants),lm,coordinator_manager,District Director codes: directors below the top layers (ERS: Director in title but not top 3 levels)
+MI,Supervisors,lm,coordinator_manager,District Supervisor codes
+MI,Coordinators,lm,coordinator_manager,no FTE statewide in 2024-25 or 2025-26
+MI,Instructional coordinators,lm,coordinator_manager,"curriculum coordinators and supervisors, but CCD's definition also takes in instructional coaches and staff developers that ERS would count as School on Central; can't be split"
+MI,LEA Administrative Support Staff,lm,sec_clerk,"CCD: secretarial and clerical staff for district administrators, but also business office and data processing support that ERS would call individual_contributor; can't be split"
+MI,School Administrative Support Staff,lm,sec_clerk,office FTE only: school-type clerical and secretarial codes held at the district office or other non-school buildings
+MI,Student Support Services,shared_services,,"psychologists, social workers, nurses, attendance staff: ERS places psychologists and therapists in Shared Services; nurses and social workers can't be separated"
+MI,Special Education Support Staff,shared_services,,"special education psychologists, social workers, therapists (OT/PT/speech): ERS's Shared Services"
+MI,Special Education Other Support Staff,shared_services,,"special education diagnostic, transition and other support; uncertain: may include special education clerical staff"
+MI,Other Support Services Staff,excluded,,"mostly operations (custodial, maintenance, transportation, food service, security: 48,000 FTE statewide), which ERS excludes; also holds central business, HR, IT and communications staff CEPI doesn't separate, which ERS would count as L&M or Shared Services, so L&M is understated (see README)"
+MI,Consultants,school_on_central,,no FTE statewide in 2024-25 or 2025-26
+MI,*,school_on_central,,"any other class at the district office: teachers, aides, counselors, librarians, special education teachers, teacher consultants and aides, career/technical teachers, school administrators"

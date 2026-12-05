@@ -1,0 +1,49 @@
+state,function_code,function_name,ers_category,note
+WA,11,Board of Directors,lm,"board of directors: board, elections, audit and legal costs"
+WA,12,Superintendent's Office,lm,superintendent's office
+WA,13,Business Office,lm,"business office: budget, accounting, payroll, purchasing, risk management"
+WA,14,Human Resources,lm,human resources
+WA,15,Public Relations,lm,public relations / communications
+WA,21,Supervision - Instruction,lm,supervision of instruction: program directors and their staff (ERS: academic leadership is L&M); at schools it is school
+WA,22,Learning Resources,shared_services,"learning resources (libraries, media); at schools it is school"
+WA,23,Principal's Office,school,"principal's office; at the district office, school_on_central"
+WA,24,Guidance and Counseling,school,guidance and counseling
+WA,25,Pupil Management,school,pupil management
+WA,26,Health and Related Services,school,"health and related services (nurses, therapists; ERS places psychologists and therapists in shared services)"
+WA,27,Teaching,school,"teaching; at the district office, school_on_central (itinerant and special program teachers)"
+WA,28,Extracurricular,excluded,extracurricular: ERS excludes coaches and activities
+WA,29,Payments to School Districts,excluded,payments to other school districts (tuition)
+WA,31,Instructional Professional Development,school_on_central,"instructional professional development (coaches, trainers)"
+WA,32,Instructional Technology,shared_services,instructional technology
+WA,33,Curriculum,school_on_central,curriculum development
+WA,34,Professional Learning - State,school_on_central,state-funded professional learning days (mostly teachers)
+WA,35,Pupil Safety,operations,"pupil safety (security, crossing guards)"
+WA,41,Supervision - Food Service,operations,food service
+WA,42,Food,operations,food service
+WA,44,Operations - Food Service,operations,food service
+WA,49,Transfers - Food Service,operations,food service
+WA,51,Supervision - Transportation,operations,pupil transportation
+WA,52,Operations - Transportation,operations,pupil transportation
+WA,53,Maintenance - Transportation,operations,pupil transportation
+WA,56,Insurance - Transportation,operations,pupil transportation
+WA,58,Remote Learning Opperations,shared_services,remote learning operations
+WA,59,Transfers - Transportation,operations,pupil transportation
+WA,61,Supervision - Maintenance and Operations,operations,"maintenance, operations, utilities, security"
+WA,62,Grounds Maintenance,operations,"maintenance, operations, utilities, security"
+WA,63,Operations of Buildings,operations,"maintenance, operations, utilities, security"
+WA,64,Maintenance,operations,"maintenance, operations, utilities, security"
+WA,65,Utilities,operations,"maintenance, operations, utilities, security"
+WA,66,E-Rate - Federal,operations,E-Rate (telecommunications)
+WA,67,Building and Property Security,operations,"maintenance, operations, utilities, security"
+WA,68,Insurance - Maintenance and Operations,operations,"maintenance, operations, utilities, security"
+WA,69,Depreciation Sub-Fund Facility Maintenance,operations,"maintenance, operations, utilities, security"
+WA,72,Informational Systems,shared_services,"information systems (IT, data processing)"
+WA,73,Printing,shared_services,printing
+WA,74,Warehousing and Distribution,shared_services,warehousing and distribution
+WA,75,Motor pool,operations,motor pool
+WA,83,Interest,excluded,interest (debt)
+WA,84,Principal,excluded,principal (debt)
+WA,85,Debt Service,excluded,debt service
+WA,91,Public Activities,excluded,public activities (community)
+WA,CS,Community service programs (all activities),excluded,"community service programs (81, 86, 89), all activities"
+WA,PK,Pre-K programs (all activities),excluded,"pre-K programs (09, 22, 25, 61, 88), all activities: ERS excludes pre-K"

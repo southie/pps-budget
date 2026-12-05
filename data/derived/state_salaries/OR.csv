@@ -1,0 +1,5 @@
+state,school_year,leaid,state_dist_code,district,location,job_class,salary_group,fte,avg_salary,salary_basis,benefits_avg,source
+OR,2027,4110040,00000000002180,Portland SD 1J,all,"administrator (administrators: principals, assistant principals and central administrators together)",school_admin,199.90,169869.93,base,95713.80,PPS 2026-27 Adopted Budget
+OR,2027,4110040,00000000002180,Portland SD 1J,all,"classified (classified staff: assistants, clerical, technical and operations)",school_support,1255.72,52094.42,base,29352.78,PPS 2026-27 Adopted Budget
+OR,2027,4110040,00000000002180,Portland SD 1J,all,"licensed (licensed staff: mostly teachers, also counselors, specialists and TOSAs)",teacher,2718.10,101605.90,base,57250.19,PPS 2026-27 Adopted Budget
+OR,2027,4110040,00000000002180,Portland SD 1J,all,"nonrep (non-represented staff: central professionals, managers and confidential staff)",lm_individual_contributor,307.62,114378.13,base,64446.75,PPS 2026-27 Adopted Budget

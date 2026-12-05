@@ -1,0 +1,187 @@
+state,school_year,state_dist_code,district,leaid,k12_total,prek,charter_k12,k12_district_managed,source_url
+CO,2025-26,0010,Mapleton 1,0805550,6456.0,487.0,0.0,6456.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0020,Adams 12 Five Star Schools,0806900,32204.0,835.0,3759.0,28445.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0030,Adams County 14,0801950,4691.0,285.0,0.0,4691.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0040,School District 27J,0802580,23412.0,878.0,4737.0,18675.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0050,Bennett 29J,0802430,1767.0,82.0,545.0,1222.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0060,Strasburg 31J,0806750,1101.0,79.0,0.0,1101.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0070,Westminster Public Schools,0807230,6882.0,400.0,0.0,6882.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0100,Alamosa RE-11J,0802070,1992.0,0.0,0.0,1992.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0110,Sangre De Cristo Re-22J,0806420,220.0,15.0,0.0,220.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0120,Englewood 1,0803780,2152.0,235.0,0.0,2152.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0123,Sheridan 2,0806540,814.0,110.0,0.0,814.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0130,Cherry Creek 5,0802910,49981.0,1863.0,1140.0,48841.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0140,Littleton 6,0805310,12536.0,368.0,928.0,11608.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0170,Deer Trail 26J,0803270,299.0,24.0,0.0,299.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0180,Adams-Arapahoe 28J,0802340,36438.0,1759.0,5236.0,31202.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0190,Byers 32J,0802700,7552.0,38.0,0.0,7552.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0220,Archuleta County 50 Jt,0802190,1569.0,14.0,129.0,1440.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0230,Walsh RE-1,0807110,158.0,18.0,0.0,158.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0240,Pritchett RE-3,0806090,41.0,1.0,0.0,41.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0250,Springfield RE-4,0806630,239.0,33.0,0.0,239.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0260,Vilas RE-5,0806990,36.0,2.0,0.0,36.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0270,Campo RE-6,0802760,52.0,8.0,0.0,52.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0290,Las Animas RE-1,0805250,856.0,45.0,0.0,856.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0310,McClave Re-2,0805580,235.0,18.0,0.0,235.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0470,St Vrain Valley RE1J,0805370,31040.0,1239.0,3251.0,27789.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0480,Boulder Valley Re 2,0802490,26712.0,829.0,2373.0,24339.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0490,Buena Vista R-31,0802640,852.0,75.0,0.0,852.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0500,Salida R-32,0806330,1261.0,67.0,0.0,1261.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0510,Kit Carson R-1,0805040,89.0,6.0,0.0,89.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0520,Cheyenne County Re-5,0800001,168.0,14.0,0.0,168.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0540,Clear Creek RE-1,0803000,554.0,65.0,62.0,492.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0550,North Conejos RE-1J,0805100,873.0,0.0,0.0,873.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0560,Sanford 6J,0806390,356.0,17.0,0.0,356.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0580,South Conejos RE-10,0802130,159.0,0.0,0.0,159.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0640,Centennial R-1,0806360,138.0,18.0,0.0,138.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0740,Sierra Grande R-30,0804140,292.0,30.0,0.0,292.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0770,Crowley County RE-1-J,0803210,316.0,0.0,0.0,316.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0860,Custer County School District C-1,0807200,268.0,40.0,0.0,268.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0870,Delta County 50(J),0803330,4093.0,278.0,457.0,3636.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0880,Denver County 1,0803360,83985.0,5225.0,20316.0,63669.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0890,Dolores County RE No.2,0803420,235.0,20.0,0.0,235.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0900,Douglas County Re 1,0803450,59289.0,2246.0,16187.0,43102.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0910,Eagle County RE 50,0803540,5808.0,265.0,360.0,5448.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0920,Elizabeth School District,0803720,2554.0,112.0,604.0,1950.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0930,Kiowa C-2,0805010,252.0,36.0,0.0,252.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0940,Big Sandy 100J,0806600,294.0,28.0,0.0,294.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0950,Elbert 200,0803690,266.0,29.0,0.0,266.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0960,Agate 300,0801980,77.0,10.0,0.0,77.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0970,Calhan RJ-1,0802730,365.0,17.0,0.0,365.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0980,Harrison 2,0804530,12011.0,0.0,4002.0,8009.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,0990,Widefield 3,0806480,8976.0,371.0,76.0,8900.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1000,Fountain 8,0804080,7225.0,484.0,0.0,7225.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1010,Colorado Springs 11,0803060,22363.0,1095.0,3223.0,19140.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1020,Cheyenne Mountain 12,0802940,3603.0,123.0,0.0,3603.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1030,Manitou Springs 14,0805490,1066.0,34.0,0.0,1066.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1040,Academy 20,0801920,26131.0,340.0,4433.0,21698.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1050,Ellicott 22,0803750,901.0,96.0,0.0,901.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1060,Peyton 23 Jt,0806060,551.0,19.0,0.0,551.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1070,Hanover 28,0804500,242.0,0.0,0.0,242.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1080,Lewis-Palmer 38,0805820,6127.0,191.0,1086.0,5041.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1110,District 49,0803870,25932.0,491.0,12612.0,13320.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1120,Edison 54 JT,0803630,71.0,0.0,0.0,71.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1130,Miami/Yoder 60 JT,0805670,305.0,30.0,0.0,305.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1140,Canon City RE-1,0802790,2979.0,103.0,245.0,2734.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1150,Fremont RE-2,0803960,1158.0,85.0,0.0,1158.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1160,Cotopaxi RE-3,0803120,137.0,11.0,0.0,137.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1180,Roaring Fork RE-1,0804260,5384.0,237.0,545.0,4839.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1195,Garfield Re-2,0806240,4345.0,297.0,0.0,4345.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1220,Garfield 16,0804380,1130.0,66.0,0.0,1130.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1330,Gilpin County RE-1,0804230,304.0,25.0,0.0,304.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1340,West Grand 1-JT,0805070,367.0,0.0,0.0,367.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1350,East Grand 2,0804320,1165.0,51.0,0.0,1165.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1360,Gunnison Watershed RE1J,0804470,1962.0,73.0,35.0,1927.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1380,Hinsdale County RE 1,0804620,72.0,8.0,0.0,72.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1390,Huerfano Re-1,0807080,382.0,29.0,68.0,314.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1400,La Veta Re-2,0805160,222.0,19.0,0.0,222.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1410,North Park R-1,0807050,114.0,13.0,0.0,114.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1420,Jefferson County R-1,0804800,71354.0,2823.0,8901.0,62453.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1430,Eads RE-1,0803510,176.0,19.0,0.0,176.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1440,Plainview RE-2,0806930,21.0,7.0,0.0,21.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1450,Arriba-Flagler C-20,0802260,154.0,15.0,0.0,154.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1460,Hi-Plains R-23,0806510,77.0,5.0,0.0,77.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1480,Stratton R-4,0806780,222.0,25.0,0.0,222.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1490,Bethune R-5,0802460,97.0,15.0,0.0,97.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1500,Burlington RE-6J,0802670,660.0,60.0,0.0,660.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1510,Lake County R-1,0805190,814.0,70.0,0.0,814.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1520,Durango 9-R,0803480,4107.0,175.0,179.0,3928.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1530,Bayfield 10 Jt-R,0802400,1087.0,0.0,0.0,1087.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1540,Ignacio 11 JT,0804770,617.0,28.0,0.0,617.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1550,Poudre R-1,0803990,28269.0,864.0,2977.0,25292.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1560,Thompson R2-J,0805400,13800.0,480.0,2015.0,11785.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1570,Estes Park R-3,0803810,905.0,40.0,0.0,905.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1580,Trinidad 1,0806960,762.0,0.0,0.0,762.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1590,Primero Reorganized 2,0807260,194.0,15.0,0.0,194.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1600,Hoehne Reorganized 3,0804650,267.0,0.0,0.0,267.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1620,Aguilar Reorganized 6,0802010,86.0,10.0,0.0,86.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1750,Branson Reorganized 82,0802520,445.0,0.0,0.0,445.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1760,Kim Reorganized 88,0804980,14.0,5.0,0.0,14.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1780,Genoa-Hugo C113,0804740,205.0,16.0,0.0,205.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1790,Limon RE-4J,0805280,453.0,0.0,0.0,453.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1810,Karval RE-23,0804890,23.0,3.0,0.0,23.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1828,Valley RE-1,0806690,1791.0,122.0,0.0,1791.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1850,Frenchman RE-3,0803930,201.0,14.0,0.0,201.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1860,Buffalo RE-4J,0805640,306.0,0.0,0.0,306.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1870,Plateau RE-5,0806030,177.0,18.0,0.0,177.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1980,De Beque 49JT,0803240,187.0,13.0,0.0,187.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,1990,Plateau Valley 50,0803030,255.0,23.0,0.0,255.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2000,Mesa County Valley 51,0804350,18527.0,753.0,1297.0,17230.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2010,Creede School District,0803150,92.0,0.0,0.0,92.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2020,Moffat County RE: No 1,0805730,1624.0,119.0,0.0,1624.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2035,Montezuma-Cortez RE-1,0803090,2094.0,84.0,286.0,1808.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2055,Dolores RE-4A,0803390,591.0,58.0,0.0,591.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2070,Mancos Re-6,0805460,454.0,29.0,0.0,454.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2180,Montrose County RE-1J,0805790,5677.0,199.0,219.0,5458.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2190,West End RE-2,0805850,232.0,23.0,0.0,232.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2395,Brush RE-2(J),0802610,1211.0,123.0,0.0,1211.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2405,Fort Morgan Re-3,0804050,3125.0,202.0,0.0,3125.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2505,Weldon Valley RE-20(J),0807140,199.0,18.0,0.0,199.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2515,Wiggins RE-50(J),0807290,841.0,58.0,0.0,841.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2520,East Otero R-1,0805130,1194.0,0.0,0.0,1194.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2530,Rocky Ford R-2,0806270,557.0,0.0,0.0,557.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2535,Manzanola 3J,0805520,180.0,0.0,0.0,180.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2540,Fowler R-4J,0804110,322.0,0.0,0.0,322.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2560,Cheraw 31,0802880,199.0,10.0,0.0,199.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2570,Swink 33,0806840,299.0,0.0,0.0,299.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2580,Ouray R-1,0805970,170.0,15.0,0.0,170.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2590,Ridgway R-2,0806210,274.0,31.0,0.0,274.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2600,Platte Canyon 1,0802370,617.0,52.0,0.0,617.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2610,Park County RE-2,0803840,507.0,54.0,176.0,331.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2620,Holyoke Re-1J,0804710,519.0,0.0,0.0,519.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2630,Haxtun RE-2J,0804560,260.0,33.0,0.0,260.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2640,Aspen 1,0802280,1524.0,29.0,134.0,1390.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2650,Granada RE-1,0804290,177.0,15.0,0.0,177.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2660,Lamar Re-2,0805220,1270.0,106.0,132.0,1138.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2670,Holly RE-3,0804680,259.0,20.0,0.0,259.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2680,Wiley RE-13 Jt,0807320,258.0,19.0,0.0,258.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2690,Pueblo City 60,0806120,12846.0,456.0,572.0,12274.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2700,Pueblo County 70,0806150,9902.0,338.0,1596.0,8306.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2710,Meeker RE-1,0805610,630.0,28.0,0.0,630.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2720,Rangely RE-4,0806180,421.0,19.0,0.0,421.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2730,Upper Rio Grande School District C-7,0803300,321.0,0.0,0.0,321.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2740,Monte Vista C-8,0805760,916.0,54.0,0.0,916.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2750,Sargent RE-33J,0806450,269.0,0.0,0.0,269.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2760,Hayden RE-1,0804590,403.0,25.0,0.0,403.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2770,Steamboat Springs RE-2,0806660,2395.0,63.0,93.0,2302.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2780,South Routt RE 3,0805910,277.0,28.0,0.0,277.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2790,Mountain Valley RE 1,0806300,208.0,10.0,0.0,208.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2800,Moffat 2,0805700,206.0,7.0,101.0,105.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2810,Center 26 JT,0802850,546.0,42.0,0.0,546.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2820,Silverton 1,0806570,67.0,0.0,0.0,67.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2830,Telluride R-1,0806870,752.0,23.0,0.0,752.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2840,Norwood R-2J,0805880,173.0,15.0,0.0,173.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2862,Julesburg Re-1,0804860,855.0,22.0,0.0,855.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,2865,Revere School District,0806000,124.0,12.0,0.0,124.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3000,Summit RE-1,0806810,3217.0,161.0,0.0,3217.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3010,Cripple Creek-Victor RE-1,0803180,253.0,27.0,0.0,253.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3020,Woodland Park Re-2,0807380,1740.0,110.0,584.0,1156.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3030,Akron R-1,0802040,391.0,16.0,0.0,391.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3040,Arickaree R-2,0802220,63.0,8.0,0.0,63.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3050,Otis R-3,0805940,160.0,13.0,0.0,160.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3060,Lone Star 101,0805340,121.0,0.0,0.0,121.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3070,Woodlin R-104,0807410,63.0,5.0,0.0,63.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3080,Weld County RE-1,0804200,1521.0,70.0,0.0,1521.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3085,Eaton RE-2,0803600,2004.0,0.0,0.0,2004.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3090,Weld County School District RE-3J,0804920,2403.0,193.0,179.0,2224.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3100,Weld RE-4,0807350,8618.0,265.0,2067.0,6551.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3110,Johnstown-Milliken RE-5J,0804830,4019.0,186.0,513.0,3506.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3120,Greeley 6,0804410,22279.0,499.0,5104.0,17175.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3130,Platte Valley RE-7,0804950,1127.0,93.0,0.0,1127.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3140,Weld Re-8 Schools,0804020,2246.0,191.0,0.0,2246.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3145,Ault-Highland RE-9,0802310,944.0,0.0,0.0,944.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3146,Briggsdale RE-10,0802550,156.0,8.0,0.0,156.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3147,Prairie RE-11,0806720,156.0,6.0,0.0,156.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3148,Pawnee RE-12,0804440,55.0,2.0,0.0,55.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3200,Yuma 1,0800016,748.0,58.0,0.0,748.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3210,Wray RD-2,0800017,705.0,39.0,0.0,705.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3220,Idalia RJ-3,0800018,136.0,15.0,0.0,136.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,3230,Liberty J-4,0800019,68.0,12.0,0.0,68.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,8001,Charter School Institute,0800020,20501.0,465.0,20501.0,0.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9000,Colorado School for the Deaf and Blind,0800023,151.0,14.0,0.0,151.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9035,Centennial BOCES,0899200,125.0,0.0,0.0,125.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9050,San Juan BOCES,0899300,60.0,0.0,0.0,60.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9130,Expeditionary BOCES,0800004,377.0,0.0,0.0,377.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9170,Education reEnvisioned BOCES,0800282,13502.0,0.0,0.0,13502.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9175,Colorado River BOCES,0800292,139.0,0.0,0.0,139.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a
+CO,2025-26,9999,Colorado Detention Center,,184.0,0.0,0.0,184.0,https://ed.cde.state.co.us/fs/resource-manager/view/e1a21323-72ee-4c73-858b-fab252d0e75a

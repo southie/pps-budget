@@ -1,0 +1,85 @@
+state,function_code,function_name,ers_category,note
+MA,1110,School Committee,lm,school committee
+MA,1210,Superintendent,lm,superintendent
+MA,1220,Assistant Superintendents,lm,assistant superintendents
+MA,1230,Other District-Wide Administration,lm,other district-wide administration
+MA,1410,Business and Finance,lm,business and finance
+MA,1420,Human Resources and Benefits,lm,human resources and benefits administration
+MA,1430,Legal Service for School Committee,lm,legal services for the school committee
+MA,1435,Legal Settlements,excluded,legal settlements: one-time
+MA,1450,Administrative Technology-Districtwide,shared_services,district-wide administrative technology (IT)
+MA,2110,Curriculum Directors and Dept. Heads (Supervisory),school_on_central,"curriculum directors and department heads, supervisory: district-wide directors (ERS: L&M) and school department heads together; upper bound for L&M in the summary"
+MA,2120,Curriculum Directors and Dept. Heads (Non-Supervisory),school,"curriculum directors and department heads, non-supervisory"
+MA,2130,Instructional Technology Leadership and Training,shared_services,instructional technology leadership and training
+MA,2210,School Leadership,school,"school leadership (principals, assistant principals, school office)"
+MA,2250,Administrative Technology and Support (Schools),shared_services,administrative technology and support in schools
+MA,2305,"Teachers, Classroom",school,instruction and student services in schools
+MA,2320,Medical/ Therapeutic Services,shared_services,medical/therapeutic services (ERS places therapists in shared services)
+MA,2324,"Substitutes, Long-Term",excluded,substitutes (ERS excludes)
+MA,2325,"Substitutes, Short-Term",excluded,substitutes (ERS excludes)
+MA,2330,Paraprofessionals,school,instruction and student services in schools
+MA,2340,Librarians/Media Center Directors,school,instruction and student services in schools
+MA,2345,Distance Learning and Online Coursework,school,instruction and student services in schools
+MA,2351,Professional Development Leadership,school_on_central,professional development leadership
+MA,2352,Instructional Coaches,school_on_central,instructional coaches
+MA,2354,Stipends for Teachers Providing Instructional Coaching,school_on_central,stipends for teacher coaches
+MA,2356,Costs for Instructional Staff to Attend Professional Development,school_on_central,professional development costs
+MA,2358,Outside Professional Development Providers for Instructional Staff,school_on_central,outside professional development providers
+MA,2410,Textbooks,school,instruction and student services in schools
+MA,2415,Other Instructional Matls (Libraries),school,instruction and student services in schools
+MA,2420,Instructional Equipment,school,instruction and student services in schools
+MA,2430,General Classroom Supplies,school,instruction and student services in schools
+MA,2440,Other Instructional Services,school,instruction and student services in schools
+MA,2451,Instructional Hardware - Student and Staff Devices (computers),school,instruction and student services in schools
+MA,2453,Instructional Hardware - All Other,school,instruction and student services in schools
+MA,2455,Instructional Software and Other Instructional Materials,school,instruction and student services in schools
+MA,2710,Guidance incl Adjustment Counselors,school,instruction and student services in schools
+MA,2720,Testing and Assessment,school_on_central,testing and assessment
+MA,2800,Psychological Services,shared_services,psychological services
+MA,3100,Attendance and Parent Liaison Services,school,instruction and student services in schools
+MA,3200,Medical/Health Services,school,instruction and student services in schools
+MA,3300,Transportation Services,operations,transportation
+MA,3400,Food Services,operations,food services
+MA,3510,Athletics,excluded,athletics (ERS excludes)
+MA,3520,Other Student Activities,excluded,other student activities
+MA,3600,School Security,operations,school security
+MA,4110,Custodial Services,operations,operations and maintenance
+MA,4120,Heating of Buildings,operations,operations and maintenance
+MA,4130,Utility Services,operations,operations and maintenance
+MA,4210,Maintenance of Grounds,operations,operations and maintenance
+MA,4220,Maintenance of Buildings,operations,operations and maintenance
+MA,4225,Building Security System,operations,operations and maintenance
+MA,4230,Maintenance of Equipment,operations,operations and maintenance
+MA,4300,Extraordinary Maintenance,operations,operations and maintenance
+MA,4400,"Technology Infrastructure, Maintenance, and Support - Salaries",shared_services,"technology infrastructure and support, salaries"
+MA,4450,"Technology Infrastructure, Maintenance, and Support - All Other",shared_services,"technology infrastructure and support, other"
+MA,5100,Employer Retirement Contributions,excluded,benefits and fixed charges for all staff (not by function)
+MA,5150,Employee Separation Costs,excluded,benefits and fixed charges for all staff (not by function)
+MA,5200,Insurance for Active Employees,excluded,benefits and fixed charges for all staff (not by function)
+MA,5250,Insurance for Retired School Employees,excluded,benefits and fixed charges for all staff (not by function)
+MA,5260,Other Non-Employee Insurance,excluded,benefits and fixed charges for all staff (not by function)
+MA,5300,Rental Lease of Equipment,excluded,benefits and fixed charges for all staff (not by function)
+MA,5350,Rental Lease of Buildings,excluded,benefits and fixed charges for all staff (not by function)
+MA,5400,Short Term Interest RANs,excluded,benefits and fixed charges for all staff (not by function)
+MA,5500,Other Fixed Charges,excluded,benefits and fixed charges for all staff (not by function)
+MA,5550,School Crossing Guards,operations,school crossing guards
+MA,9100,Tuition to Mass. Schools,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9110,Tuition for School Choice,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9120,Tuition to Commonwealth Charter Schools,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9125,Tuition to Horace Mann Charter Schools,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9130,Charter Transportation Tuition,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9200,Tuition to Out-of-State Schools,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9300,Tuition to Non-Public Schools,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,9400,Tuition to Collaboratives,excluded,"out-of-district tuition (charters, choice, special education placements)"
+MA,ADMN-other,Administration (not itemized),lm,administration not itemized by function (a few districts)
+MA,BENE-other,"Insurance, Retirement Programs and Other (not itemized)",excluded,fixed charges not itemized
+MA,COMM-other,Community Activities (not itemized),excluded,community activities
+MA,GUID-other,"Guidance, Counseling and Testing (not itemized)",school,guidance not itemized
+MA,LDRS-other,Instructional Leadership (not itemized),school,instructional leadership not itemized
+MA,MATL-other,"Instructional Materials, Equipment and Technology (not itemized)",school,instructional materials not itemized
+MA,ODTR-other,Out-of-district Transportation (not itemized),operations,out-of-district transportation not itemized
+MA,OPMN-other,Operations and Maintenance (not itemized),operations,operations not itemized
+MA,PDEV-other,Professional Development (not itemized),school_on_central,professional development not itemized
+MA,SERV-other,Pupil Services (not itemized),excluded,"pupil services not itemized (mixes transportation, food, health)"
+MA,TCHR-other,Teachers (not itemized),school,teachers not itemized
+MA,TSER-other,Other Teaching Services (not itemized),school,other teaching services not itemized

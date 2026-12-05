@@ -1,0 +1,375 @@
+leaid,lea_name,state_location,enrollment,fin_sal_share_central,lm_estimate,lm_estimate_rmse,lm_proxy
+4825170,KATY ISD,TX,96111.0000,0.0292,0.0461,0.0119,fin_sal_share_central
+2102990,Jefferson County,KY,95180.0000,0.0350,0.0498,0.0119,fin_sal_share_central
+0634320,San Diego Unified,CA,95175.0000,0.0338,0.0491,0.0119,fin_sal_share_central
+1301740,DeKalb County,GA,91752.0000,0.0486,0.0585,0.0119,fin_sal_share_central
+0803360,School District No. 1 in the county of Denver and State of C,CO,90471.0000,0.0911,0.0854,0.0119,fin_sal_share_central
+5103130,Prince William County Public Schools,VA,90242.0000,0.0334,0.0488,0.0119,fin_sal_share_central
+1201560,PINELLAS,FL,87876.0000,0.0306,0.0470,0.0119,fin_sal_share_central
+1302280,Fulton County,GA,87019.0000,0.0383,0.0519,0.0119,fin_sal_share_central
+4900030,Alpine District,UT,86645.0000,0.0310,0.0473,0.0119,fin_sal_share_central
+1201530,PASCO,FL,86627.0000,0.0289,0.0460,0.0119,fin_sal_share_central
+2400060,Anne Arundel County Public Schools,MD,85029.0000,0.0379,0.0517,0.0119,fin_sal_share_central
+5102250,Loudoun County Public Schools,VA,81486.0000,0.0311,0.0473,0.0119,fin_sal_share_central
+4703180,Davidson County,TN,81021.0000,0.0403,0.0532,0.0119,fin_sal_share_central
+4819650,FORT BEND ISD,TX,79663.0000,0.0387,0.0522,0.0119,fin_sal_share_central
+4800211,IDEA PUBLIC SCHOOLS,TX,79430.0000,,,0.0119,fin_sal_share_central
+4502310,Greenville 01,SC,77774.0000,0.0299,0.0466,0.0119,fin_sal_share_central
+2400090,Baltimore City Public Schools,MD,76807.0000,0.0828,0.0802,0.0119,fin_sal_share_central
+1201470,OSCEOLA,FL,75314.0000,0.0358,0.0503,0.0119,fin_sal_share_central
+3500060,ALBUQUERQUE,NM,74792.0000,0.0337,0.0490,0.0119,fin_sal_share_central
+0804800,Jefferson County School District No. R-1,CO,73532.0000,0.0482,0.0582,0.0119,fin_sal_share_central
+4815000,CONROE ISD,TX,72914.0000,0.0225,0.0419,0.0119,fin_sal_share_central
+4808940,AUSTIN ISD,TX,72272.0000,0.0428,0.0548,0.0119,fin_sal_share_central
+4900210,Davis District,UT,71428.0000,0.0359,0.0504,0.0119,fin_sal_share_central
+1200150,BREVARD,FL,71198.0000,0.0280,0.0454,0.0119,fin_sal_share_central
+4819700,FORT WORTH ISD,TX,70405.0000,0.0367,0.0509,0.0119,fin_sal_share_central
+0614550,Fresno Unified,CA,68131.0000,0.0446,0.0559,0.0119,fin_sal_share_central
+3701920,Guilford County Schools,NC,67620.0000,0.0361,0.0505,0.0119,fin_sal_share_central
+5509600,Milwaukee School District,WI,65599.0000,0.0620,0.0670,0.0119,fin_sal_share_central
+4820010,FRISCO ISD,TX,65289.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+5103840,Virginia Beach City Public Schools,VA,64731.0000,0.0283,0.0456,0.0119,fin_sal_share_central
+3200480,Washoe County,NV,64244.0000,0.0594,0.0653,0.0119,fin_sal_share_central
+5100840,Chesterfield County Public Schools,VA,64194.0000,0.0209,0.0409,0.0119,fin_sal_share_central
+1201710,SEMINOLE,FL,63934.0000,0.0213,0.0411,0.0119,fin_sal_share_central
+3200001,State Sponsored Charter Schools,NV,63609.0000,,,0.0119,fin_sal_share_central
+0612330,Elk Grove Unified,CA,63421.0000,0.0369,0.0510,0.0119,fin_sal_share_central
+0622500,Long Beach Unified,CA,62644.0000,0.0402,0.0531,0.0119,fin_sal_share_central
+1201920,VOLUSIA,FL,61724.0000,0.0342,0.0493,0.0119,fin_sal_share_central
+0803450,Douglas County School District No. Re 1,CO,61243.0000,0.0348,0.0497,0.0119,fin_sal_share_central
+4702220,Knox County,TN,60185.0000,0.0298,0.0465,0.0119,fin_sal_share_central
+3600103,NEW YORK CITY GEOGRAPHIC DISTRICT #31,NY,60164.0000,,,0.0119,fin_sal_share_central
+4900360,Granite District,UT,59106.0000,0.0272,0.0449,0.0119,fin_sal_share_central
+4900420,Jordan District,UT,58788.0000,0.0249,0.0434,0.0119,fin_sal_share_central
+2400420,Howard County Public Schools,MD,57565.0000,0.0200,0.0403,0.0119,fin_sal_share_central
+4832940,NORTH EAST ISD,TX,56420.0000,0.0199,0.0402,0.0119,fin_sal_share_central
+4807710,ALDINE ISD,TX,56419.0000,0.0276,0.0451,0.0119,fin_sal_share_central
+0404970,Mesa Unified District (4235),AZ,55821.0000,0.0350,0.0498,0.0119,fin_sal_share_central
+3600077,NEW YORK CITY GEOGRAPHIC DISTRICT # 2,NY,55345.0000,,,0.0119,fin_sal_share_central
+1302220,Forsyth County,GA,54864.0000,0.0254,0.0437,0.0119,fin_sal_share_central
+1201230,MANATEE,FL,54215.0000,0.0515,0.0603,0.0119,fin_sal_share_central
+4808700,ARLINGTON ISD,TX,53339.0000,0.0348,0.0497,0.0119,fin_sal_share_central
+3174820,OMAHA PUBLIC SCHOOLS,NE,52524.0000,0.0254,0.0437,0.0119,fin_sal_share_central
+4825740,KLEIN ISD,TX,52437.0000,0.0292,0.0461,0.0119,fin_sal_share_central
+3701500,Winston Salem / Forsyth County Schools,NC,52430.0000,0.0243,0.0430,0.0119,fin_sal_share_central
+1201740,ST. JOHNS,FL,52324.0000,0.0196,0.0400,0.0119,fin_sal_share_central
+1100030,District of Columbia Public Schools,DC,52299.0000,0.0447,0.0560,0.0119,fin_sal_share_central
+4703690,Rutherford County,TN,52127.0000,0.0166,0.0381,0.0119,fin_sal_share_central
+0802910,Cherry Creek School District No. 5 in the county of Arapah,CO,51980.0000,0.0464,0.0571,0.0119,fin_sal_share_central
+1301230,Clayton County,GA,51055.0000,0.0348,0.0497,0.0119,fin_sal_share_central
+4820340,GARLAND ISD,TX,51021.0000,0.0840,0.0809,0.0119,fin_sal_share_central
+5101890,Henrico County Public Schools,VA,50915.0000,0.0300,0.0466,0.0119,fin_sal_share_central
+4501440,Charleston 01,SC,50856.0000,0.0441,0.0556,0.0119,fin_sal_share_central
+5307710,Seattle School District No. 1,WA,50773.0000,0.0440,0.0555,0.0119,fin_sal_share_central
+3600098,NEW YORK CITY GEOGRAPHIC DISTRICT #24,NY,50026.0000,,,0.0119,fin_sal_share_central
+0102370,Mobile County,AL,49946.0000,0.0991,0.0905,0.0119,fin_sal_share_central
+1300120,Atlanta Public Schools,GA,49945.0000,0.0578,0.0643,0.0119,fin_sal_share_central
+0609850,Corona-Norco Unified,CA,49487.0000,0.0311,0.0473,0.0119,fin_sal_share_central
+1201770,ST. LUCIE,FL,49308.0000,0.0391,0.0524,0.0119,fin_sal_share_central
+3700011,Cumberland County Schools,NC,49002.0000,0.0211,0.0410,0.0119,fin_sal_share_central
+0634410,San Francisco Unified,CA,48902.0000,0.0539,0.0618,0.0119,fin_sal_share_central
+2601103,Detroit Public Schools Community District,MI,48828.0000,0.0671,0.0702,0.0119,fin_sal_share_central
+4502490,Horry 01,SC,48662.0000,0.0523,0.0608,0.0119,fin_sal_share_central
+4823910,HUMBLE ISD,TX,48502.0000,0.0287,0.0458,0.0119,fin_sal_share_central
+1200330,COLLIER,FL,48252.0000,0.0405,0.0533,0.0119,fin_sal_share_central
+4818300,EL PASO ISD,TX,48118.0000,0.0331,0.0486,0.0119,fin_sal_share_central
+2400330,Frederick County Public Schools,MD,48054.0000,0.0249,0.0434,0.0119,fin_sal_share_central
+1201050,LAKE,FL,47982.0000,0.0383,0.0519,0.0119,fin_sal_share_central
+4827300,LEWISVILLE ISD,TX,47876.0000,0.0357,0.0503,0.0119,fin_sal_share_central
+4838080,ROUND ROCK ISD,TX,46954.0000,0.0340,0.0492,0.0119,fin_sal_share_central
+2200840,Jefferson Parish,LA,46790.0000,0.0545,0.0622,0.0119,fin_sal_share_central
+4826580,LAMAR CISD,TX,46786.0000,0.0301,0.0467,0.0119,fin_sal_share_central
+4840710,SOCORRO ISD,TX,46668.0000,0.0325,0.0482,0.0119,fin_sal_share_central
+4835100,PLANO ISD,TX,46612.0000,0.0325,0.0482,0.0119,fin_sal_share_central
+3904380,Columbus City Schools District,OH,46515.0000,0.0588,0.0649,0.0119,fin_sal_share_central
+4834320,PASADENA ISD,TX,46491.0000,0.0356,0.0502,0.0119,fin_sal_share_central
+1201260,MARION,FL,46352.0000,0.0335,0.0489,0.0119,fin_sal_share_central
+3600151,NEW YORK CITY GEOGRAPHIC DISTRICT #20,NY,46246.0000,,,0.0119,fin_sal_share_central
+2502790,Boston,MA,46094.0000,0.0475,0.0578,0.0119,fin_sal_share_central
+2012990,Wichita,KS,46073.0000,0.0375,0.0514,0.0119,fin_sal_share_central
+4701590,Hamilton County,TN,45981.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+1201680,SARASOTA,FL,45246.0000,0.0325,0.0482,0.0119,fin_sal_share_central
+3411340,Newark Public School District,NJ,44199.0000,0.0260,0.0441,0.0119,fin_sal_share_central
+0634170,San Bernardino City Unified,CA,44192.0000,0.0380,0.0517,0.0119,fin_sal_share_central
+4838730,SAN ANTONIO ISD,TX,44047.0000,0.0425,0.0546,0.0119,fin_sal_share_central
+4900630,Nebo District,UT,43696.0000,0.0383,0.0519,0.0119,fin_sal_share_central
+0609030,Clovis Unified,CA,43669.0000,0.0347,0.0496,0.0119,fin_sal_share_central
+4110040,Portland SD 1J,OR,43357.0000,0.0591,0.0651,0.0119,fin_sal_share_central
+0619540,Kern High,CA,43237.0000,0.0395,0.0527,0.0119,fin_sal_share_central
+1302820,Henry County,GA,43012.0000,0.0226,0.0420,0.0119,fin_sal_share_central
+4825660,KILLEEN ISD,TX,42883.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+4827030,LEANDER ISD,TX,42608.0000,0.0351,0.0499,0.0119,fin_sal_share_central
+0200180,Anchorage School District,AK,42573.0000,0.0496,0.0591,0.0119,fin_sal_share_central
+3600087,NEW YORK CITY GEOGRAPHIC DISTRICT #10,NY,42464.0000,,,0.0119,fin_sal_share_central
+3172840,LINCOLN PUBLIC SCHOOLS,NE,42301.0000,0.0206,0.0407,0.0119,fin_sal_share_central
+2101860,Fayette County,KY,42138.0000,0.0506,0.0597,0.0119,fin_sal_share_central
+1301110,Cherokee County,GA,42031.0000,0.0175,0.0387,0.0119,fin_sal_share_central
+3600123,NEW YORK CITY GEOGRAPHIC DISTRICT #27,NY,41868.0000,,,0.0119,fin_sal_share_central
+4704530,Williamson County,TN,41593.0000,0.0279,0.0453,0.0119,fin_sal_share_central
+0401870,Chandler Unified District #80 (4242),AZ,41421.0000,0.0317,0.0477,0.0119,fin_sal_share_central
+3704620,Union County Public Schools,NC,41404.0000,0.0307,0.0471,0.0119,fin_sal_share_central
+4843650,UNITED ISD,TX,40742.0000,0.0315,0.0476,0.0119,fin_sal_share_central
+5100810,Chesapeake City Public Schools,VA,40607.0000,0.0209,0.0409,0.0119,fin_sal_share_central
+0607440,Capistrano Unified,CA,40358.0000,0.0353,0.0500,0.0119,fin_sal_share_central
+0408800,Tucson Unified District (4403),AZ,40316.0000,0.0380,0.0517,0.0119,fin_sal_share_central
+4814280,CLEAR CREEK ISD,TX,39684.0000,0.0325,0.0482,0.0119,fin_sal_share_central
+0634620,San Juan Unified,CA,39446.0000,0.0535,0.0616,0.0119,fin_sal_share_central
+4501170,Berkeley 01,SC,39423.0000,0.0380,0.0517,0.0119,fin_sal_share_central
+4703030,Montgomery County,TN,39385.0000,0.0317,0.0477,0.0119,fin_sal_share_central
+2200540,East Baton Rouge Parish,LA,39320.0000,0.0337,0.0490,0.0119,fin_sal_share_central
+1200300,CLAY,FL,39122.0000,0.0232,0.0423,0.0119,fin_sal_share_central
+1602100,JOINT SCHOOL DISTRICT NO. 2,ID,38740.0000,0.0318,0.0478,0.0119,fin_sal_share_central
+0802340,Aurora Joint District No. 28 of the counties of Adams and A,CO,38702.0000,0.0554,0.0628,0.0119,fin_sal_share_central
+4807830,ALIEF ISD,TX,38610.0000,0.0235,0.0425,0.0119,fin_sal_share_central
+2703180,Anoka-Hennepin School District,MN,38354.0000,0.0269,0.0447,0.0119,fin_sal_share_central
+3600100,NEW YORK CITY GEOGRAPHIC DISTRICT #28,NY,38133.0000,,,0.0119,fin_sal_share_central
+0633150,Riverside Unified,CA,38033.0000,0.0426,0.0547,0.0119,fin_sal_share_central
+0684500,Irvine Unified,CA,38028.0000,0.0307,0.0471,0.0119,fin_sal_share_central
+4110820,Salem-Keizer SD 24J,OR,37982.0000,0.1265,0.1079,0.0119,fin_sal_share_central
+4830390,MESQUITE ISD,TX,37930.0000,0.0375,0.0514,0.0119,fin_sal_share_central
+0633840,Sacramento City Unified,CA,37913.0000,0.0342,0.0493,0.0119,fin_sal_share_central
+4101920,Beaverton SD 48J,OR,37891.0000,0.0464,0.0571,0.0119,fin_sal_share_central
+2400390,Harford County Public Schools,MD,37771.0000,0.0316,0.0477,0.0119,fin_sal_share_central
+3702370,Johnston County Public Schools,NC,37320.0000,0.0249,0.0434,0.0119,fin_sal_share_central
+0614880,Garden Grove Unified,CA,37009.0000,0.0327,0.0484,0.0119,fin_sal_share_central
+4837020,RICHARDSON ISD,TX,36971.0000,0.0296,0.0464,0.0119,fin_sal_share_central
+4901140,Washington District,UT,36961.0000,0.0229,0.0421,0.0119,fin_sal_share_central
+1200510,ESCAMBIA,FL,36768.0000,0.0463,0.0570,0.0119,fin_sal_share_central
+3600102,NEW YORK CITY GEOGRAPHIC DISTRICT #30,NY,36624.0000,,,0.0119,fin_sal_share_central
+4811680,BROWNSVILLE ISD,TX,36140.0000,0.0261,0.0442,0.0119,fin_sal_share_central
+0635310,Santa Ana Unified,CA,36036.0000,0.0400,0.0530,0.0119,fin_sal_share_central
+2201650,St. Tammany Parish,LA,35956.0000,0.0247,0.0433,0.0119,fin_sal_share_central
+3700530,Cabarrus County Schools,NC,35772.0000,0.0293,0.0462,0.0119,fin_sal_share_central
+1301020,Savannah-Chatham County,GA,35744.0000,0.0451,0.0562,0.0119,fin_sal_share_central
+0101920,Jefferson County,AL,35444.0000,0.0296,0.0464,0.0119,fin_sal_share_central
+4828920,MANSFIELD ISD,TX,35354.0000,0.0279,0.0453,0.0119,fin_sal_share_central
+2801320,DeSoto County School District,MS,34934.0000,0.0565,0.0635,0.0119,fin_sal_share_central
+3904375,Cincinnati Public Schools,OH,34531.0000,0.0627,0.0674,0.0119,fin_sal_share_central
+0806900,Adams 12 Five Star Schools,CO,34466.0000,0.0568,0.0637,0.0119,fin_sal_share_central
+0406250,Peoria Unified School District (4237),AZ,34436.0000,0.0348,0.0497,0.0119,fin_sal_share_central
+3600122,NEW YORK CITY GEOGRAPHIC DISTRICT #25,NY,34433.0000,,,0.0119,fin_sal_share_central
+0631530,Poway Unified,CA,34405.0000,0.0419,0.0542,0.0119,fin_sal_share_central
+0638640,Sweetwater Union High,CA,34282.0000,0.0530,0.0613,0.0119,fin_sal_share_central
+3600152,NEW YORK CITY GEOGRAPHIC DISTRICT #21,NY,34189.0000,,,0.0119,fin_sal_share_central
+4846680,YSLETA ISD,TX,34062.0000,0.0349,0.0498,0.0119,fin_sal_share_central
+1713710,SD U-46,IL,34036.0000,0.0503,0.0595,0.0119,fin_sal_share_central
+0628050,Oakland Unified,CA,33838.0000,0.0455,0.0565,0.0119,fin_sal_share_central
+4818000,ECTOR COUNTY ISD,TX,33663.0000,0.0393,0.0526,0.0119,fin_sal_share_central
+0638010,Stockton Unified,CA,33648.0000,0.0368,0.0510,0.0119,fin_sal_share_central
+4030240,TULSA,OK,33617.0000,0.0702,0.0722,0.0119,fin_sal_share_central
+4841220,SPRING ISD,TX,33590.0000,0.0471,0.0575,0.0119,fin_sal_share_central
+4818180,EDINBURG CISD,TX,33343.0000,0.0182,0.0392,0.0119,fin_sal_share_central
+4816740,DENTON ISD,TX,33329.0000,0.0451,0.0562,0.0119,fin_sal_share_central
+3904378,Cleveland Municipal,OH,33143.0000,0.0585,0.0647,0.0119,fin_sal_share_central
+0614400,Fremont Unified,CA,33134.0000,0.0314,0.0475,0.0119,fin_sal_share_central
+4815270,CORPUS CHRISTI ISD,TX,33103.0000,0.0363,0.0507,0.0119,fin_sal_share_central
+2733840,Saint Paul Public Schools,MN,33041.0000,0.0429,0.0548,0.0119,fin_sal_share_central
+0613920,Fontana Unified,CA,32794.0000,0.0418,0.0541,0.0119,fin_sal_share_central
+4800264,KIPP TEXAS PUBLIC SCHOOLS,TX,32771.0000,,,0.0119,fin_sal_share_central
+4022770,OKLAHOMA CITY,OK,32750.0000,0.0562,0.0633,0.0119,fin_sal_share_central
+4900142,Canyons District,UT,32688.0000,0.0481,0.0581,0.0119,fin_sal_share_central
+4841100,SPRING BRANCH ISD,TX,32668.0000,0.0397,0.0528,0.0119,fin_sal_share_central
+0407750,Deer Valley Unified District (4246),AZ,32265.0000,0.0359,0.0504,0.0119,fin_sal_share_central
+3600088,NEW YORK CITY GEOGRAPHIC DISTRICT #11,NY,32263.0000,,,0.0119,fin_sal_share_central
+2200300,Caddo Parish,LA,32165.0000,0.0303,0.0468,0.0119,fin_sal_share_central
+4833180,NORTHWEST ISD,TX,32098.0000,0.0442,0.0557,0.0119,fin_sal_share_central
+4901200,Weber District,UT,32054.0000,0.0437,0.0553,0.0119,fin_sal_share_central
+1201380,OKALOOSA,FL,32047.0000,0.0335,0.0489,0.0119,fin_sal_share_central
+4825260,KELLER ISD,TX,32042.0000,0.0347,0.0496,0.0119,fin_sal_share_central
+0100270,Baldwin County,AL,31965.0000,0.0298,0.0465,0.0119,fin_sal_share_central
+3701260,Durham Public Schools,NC,31865.0000,0.0430,0.0549,0.0119,fin_sal_share_central
+3600153,NEW YORK CITY GEOGRAPHIC DISTRICT #22,NY,31858.0000,,,0.0119,fin_sal_share_central
+5103660,Stafford County Public Schools,VA,31812.0000,0.0397,0.0528,0.0119,fin_sal_share_central
+4836000,PROSPER ISD,TX,31651.0000,0.0493,0.0589,0.0119,fin_sal_share_central
+1201110,LEON,FL,31645.0000,0.0608,0.0662,0.0119,fin_sal_share_central
+0805370,St. Vrain Valley School District No. Re1J,CO,31607.0000,0.0566,0.0635,0.0119,fin_sal_share_central
+0403400,Gilbert Unified District (4239),AZ,31560.0000,0.0373,0.0513,0.0119,fin_sal_share_central
+1304020,Paulding County,GA,31426.0000,0.0257,0.0439,0.0119,fin_sal_share_central
+3701620,Gaston County Schools,NC,30995.0000,0.0284,0.0456,0.0119,fin_sal_share_central
+5304230,Lake Washington School District,WA,30986.0000,0.0359,0.0504,0.0119,fin_sal_share_central
+1302880,Houston County,GA,30939.0000,0.0272,0.0449,0.0119,fin_sal_share_central
+0625800,Moreno Valley Unified,CA,30926.0000,0.0382,0.0519,0.0119,fin_sal_share_central
+4824420,IRVING ISD,TX,30767.0000,0.0913,0.0856,0.0119,fin_sal_share_central
+4704020,Sumner County,TN,30719.0000,0.0215,0.0413,0.0119,fin_sal_share_central
+3605850,BUFFALO CITY SCHOOL DISTRICT,NY,30077.0000,0.0298,0.0465,0.0119,fin_sal_share_central
+1908970,Des Moines Independent Comm School District,IA,30048.0000,0.0463,0.0570,0.0119,fin_sal_share_central
+4808090,ALVIN ISD,TX,30038.0000,0.0352,0.0500,0.0119,fin_sal_share_central
+2721240,Minneapolis Public School District,MN,29928.0000,0.0793,0.0780,0.0119,fin_sal_share_central
+4814730,COMAL ISD,TX,29839.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+4830570,MIDLAND ISD,TX,29651.0000,0.0412,0.0538,0.0119,fin_sal_share_central
+1201650,SANTA ROSA,FL,29624.0000,0.0383,0.0519,0.0119,fin_sal_share_central
+4834860,PHARR-SAN JUAN-ALAMO ISD,TX,29613.0000,0.0294,0.0463,0.0119,fin_sal_share_central
+3600099,NEW YORK CITY GEOGRAPHIC DISTRICT #26,NY,29528.0000,,,0.0119,fin_sal_share_central
+0626370,Mt. Diablo Unified,CA,29494.0000,0.0365,0.0508,0.0119,fin_sal_share_central
+2200870,Lafayette Parish,LA,29396.0000,0.0283,0.0456,0.0119,fin_sal_share_central
+0803990,Poudre School District R-1,CO,29381.0000,0.0568,0.0637,0.0119,fin_sal_share_central
+1303870,Muscogee County,GA,29362.0000,0.0421,0.0543,0.0119,fin_sal_share_central
+4808130,AMARILLO ISD,TX,29321.0000,0.0274,0.0450,0.0119,fin_sal_share_central
+4200119,Commonwealth Charter Academy CS,PA,29321.0000,,,0.0119,fin_sal_share_central
+2732390,ROSEMOUNT-APPLE VALLEY-EAGAN,MN,29224.0000,0.0314,0.0475,0.0119,fin_sal_share_central
+1304380,Richmond County,GA,28923.0000,0.0349,0.0498,0.0119,fin_sal_share_central
+5308250,Spokane School District,WA,28853.0000,0.0306,0.0470,0.0119,fin_sal_share_central
+5308700,Tacoma School District,WA,28847.0000,0.0360,0.0505,0.0119,fin_sal_share_central
+4503390,Richland 02,SC,28841.0000,0.0464,0.0571,0.0119,fin_sal_share_central
+0641160,Visalia Unified,CA,28809.0000,0.0403,0.0532,0.0119,fin_sal_share_central
+0635130,San Ramon Valley Unified,CA,28615.0000,0.0384,0.0520,0.0119,fin_sal_share_central
+1301410,Columbia County,GA,28566.0000,0.0142,0.0366,0.0119,fin_sal_share_central
+1803630,Fort Wayne Community Schools,IN,28549.0000,0.0513,0.0602,0.0119,fin_sal_share_central
+4000777,EPIC CHARTER VIRTUAL SCHOOL,OK,28536.0000,,,0.0119,fin_sal_share_central
+1734510,Rockford SD 205,IL,28467.0000,0.0645,0.0686,0.0119,fin_sal_share_central
+3404590,Elizabeth Public Schools,NJ,28454.0000,0.0339,0.0491,0.0119,fin_sal_share_central
+0603630,Bakersfield City,CA,28365.0000,0.0373,0.0513,0.0119,fin_sal_share_central
+1200030,ALACHUA,FL,28204.0000,0.0360,0.0505,0.0119,fin_sal_share_central
+2010140,Olathe,KS,28195.0000,0.0540,0.0619,0.0119,fin_sal_share_central
+2400270,Charles County Public Schools,MD,28162.0000,0.0387,0.0522,0.0119,fin_sal_share_central
+0802490,Boulder Valley School District No. Re2,CO,27988.0000,0.0560,0.0632,0.0119,fin_sal_share_central
+5100270,Arlington County Public Schools,VA,27950.0000,0.0505,0.0597,0.0119,fin_sal_share_central
+2200330,Calcasieu Parish,LA,27851.0000,0.0269,0.0447,0.0119,fin_sal_share_central
+1200090,BAY,FL,27558.0000,0.0345,0.0495,0.0119,fin_sal_share_central
+3703450,Onslow County Schools,NC,27551.0000,0.0227,0.0420,0.0119,fin_sal_share_central
+1302610,Hall County,GA,27257.0000,0.0276,0.0451,0.0119,fin_sal_share_central
+0622230,Lodi Unified,CA,27109.0000,0.0421,0.0543,0.0119,fin_sal_share_central
+4502700,Lexington 01,SC,27074.0000,0.0468,0.0573,0.0119,fin_sal_share_central
+5102670,Norfolk City Public Schools,VA,26807.0000,0.0430,0.0549,0.0119,fin_sal_share_central
+2011640,Shawnee Mission Pub Sch,KS,26513.0000,0.0398,0.0529,0.0119,fin_sal_share_central
+3600092,NEW YORK CITY GEOGRAPHIC DISTRICT #15,NY,26509.0000,,,0.0119,fin_sal_share_central
+2201020,Livingston Parish,LA,26499.0000,0.0195,0.0400,0.0119,fin_sal_share_central
+0102430,Montgomery County,AL,26395.0000,0.0333,0.0487,0.0119,fin_sal_share_central
+0600028,Temecula Valley Unified,CA,26298.0000,0.0314,0.0475,0.0119,fin_sal_share_central
+0405930,Paradise Valley Unified District (4241),AZ,26183.0000,0.0319,0.0479,0.0119,fin_sal_share_central
+2400210,Carroll County Public Schools,MD,26141.0000,0.0215,0.0413,0.0119,fin_sal_share_central
+4821420,GRAND PRAIRIE ISD,TX,26129.0000,0.0336,0.0489,0.0119,fin_sal_share_central
+0602630,Anaheim Union High,CA,26120.0000,0.0474,0.0577,0.0119,fin_sal_share_central
+1741690,Indian Prairie CUSD 204,IL,26108.0000,0.0303,0.0468,0.0119,fin_sal_share_central
+4503909,Charter Institute at Erskine,SC,26014.0000,,,0.0119,fin_sal_share_central
+3407830,Jersey City Public Schools,NJ,25951.0000,0.0321,0.0480,0.0119,fin_sal_share_central
+4502010,Dorchester 02,SC,25928.0000,0.0290,0.0460,0.0119,fin_sal_share_central
+5102640,Newport News City Public Schools,VA,25882.0000,0.0588,0.0649,0.0119,fin_sal_share_central
+3600086,NEW YORK CITY GEOGRAPHIC DISTRICT # 9,NY,25840.0000,,,0.0119,fin_sal_share_central
+0406330,Phoenix Union High School District (4286),AZ,25800.0000,0.0553,0.0627,0.0119,fin_sal_share_central
+4010590,EDMOND,OK,25746.0000,0.0341,0.0493,0.0119,fin_sal_share_central
+0803870,El Paso County Colorado School District 49,CO,25689.0000,0.0562,0.0633,0.0119,fin_sal_share_central
+0611110,Desert Sands Unified,CA,25615.0000,0.0415,0.0540,0.0119,fin_sal_share_central
+0801920,Academy School District No. 20 in the county of El Paso an,CO,25607.0000,0.0539,0.0618,0.0119,fin_sal_share_central
+0608460,Chino Valley Unified,CA,25579.0000,0.0293,0.0462,0.0119,fin_sal_share_central
+1301860,Douglas County,GA,25521.0000,0.0279,0.0453,0.0119,fin_sal_share_central
+4801440,INTERNATIONAL LEADERSHIP OF TEXAS (ILTEXAS),TX,25497.0000,,,0.0119,fin_sal_share_central
+4834830,PFLUGERVILLE ISD,TX,25477.0000,0.0354,0.0501,0.0119,fin_sal_share_central
+5303960,Kent School District,WA,25358.0000,0.0431,0.0550,0.0119,fin_sal_share_central
+0615240,Glendale Unified,CA,25329.0000,0.0343,0.0494,0.0119,fin_sal_share_central
+2634470,Utica Community Schools,MI,25297.0000,0.0222,0.0417,0.0119,fin_sal_share_central
+0623610,Manteca Unified,CA,25248.0000,0.0377,0.0515,0.0119,fin_sal_share_central
+0632550,West Contra Costa Unified,CA,25244.0000,0.0497,0.0592,0.0119,fin_sal_share_central
+3703330,New Hanover County Schools,NC,25155.0000,0.0430,0.0549,0.0119,fin_sal_share_central
+5508520,Madison Metropolitan School District,WI,25155.0000,0.0560,0.0632,0.0119,fin_sal_share_central
+4666270,Sioux Falls School District 49-5,SD,25051.0000,0.0605,0.0660,0.0119,fin_sal_share_central
+0601332,Twin Rivers Unified,CA,24849.0000,0.0482,0.0582,0.0119,fin_sal_share_central
+2513230,Worcester,MA,24778.0000,0.0391,0.0524,0.0119,fin_sal_share_central
+4822170,HALLSVILLE ISD,TX,24602.0000,0.0638,0.0681,0.0119,fin_sal_share_central
+1731740,Plainfield SD 202,IL,24556.0000,0.0297,0.0465,0.0119,fin_sal_share_central
+3700012,Pitt County Schools,NC,24470.0000,0.0224,0.0418,0.0119,fin_sal_share_central
+0634590,San Jose Unified,CA,24453.0000,0.0462,0.0569,0.0119,fin_sal_share_central
+4800010,HAYS CISD,TX,24330.0000,0.0445,0.0559,0.0119,fin_sal_share_central
+3631920,YONKERS CITY SCHOOL DISTRICT,NY,24304.0000,0.0096,0.0337,0.0119,fin_sal_share_central
+3412690,Paterson Public School District,NJ,24291.0000,0.0378,0.0516,0.0119,fin_sal_share_central
+2928860,SPRINGFIELD R-XII,MO,24285.0000,0.0762,0.0760,0.0119,fin_sal_share_central
+0101800,Huntsville City,AL,24222.0000,0.0341,0.0493,0.0119,fin_sal_share_central
+4813050,CARROLLTON-FARMERS BRANCH ISD,TX,24165.0000,0.0420,0.0543,0.0119,fin_sal_share_central
+3904676,Olentangy Local,OH,24133.0000,0.0349,0.0498,0.0119,fin_sal_share_central
+4828500,LUBBOCK ISD,TX,24133.0000,0.0322,0.0480,0.0119,fin_sal_share_central
+0802580,School District 27J,CO,24046.0000,0.0535,0.0616,0.0119,fin_sal_share_central
+5103640,Spotsylvania County Public Schools,VA,24036.0000,0.0268,0.0446,0.0119,fin_sal_share_central
+4821150,GOOSE CREEK CISD,TX,24032.0000,0.0397,0.0528,0.0119,fin_sal_share_central
+4817700,EAGLE MT-SAGINAW ISD,TX,23982.0000,0.0392,0.0525,0.0119,fin_sal_share_central
+0628650,Orange Unified,CA,23823.0000,0.0330,0.0486,0.0119,fin_sal_share_central
+2200090,Ascension Parish,LA,23743.0000,0.0272,0.0449,0.0119,fin_sal_share_central
+1200810,HERNANDO,FL,23734.0000,0.0435,0.0552,0.0119,fin_sal_share_central
+2511130,Springfield,MA,23670.0000,0.0269,0.0447,0.0119,fin_sal_share_central
+3600101,NEW YORK CITY GEOGRAPHIC DISTRICT #29,NY,23632.0000,,,0.0119,fin_sal_share_central
+4020250,MOORE,OK,23567.0000,0.0354,0.0501,0.0119,fin_sal_share_central
+4824990,JUDSON ISD,TX,23539.0000,0.0347,0.0496,0.0119,fin_sal_share_central
+6600002,Guam Department of Education,GU,23413.0000,,,0.0119,fin_sal_share_central
+4800030,UPLIFT EDUCATION,TX,23384.0000,,,0.0119,fin_sal_share_central
+3600085,NEW YORK CITY GEOGRAPHIC DISTRICT # 8,NY,23353.0000,,,0.0119,fin_sal_share_central
+4829850,MCKINNEY ISD,TX,23296.0000,0.0391,0.0524,0.0119,fin_sal_share_central
+4824060,HURST-EULESS-BEDFORD ISD,TX,23262.0000,0.0388,0.0522,0.0119,fin_sal_share_central
+3173740,MILLARD PUBLIC SCHOOLS,NE,23253.0000,0.0599,0.0656,0.0119,fin_sal_share_central
+0600014,Hesperia Unified,CA,23209.0000,0.0432,0.0550,0.0119,fin_sal_share_central
+5400600,Kanawha County Schools,WV,23085.0000,0.0310,0.0473,0.0119,fin_sal_share_central
+0402690,Dysart Unified District (4243),AZ,23078.0000,0.0449,0.0561,0.0119,fin_sal_share_central
+0632370,Rialto Unified,CA,23073.0000,0.0443,0.0557,0.0119,fin_sal_share_central
+1301500,Coweta County,GA,23064.0000,0.0138,0.0364,0.0119,fin_sal_share_central
+5306960,Puyallup School District,WA,23026.0000,0.0445,0.0559,0.0119,fin_sal_share_central
+4826130,LA JOYA ISD,TX,22942.0000,0.0316,0.0477,0.0119,fin_sal_share_central
+0804410,GreeleySchool District No. 6 in the county of Weld and Sta,CO,22917.0000,0.0586,0.0648,0.0119,fin_sal_share_central
+4500720,Aiken 01,SC,22916.0000,0.0345,0.0495,0.0119,fin_sal_share_central
+4842960,TOMBALL ISD,TX,22913.0000,0.0422,0.0544,0.0119,fin_sal_share_central
+0616920,Hemet Unified,CA,22891.0000,0.0578,0.0643,0.0119,fin_sal_share_central
+3501500,LAS CRUCES,NM,22782.0000,0.0429,0.0548,0.0119,fin_sal_share_central
+2400660,Washington County Public Schools,MD,22772.0000,0.0297,0.0465,0.0119,fin_sal_share_central
+5305910,Northshore School District,WA,22735.0000,0.0308,0.0472,0.0119,fin_sal_share_central
+0630660,Placentia-Yorba Linda Unified,CA,22698.0000,0.0366,0.0508,0.0119,fin_sal_share_central
+0633860,Saddleback Valley Unified,CA,22691.0000,0.0319,0.0479,0.0119,fin_sal_share_central
+0512660,SPRINGDALE SCHOOL DISTRICT,AR,22685.0000,0.0244,0.0431,0.0119,fin_sal_share_central
+3700030,Alamance-Burlington Schools,NC,22661.0000,0.0217,0.0414,0.0119,fin_sal_share_central
+0611460,Downey Unified,CA,22462.0000,0.0325,0.0482,0.0119,fin_sal_share_central
+3700450,Buncombe County Schools,NC,22452.0000,0.0271,0.0448,0.0119,fin_sal_share_central
+4810230,BIRDVILLE ISD,TX,22267.0000,0.0440,0.0555,0.0119,fin_sal_share_central
+2012000,Blue Valley,KS,22252.0000,0.0557,0.0630,0.0119,fin_sal_share_central
+5302820,Federal Way School District,WA,22250.0000,0.0426,0.0547,0.0119,fin_sal_share_central
+0608610,Chula Vista Elementary,CA,22245.0000,0.0365,0.0508,0.0119,fin_sal_share_central
+0803060,Colorado Springs School District No. 11 in the county of E,CO,22227.0000,0.0609,0.0663,0.0119,fin_sal_share_central
+2200270,Bossier Parish,LA,22224.0000,0.0226,0.0420,0.0119,fin_sal_share_central
+1600360,BOISE INDEPENDENT DISTRICT,ID,22134.0000,0.0205,0.0406,0.0119,fin_sal_share_central
+0608160,Chaffey Joint Union High,CA,22116.0000,0.0304,0.0469,0.0119,fin_sal_share_central
+0639420,Torrance Unified,CA,22023.0000,0.0381,0.0518,0.0119,fin_sal_share_central
+3624750,ROCHESTER CITY SCHOOL DISTRICT,NY,21990.0000,0.0398,0.0529,0.0119,fin_sal_share_central
+3904480,South-Western City,OH,21924.0000,0.0377,0.0515,0.0119,fin_sal_share_central
+4503360,Richland 01,SC,21814.0000,0.0638,0.0681,0.0119,fin_sal_share_central
+5309270,Vancouver School District,WA,21783.0000,0.0410,0.0536,0.0119,fin_sal_share_central
+0613890,Folsom-Cordova Unified,CA,21780.0000,0.0430,0.0549,0.0119,fin_sal_share_central
+0600029,Murrieta Valley Unified,CA,21712.0000,0.0428,0.0548,0.0119,fin_sal_share_central
+5302700,Evergreen School District (Clark),WA,21603.0000,0.0313,0.0475,0.0119,fin_sal_share_central
+1803450,Evansville Vanderburgh School Corp,IN,21589.0000,0.0279,0.0453,0.0119,fin_sal_share_central
+2007950,Kansas City,KS,21538.0000,0.0414,0.0539,0.0119,fin_sal_share_central
+5300480,Bethel School District,WA,21450.0000,0.0413,0.0538,0.0119,fin_sal_share_central
+4503901,SC Public Charter School District,SC,21383.0000,,,0.0119,fin_sal_share_central
+0640150,Tustin Unified,CA,21342.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+2201290,Rapides Parish,LA,21340.0000,0.0206,0.0407,0.0119,fin_sal_share_central
+1300420,Bibb County,GA,21334.0000,0.0440,0.0555,0.0119,fin_sal_share_central
+3703930,Public Schools of Robeson County,NC,21301.0000,0.0217,0.0414,0.0119,fin_sal_share_central
+3904490,Toledo City,OH,21290.0000,0.0654,0.0691,0.0119,fin_sal_share_central
+2922800,NORTH KANSAS CITY 74,MO,21252.0000,0.0489,0.0587,0.0119,fin_sal_share_central
+0602820,Antelope Valley Union High,CA,21231.0000,0.0402,0.0531,0.0119,fin_sal_share_central
+2725200,OSSEO PUBLIC SCHOOL DISTRICT,MN,21138.0000,0.0387,0.0522,0.0119,fin_sal_share_central
+0509000,LITTLE ROCK SCHOOL DISTRICT,AR,21086.0000,0.0436,0.0553,0.0119,fin_sal_share_central
+1810650,Hamilton Southeastern Schools,IN,21062.0000,0.0305,0.0470,0.0119,fin_sal_share_central
+1804770,Indianapolis Public Schools,IN,21055.0000,0.0452,0.0563,0.0119,fin_sal_share_central
+4501110,Beaufort 01,SC,21050.0000,0.0470,0.0574,0.0119,fin_sal_share_central
+3702310,Iredell-Statesville Schools,NC,21017.0000,0.0263,0.0443,0.0119,fin_sal_share_central
+5103240,Richmond City Public Schools,VA,20962.0000,0.0307,0.0471,0.0119,fin_sal_share_central
+5302400,Edmonds School District,WA,20955.0000,0.0326,0.0483,0.0119,fin_sal_share_central
+0100390,Birmingham City,AL,20954.0000,0.0411,0.0537,0.0119,fin_sal_share_central
+4820250,GALENA PARK ISD,TX,20862.0000,0.0454,0.0564,0.0119,fin_sal_share_central
+4834440,PEARLAND ISD,TX,20862.0000,0.0423,0.0545,0.0119,fin_sal_share_central
+4807890,ALLEN ISD,TX,20838.0000,0.0430,0.0549,0.0119,fin_sal_share_central
+1708550,CUSD 300,IL,20705.0000,0.0408,0.0535,0.0119,fin_sal_share_central
+4704550,Wilson County,TN,20703.0000,0.0293,0.0462,0.0119,fin_sal_share_central
+0102220,Madison County,AL,20691.0000,0.0247,0.0433,0.0119,fin_sal_share_central
+0407570,Scottsdale Unified District (4240),AZ,20682.0000,0.0390,0.0524,0.0119,fin_sal_share_central
+0103030,Shelby County,AL,20638.0000,0.0226,0.0420,0.0119,fin_sal_share_central
+0600027,Lake Elsinore Unified,CA,20559.0000,0.0367,0.0509,0.0119,fin_sal_share_central
+2100510,Boone County,KY,20514.0000,0.0288,0.0459,0.0119,fin_sal_share_central
+0642510,William S. Hart Union High,CA,20493.0000,0.0394,0.0526,0.0119,fin_sal_share_central
+5302670,Everett School District,WA,20489.0000,0.0344,0.0494,0.0119,fin_sal_share_central
+0631320,Pomona Unified,CA,20475.0000,0.0528,0.0611,0.0119,fin_sal_share_central
+0613360,Fairfield-Suisun Unified,CA,20359.0000,0.0607,0.0661,0.0119,fin_sal_share_central
+5300390,Bellevue School District,WA,20339.0000,0.0371,0.0512,0.0119,fin_sal_share_central
+4900120,Cache District,UT,20286.0000,0.0262,0.0442,0.0119,fin_sal_share_central
+4826790,LAREDO ISD,TX,20271.0000,0.0477,0.0579,0.0119,fin_sal_share_central
+4400900,Providence,RI,20250.0000,0.0780,0.0771,0.0119,fin_sal_share_central
+3702010,Harnett County Schools,NC,20095.0000,0.0309,0.0472,0.0119,fin_sal_share_central
+0900450,Bridgeport School District,CT,20022.0000,0.0508,0.0599,0.0119,fin_sal_share_central
+0629550,Palm Springs Unified,CA,20008.0000,0.0504,0.0596,0.0119,fin_sal_share_central
+5400060,Berkeley County Schools,WV,20006.0000,0.0277,0.0452,0.0119,fin_sal_share_central
+0611820,East Side Union High,CA,20001.0000,0.0339,0.0491,0.0119,fin_sal_share_central

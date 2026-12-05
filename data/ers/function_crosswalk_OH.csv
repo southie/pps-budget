@@ -1,0 +1,7 @@
+state,function_code,function_name,ers_category,note
+OH,EFM-A,Administration (central office and school building),lm,"upper bound: includes principals' offices (2420-2429, 2490) and central IT/data processing (ERS: shared services)"
+OH,EFM-B,"Building operations (maintenance, transportation, food)",operations,
+OH,EFM-C,Staff support,school_on_central,professional development and instructional staff support
+OH,EFM-D,Pupil support,school,"guidance, health and related services; includes 4000-4990 extracurricular"
+OH,EFM-E,Instruction,school,
+OH,OBJ-ALL,All operating spending by object (memo: same dollars as the five areas),excluded,memo rows; do not add

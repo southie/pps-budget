@@ -1,0 +1,25 @@
+state,function_code,function_name,ers_category,note
+TX,11,Instruction,school,"teachers, aides, instructional materials; at district-wide organizations, school_on_central (itinerant and special program teachers)"
+TX,12,Instructional Resources and Media Services,school,"libraries and media; at district-wide organizations, school_on_central"
+TX,13,Curriculum Development and Instructional Staff Development,shared_services,"curriculum writers, instructional coaches, professional development (debatable: central curriculum directors are L&M in ERS, coaches serve schools); in the summary's upper bound"
+TX,21,Instructional Leadership,lm,"directors and supervisors of instructional programs (special education, bilingual, curriculum directors) and their clerks: ERS academic leadership"
+TX,23,School Leadership,school,"principals, assistant principals and their clerks; at district-wide organizations, school_on_central"
+TX,31,"Guidance, Counseling, and Evaluation Services",school,"counselors, diagnosticians, psychologists (ERS places psychologists in shared services); at district-wide organizations, school_on_central"
+TX,32,Social Work Services,school,"social workers, attendance; at district-wide organizations, school_on_central"
+TX,33,Health Services,school,"nurses; at district-wide organizations, school_on_central"
+TX,34,Student (Pupil) Transportation,operations,
+TX,35,Food Services,operations,
+TX,36,Extracurricular Activities,excluded,athletics and other activities: ERS excludes them
+TX,41,General Administration,lm,"superintendent, board, business office, HR, communications, legal, tax office"
+TX,51,Facilities Maintenance and Operations,operations,
+TX,52,Security and Monitoring Services,operations,ERS excludes security
+TX,53,Data Processing Services,shared_services,IT and data processing (ERS: help desk and tech support are shared services); in the summary's upper bound
+TX,61,Community Services,excluded,
+TX,71,Debt Service,excluded,
+TX,81,Facilities Acquisition and Construction,excluded,capital
+TX,91,Contracted Instructional Services Between Public Schools,excluded,recapture (Chapter 49 attendance credits) and tuition
+TX,92,Incremental Costs Associated with Chapter 49 Options,excluded,recapture
+TX,93,Payments Related to Shared Services Arrangements,excluded,payments to a fiscal agent
+TX,95,Payments to Juvenile Justice Alternative Education Programs,excluded,
+TX,97,Payments to Tax Increment Fund,excluded,
+TX,99,Other Intergovernmental Charges,excluded,appraisal district fees and similar

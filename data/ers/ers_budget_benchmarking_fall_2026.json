@@ -1,0 +1,60 @@
+{
+ "source": "Education Resource Strategies (ERS), \"Portland Public Schools: ERS Budget Benchmarking, Fall 2026\", posted to PPS's BoardBook for the December 1, 2026 regular board meeting, item 7 (Update: Span of Control).",
+ "url": "https://meetings.boardbook.org/Documents/WebViewer/915?file=14724060",
+ "memo_url": "https://meetings.boardbook.org/Documents/WebViewer/915?file=14724065",
+ "transcribed": "Values typed from the rendered slides (tools/fetch_ers_deck.py saves them as PNGs). PPS figures are SY26-27 budgets ('Portland 2026') and SY25-26 ('Portland 2025'); comparison districts are SY25-26. District letters are ordered by enrollment.",
+ "columns": ["Portland 2026", "Portland 2025", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+ "slide5_selection": {
+  "enrollment_district_managed": [39805, 40511, 44923, 24104, 30326, 41669, 44311, 45535, 49041, 64279, 74624],
+  "pct_frl_adjusted": [0.43, 0.49, 0.46, 0.27, 1.00, 0.34, 1.00, null, 0.83, 0.58, null],
+  "pct_frl_adjusted_flags": ["CEP x1.6", "CEP x1.6", "", "", "CEP: district reports 100%", "CEP x1.6", "CEP x1.6", "PIP: no adjustment", "", "", "PIP: no adjustment"],
+  "pct_econ_dis_unadjusted": [0.27, 0.30, 0.58, 0.27, 1.00, 0.21, 0.66, 0.58, 0.83, 0.58, 0.53],
+  "pct_ell": [0.09, 0.10, 0.15, 0.09, 0.12, 0.14, 0.24, 0.14, 0.15, 0.28, 0.20],
+  "pct_swd": [0.16, 0.17, 0.14, 0.14, 0.25, 0.14, 0.17, 0.14, 0.12, 0.14, 0.15],
+  "pct_self_contained": [0.01, 0.01, 0.04, 0.06, 0.07, 0.02, 0.05, 0.02, 0.05, 0.02, 0.04],
+  "avg_school_size": [484, 493, 517, 482, 334, 584, 397, 847, 516, 517, 866],
+  "notes": "* CEP metric adjusted using a 1.6 multiplier. ** PIP (Paperless/Provision) metric has no known adjustment to FRL. ^^ District reports 100% of students as eligible for free and reduced meals under CEP."
+ },
+ "slide6_total_fte_adjusted_to_pps_enrollment": {
+  "values": [4437, 4687, 5046, 4383, 5981, 5161, 5540, 4665, 4932, 5729, 4295],
+  "k12_enrollment_rounded_k": [40, 41, 45, 24, 30, 42, 44, 46, 49, 64, 75],
+  "how_to_read": "If District H had the same enrollment as your district, but retained their staffing levels, they would employ 5,729 FTE. (Sic: 5,729 is District G's bar; H's is 4,295.)",
+  "note": "Total enrollment reflects both in-district and out-of-district schools. 2025 to 2026: -5.3%; median to 2026: -12.1%."
+ },
+ "slide10_pct_staff_leadership_management": {
+  "columns": ["Portland 2026", "Portland 2025", "Portland 2021", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+  "values": [0.070, 0.078, 0.075, 0.061, 0.070, 0.065, 0.040, 0.073, 0.032, 0.057, 0.076, 0.036],
+  "k12_enrollment_rounded_k": [40, 41, 43, 45, 24, 30, 42, 44, 46, 49, 64, 75],
+  "note": "The decrease from 7.8% to 7.0% is a 15% reduction in FTE, from 368 FTE to 312 FTE."
+ },
+ "slide13_lm_position_type_shares": {
+  "columns": ["Portland 2026", "Portland 2025", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+  "exec_director": [0.04, 0.03, 0.07, 0.08, 0.14, 0.07, 0.05, 0.08, 0.06, 0.04, 0.04],
+  "coordinator_manager": [0.34, 0.34, 0.34, 0.34, 0.35, 0.30, 0.27, 0.23, 0.57, 0.42, 0.27],
+  "individual_contributor": [0.50, 0.46, 0.44, 0.42, 0.42, 0.50, 0.40, 0.26, 0.27, 0.49, 0.49],
+  "sec_clerk_other_admin": [0.12, 0.16, 0.15, 0.16, 0.08, 0.13, 0.27, 0.43, 0.10, 0.05, 0.20],
+  "note": "Excludes a few central office positions, specifically principal supervisors."
+ },
+ "slide14_exec_director_fte_raw": {
+  "columns": ["Portland 2027 (planned)", "Portland 2026", "Portland 2025", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+  "values": [9, 11, 11, 16.5, 14, 40, 13, 20, 12, 19, 25, 9],
+  "note": "Unadjusted (Exec) Director FTE, excluding the superintendent, per superintendent."
+ },
+ "slide16_principals_per_supervisor": {
+  "columns": ["Portland 2026", "Portland 2025", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+  "values": [14, 11, 13, 16, 16, 12, 10, 14, 17, 9, 12]
+ },
+ "slide18_school_based_fte_per_school": {
+  "title_on_slide": "School-Based Staff FTE / Average School Size (School Reported and School-on-Central Staff)",
+  "columns": ["Portland 2026", "Portland 2025", "Median", "A", "B", "C", "D", "E", "F", "G", "H"],
+  "values": [46, 48, 50, 44, 58, 56, 51, 49, 50, 53, 47]
+ },
+ "slide8_ers_database_ranges": {
+  "leadership_management": {"min": 0.027, "portland": 0.070, "max": 0.097},
+  "shared_services": {"min": 0.016, "portland": 0.067, "max": 0.127},
+  "school_on_central": {"min": 0.008, "portland": 0.012, "max": 0.322},
+  "school_reported": {"min": 0.570, "portland": 0.851, "max": 0.924}
+ },
+ "slide17_small_elementary_share": {"portland_2026_27": 0.66, "peer_median_per_memo": 0.40, "threshold": 350, "source": "NCES SY22-23; urban districts with at least 40 traditional schools"},
+ "slide2_partner_map": "Dots extracted by tools/extract_partner_map.py into data/derived/ers_partner_map.json."
+}

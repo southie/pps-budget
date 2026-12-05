@@ -1,0 +1,881 @@
+state,school_year,state_dist_code,district,leaid,k12_total,prek,charter_k12,k12_district_managed,source_url
+MI,2025-26,01010,Alcona Community Schools,2602160,682.0,0.0,0,682.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,02010,AuTrain-Onota Public Schools,2603660,22.0,0.0,0,22.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,02020,Burt Township School District,2607470,37.0,0.0,0,37.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,02070,Munising Public Schools,2624810,538.0,8.0,0,538.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,02080,Superior Central School District,2600019,358.0,0.0,0,358.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03000,Allegan Area Educational Service Agency,2680100,62.0,484.0,0,62.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03010,Plainwell Community Schools,2628530,2593.0,15.0,0,2593.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03020,Otsego Public Schools,2627060,2313.0,8.0,0,2313.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03030,Allegan Public Schools,2602220,1984.0,9.0,0,1984.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03040,Wayland Union Schools,2635550,2623.0,17.0,0,2623.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03050,Fennville Public Schools,2614230,1171.0,6.0,0,1171.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03060,Martin Public Schools,2622980,626.0,1.0,0,626.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03070,Hopkins Public Schools,2618570,1411.0,6.0,0,1411.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03080,Saugatuck Public Schools,2630960,808.0,0.0,0,808.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03100,Hamilton Community Schools,2617400,2478.0,13.0,0,2478.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03440,Glenn Public School District,2615510,34.0,0.0,0,34.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03900,Innocademy Allegan Campus,2601071,98.0,0.0,98,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,03902,Outlook Academy,2600274,41.0,0.0,41,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,04000,Alpena-Montmorency-Alcona ESD,2680120,41.0,244.0,0,41.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,04010,Alpena Public Schools,2602730,3599.0,0.0,0,3599.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05010,Alba Public Schools,2602040,69.0,0.0,0,69.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05035,Central Lake Public Schools,2608610,216.0,3.0,0,216.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05040,Bellaire Public Schools,2604620,258.0,0.0,0,258.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05060,Elk Rapids Schools,2613050,957.0,0.0,0,957.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05065,Ellsworth Community School,2613110,217.0,0.0,0,217.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,05070,Mancelona Public Schools,2622350,782.0,1.0,0,782.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,06020,Au Gres-Sims School District,2603600,368.0,0.0,0,368.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,06050,Standish-Sterling Community Schools,2632940,1448.0,0.0,0,1448.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,07010,Arvon Township School District,2603270,15.0,0.0,0,15.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,07020,Baraga Area Schools,2603990,343.0,0.0,0,343.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,07040,L'Anse Area Schools,2600018,471.0,0.0,0,471.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,08000,Barry ISD,2680140,49.0,141.0,0,49.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,08010,Delton Kellogg Schools,2611910,994.0,9.0,0,994.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,08030,Hastings Area School District,2617970,2473.0,0.0,0,2473.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,08050,Thornapple Kellogg School District,2633810,2976.0,19.0,0,2976.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09000,Bay-Arenac ISD,2680504,96.0,645.0,0,96.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09010,Bay City School District,2604260,5911.0,6.0,0,5911.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09030,Bangor Township Schools,2603900,2683.0,0.0,0,2683.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09050,Essexville-Hampton Public Schools,2613530,1506.0,0.0,0,1506.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09090,Pinconning Area Schools,2628170,1066.0,0.0,0,1066.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09901,Bay-Arenac Community High School,2600067,174.0,0.0,174,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09902,State Street Academy,2600264,239.0,0.0,239,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,09903,Bay City Academy,2601000,577.0,0.0,577,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,10015,Benzie County Central Schools,2604950,1128.0,7.0,0,1128.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,10025,Frankfort-Elberta Area Schools,2614790,495.0,1.0,0,495.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11000,Berrien RESA,2680160,237.0,693.0,0,237.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11010,Benton Harbor Area Schools,2604830,1203.0,18.0,0,1203.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11020,St. Joseph Public Schools,2632850,2890.0,11.0,0,2890.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11030,Lakeshore School District (Berrien),2620820,2584.0,0.0,0,2584.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11033,River Valley School District,2629790,442.0,0.0,0,442.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11200,New Buffalo Area Schools,2625140,514.0,0.0,0,514.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11210,Brandywine Community Schools,2606600,1249.0,0.0,0,1249.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11240,Berrien Springs Public Schools,2605430,5099.0,2.0,0,5099.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11250,Eau Claire Public Schools,2612810,558.0,0.0,0,558.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11300,Niles Community Schools,2625560,3036.0,47.0,0,3036.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11310,Buchanan Community Schools,2607140,1570.0,12.0,0,1570.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11320,Watervliet School District,2635460,1406.0,18.0,0,1406.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11330,Coloma Community Schools,2610380,1112.0,0.0,0,1112.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11340,Bridgman Public Schools,2606840,769.0,0.0,0,769.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11670,Hagar Township S/D #6,2617340,65.0,0.0,0,65.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11830,Sodus Township S/D #5,2632070,59.0,0.0,0,59.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11900,Bridge Academy of Southwest Michigan,2601136,104.0,0.0,104,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11901,Countryside Academy,2600142,746.0,0.0,746,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11903,Benton Harbor Charter School Academy,2600191,332.0,0.0,332,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,11904,Mildred C. Wells Preparatory Academy,2600297,234.0,0.0,234,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,12000,Branch ISD,2680180,226.0,309.0,0,226.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,12010,Coldwater Community Schools,2610140,2787.0,0.0,0,2787.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,12020,Bronson Community School District,2606960,977.0,0.0,0,977.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,12040,Quincy Community Schools,2629250,1069.0,0.0,0,1069.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,12901,Pansophia Academy,2600068,502.0,0.0,502,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13000,Calhoun Intermediate School District,2680200,168.0,949.0,0,168.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13020,Battle Creek Public Schools,2600005,3411.0,17.0,0,3411.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13050,Athens Area Schools,2603510,414.0,0.0,0,414.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13070,Harper Creek Community Schools,2617730,2787.0,0.0,0,2787.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13080,Homer Community School District,2618540,808.0,0.0,0,808.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13090,Lakeview Sch. District (Calhoun),2620850,3679.0,6.0,0,3679.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13095,Mar Lee School District,2622830,290.0,0.0,0,290.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13110,Marshall Public Schools,2622970,2543.0,0.0,0,2543.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13120,Pennfield Schools,2627810,1833.0,0.0,0,1833.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13130,Tekonsha Community Schools,2633750,196.0,0.0,0,196.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13135,Union City Community Schools,2634410,872.0,0.0,0,872.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13900,Battle Creek Montessori Academy,2601055,122.0,0.0,122,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13901,Arbor Academy,2600181,153.0,0.0,153,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13902,Endeavor Charter Academy,2600192,607.0,0.0,607,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13903,Marshall Academy,2600250,224.0,0.0,224,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,13904,Battle Creek Area Learning Center,2600275,182.0,0.0,182,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,14000,Heritage Southwest Intermediate School District,2680220,90.0,190.0,0,90.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,14010,Cassopolis Public Schools,2608430,855.0,0.0,0,855.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,14020,Dowagiac Union School District,2612150,1825.0,10.0,0,1825.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,14030,Edwardsburg Public Schools,2612990,2479.0,3.0,0,2479.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,14050,Marcellus Community Schools,2622740,609.0,0.0,0,609.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15000,Charlevoix-Emmet ISD,2680240,85.0,405.0,0,85.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15010,Beaver Island Community School,2604350,47.0,0.0,0,47.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15020,Boyne City Public Schools,2606500,1236.0,5.0,0,1236.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15030,Boyne Falls Public School District,2606510,195.0,3.0,0,195.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15050,Charlevoix Public Schools,2608730,807.0,4.0,0,807.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15060,East Jordan Public Schools,2612560,697.0,7.0,0,697.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,15901,Concord Academy - Boyne,2600069,156.0,0.0,156,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,16000,Cheb-Otsego-Presque Isle ESD,2680260,58.0,258.0,0,58.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,16015,Cheboygan Area Schools,2608910,1429.0,0.0,0,1429.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,16050,Inland Lakes Schools,2619170,649.0,0.0,0,649.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,16070,Mackinaw City Public Schools,2622260,160.0,0.0,0,160.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,16100,Wolverine Community School District,2636480,256.0,0.0,0,256.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17000,Eastern Upper Peninsula ISD,2680280,40.0,288.0,0,40.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17010,Sault Ste. Marie Area Schools,2630990,1683.0,16.0,0,1683.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17050,DeTour Area Schools,2611970,79.0,0.0,0,79.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17090,Pickford Public Schools,2628020,412.0,0.0,0,412.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17110,Rudyard Area Schools,2630360,624.0,1.0,0,624.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17140,Brimley Area Schools,2606900,452.0,0.0,0,452.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17160,Whitefish Township Schools,2636240,36.0,0.0,0,36.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17900,Lake Superior Academy,2601093,95.0,0.0,95,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17901,Joseph K. Lumsden Bahweting Anishnabe Academy,2600071,609.0,0.0,609,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17902,Ojibwe Charter School,2600285,120.0,0.0,120,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,17903,DeTour Arts and Technology Academy,2600980,89.0,0.0,89,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,18000,Clare-Gladwin Regional Education Service District,2680300,37.0,373.0,0,37.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,18010,Clare Public Schools,2609750,1518.0,0.0,0,1518.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,18020,Farwell Area Schools,2614100,958.0,0.0,0,958.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,18060,Harrison Community Schools,2617820,1170.0,0.0,0,1170.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19000,Clinton County RESA,2680320,28.0,291.0,0,28.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19010,DeWitt Public Schools,2611550,3115.0,0.0,0,3115.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19070,Fowler Public Schools,2614700,428.0,0.0,0,428.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19100,Bath Community Schools,2604170,1015.0,0.0,0,1015.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19120,Ovid-Elsie Area Schools,2627150,1257.0,0.0,0,1257.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19125,Pewamo-Westphalia Community Schools,2627960,748.0,0.0,0,748.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19140,St. Johns Public Schools,2632820,2442.0,0.0,0,2442.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,19900,Michigan International Prep School,2601114,1910.0,0.0,1910,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,20015,Crawford AuSable Schools,2611030,1583.0,0.0,0,1583.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21000,Delta-Schoolcraft ISD,2680340,72.0,268.0,0,72.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21010,Escanaba Area Public Schools,2613500,2066.0,0.0,0,2066.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21025,Gladstone Area Schools,2615970,1513.0,0.0,0,1513.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21060,Rapid River Public Schools,2629340,242.0,0.0,0,242.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21065,Big Bay De Noc School District,2605690,198.0,0.0,0,198.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21090,Bark River-Harris School District,2604020,695.0,0.0,0,695.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,21135,Mid Peninsula School District,2623830,207.0,0.0,0,207.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,22000,Dickinson-Iron ISD,2680360,53.0,226.0,0,53.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,22010,Iron Mountain Public Schools,2619410,805.0,0.0,0,805.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,22025,Norway-Vulcan Area Schools,2626040,575.0,0.0,0,575.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,22030,Breitung Township School District,2606720,1872.0,0.0,0,1872.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,22045,North Dickinson County Schools,2630480,269.0,0.0,0,269.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23000,Eaton RESA,2680380,45.0,354.0,0,45.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23010,Bellevue Community Schools,2604650,480.0,0.0,0,480.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23030,Charlotte Public Schools,2608770,2261.0,11.0,0,2261.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23050,Eaton Rapids Public Schools,2612690,1888.0,15.0,0,1888.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23060,Grand Ledge Public Schools,2616410,5457.0,33.0,0,5457.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23065,Maple Valley Schools,2622620,851.0,6.0,0,851.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23080,Olivet Community Schools,2626370,1187.0,0.0,0,1187.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23090,Potterville Public Schools,2629160,757.0,7.0,0,757.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23490,Oneida Township S/D #3,2626430,20.0,0.0,0,20.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23900,LifeTech Academy,2601058,641.0,0.0,641,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23901,Island City Academy,2600073,182.0,0.0,182,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23902,Relevant Academy of Eaton County,2600982,72.0,0.0,72,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,23903,Insight School of Michigan,2601077,817.0,0.0,817,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,24020,Harbor Springs School District,2617700,714.0,0.0,0,714.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,24030,Alanson Public Schools,2621810,210.0,2.0,0,210.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,24040,Pellston Public Schools,2627720,498.0,1.0,0,498.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,24070,Public Schools of Petoskey,2627930,2348.0,0.0,0,2348.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,24901,Concord Academy - Petoskey,2600074,79.0,0.0,79,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25000,Genesee ISD,2680400,563.0,2572.0,0,563.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25010,"Flint, School District of the City of",2614520,2525.0,27.0,0,2525.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25030,Grand Blanc Community Schools,2616350,7258.0,26.0,0,7258.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25040,Mt. Morris Consolidated Schools,2624720,1374.0,8.0,0,1374.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25050,Goodrich Area Schools,2616320,1937.0,0.0,0,1937.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25060,Bendle Public Schools,2604740,975.0,8.0,0,975.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25070,Genesee School District,2615750,714.0,0.0,0,714.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25080,Carman-Ainsworth Community Schools,2607890,3362.0,51.0,0,3362.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25100,Fenton Area Public Schools,2614250,2837.0,5.0,0,2837.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25110,Kearsley Community School District,2620070,2760.0,0.0,0,2760.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25120,Flushing Community Schools,2614550,4022.0,13.0,0,4022.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25130,Atherton Community Schools,2603540,596.0,1.0,0,596.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25140,Davison Community Schools,2611430,5399.0,14.0,0,5399.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25150,Clio Area School District,2610110,2421.0,9.0,0,2421.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25180,Swartz Creek Community Schools,2633420,3388.0,0.0,0,3388.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25200,Lake Fenton Community Schools,2620670,1993.0,0.0,0,1993.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25210,Westwood Heights Schools,2635970,1045.0,2.0,0,1045.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25230,Bentley Community School District,2604800,675.0,0.0,0,675.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25240,Beecher Community School District,2604500,570.0,9.0,0,570.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25250,Linden Community Schools,2621690,2313.0,0.0,0,2313.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25260,Montrose Community Schools,2624420,1419.0,9.0,0,1419.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25280,LakeVille Community School District,2620940,978.0,3.0,0,978.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25902,Woodland Park Academy,2600076,262.0,0.0,262,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25903,Grand Blanc Academy,2600193,248.0,0.0,248,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25904,Northridge Academy,2600194,274.0,0.0,274,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25905,International Academy of Flint,2600195,919.0,0.0,919,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25907,Linden Charter Academy,2600197,794.0,0.0,794,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25909,Burton Glen Charter Academy,2600251,673.0,0.0,673,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25910,Richfield Public School Academy,2600286,641.0,0.0,641,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25911,Madison Academy,2600317,701.0,2.0,701,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25912,The New Standard Academy,2601018,881.0,0.0,881,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25914,Greater Heights Academy,2601037,201.0,0.0,201,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25915,WAY Academy - Flint,2601056,112.0,0.0,112,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25916,Eagle's Nest Academy,2601083,132.0,0.0,132,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25918,Flex High School of Michigan,2601117,243.0,0.0,243,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,25919,Flint Cultural Center Academy,2601124,756.0,0.0,756,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,26010,Beaverton Schools,2604440,781.0,0.0,0,781.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,26040,Gladwin Community Schools,2615990,1613.0,0.0,0,1613.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,27000,Gogebic-Ontonagon ISD,2680420,40.0,82.0,0,40.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,27010,Bessemer Area School District,2600006,311.0,0.0,0,311.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,27020,Ironwood Area Schools of Gogebic County,2619470,753.0,0.0,0,753.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,27070,Wakefield-Marenisco School District,2635010,242.0,0.0,0,242.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,27080,Watersmeet Township School District,2635340,125.0,0.0,0,125.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28000,Northwest Education Services,2680440,203.0,776.0,0,203.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28010,Traverse City Area Public Schools,2633870,8585.0,31.0,0,8585.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28035,Buckley Community Schools,2607170,500.0,0.0,0,500.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28090,Kingsley Area Schools,2620380,1394.0,6.0,0,1394.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28900,Old Mission Peninsula School,2601119,142.0,0.0,142,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28901,Woodland School,2600078,212.0,0.0,212,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28902,Grand Traverse Academy,2600265,812.0,0.0,812,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28904,The Greenspire School,2600983,259.0,0.0,259,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,28905,Mill Creek Academy,2681002,222.0,0.0,222,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29000,Gratiot-Isabella RESD,2680460,162.0,91.0,0,162.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29010,Alma Public Schools,2602640,1748.0,0.0,0,1748.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29020,Ashley Community Schools,2603480,184.0,0.0,0,184.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29040,Breckenridge Community Schools,2606630,644.0,0.0,0,644.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29050,Fulton Schools,2615420,514.0,0.0,0,514.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29060,Ithaca Public Schools,2619580,981.0,0.0,0,981.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,29100,St. Louis Public Schools,2632880,840.0,0.0,0,840.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30000,Hillsdale ISD,2680480,31.0,296.0,0,31.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30010,Camden-Frontier School,2607710,444.0,0.0,0,444.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30020,Hillsdale Community Schools,2618390,1184.0,0.0,0,1184.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30030,Jonesville Community Schools,2619920,1179.0,0.0,0,1179.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30040,Litchfield Community Schools,2621750,247.0,0.0,0,247.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30050,North Adams-Jerome Public Schools,2625650,236.0,0.0,0,236.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30060,Pittsford Area Schools,2628500,352.0,0.0,0,352.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30070,Reading Community Schools,2629400,693.0,0.0,0,693.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30080,Waldron Area Schools,2635040,172.0,0.0,0,172.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30901,Hillsdale Preparatory School,2600143,63.0,0.0,63,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,30902,Will Carleton Charter School Academy,2600182,267.0,0.0,267,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31000,Copper Country ISD,2680505,68.0,189.0,0,68.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31010,Hancock Public Schools,2617550,521.0,0.0,0,521.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31020,Adams Township School District,2601890,456.0,0.0,0,456.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31030,"Public Schools of Calumet, Laurium & Keweenaw",2607690,1282.0,0.0,0,1282.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31050,Chassell Township School District,2608880,211.0,0.0,0,211.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31070,Elm River Township School District,2613140,5.0,0.0,0,5.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31100,Dollar Bay-Tamarack City Area Schools,2626940,298.0,0.0,0,298.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31110,Houghton-Portage Township School District,2628890,1422.0,0.0,0,1422.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31130,Lake Linden-Hubbell School District,2620700,318.0,0.0,0,318.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31140,Stanton Township Public Schools,2632970,176.0,0.0,0,176.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,31900,Copper Island Academy,2601137,484.0,0.0,484,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32000,Huron ISD,2680500,20.0,226.0,0,20.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32010,Bad Axe Public Schools,2600017,756.0,0.0,0,756.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32030,Caseville Public Schools,2608280,166.0,0.0,0,166.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32050,Elkton-Pigeon-Bay Port Laker Schools,2613090,995.0,0.0,0,995.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32060,Harbor Beach Community Schools,2600007,483.0,0.0,0,483.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32080,North Huron School District,2625780,283.0,0.0,0,283.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32090,Owendale-Gagetown Area School District,2627180,139.0,0.0,0,139.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32170,Ubly Community Schools,2634380,618.0,20.0,0,618.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32260,Colfax Township S/D #1F,2610230,15.0,0.0,0,15.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32610,Sigel Township S/D #3F,2600010,23.0,0.0,0,23.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32620,Sigel Township S/D #4F,2600011,22.0,0.0,0,22.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,32650,Verona Township S/D #1F,2634860,26.0,0.0,0,26.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33000,Ingham ISD,2680520,240.0,1781.0,0,240.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33010,East Lansing School District,2612600,3663.0,17.0,0,3663.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33020,Lansing Public School District,2621150,9901.0,158.0,0,9901.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33040,Dansville Schools,2611400,697.0,1.0,0,697.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33060,Haslett Public Schools,2617940,2598.0,8.0,0,2598.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33070,Holt Public Schools,2618480,4559.0,27.0,0,4559.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33100,Leslie Public Schools,2621450,1057.0,3.0,0,1057.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33130,Mason Public Schools (Ingham),2623070,3284.0,19.0,0,3284.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33170,Okemos Public Schools,2626280,4685.0,14.0,0,4685.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33200,Stockbridge Community Schools,2633030,1035.0,3.0,0,1035.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33215,Waverly Community Schools,2635520,2739.0,19.0,0,2739.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33220,Webberville Community Schools,2635730,435.0,0.0,0,435.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33230,Williamston Community Schools,2636420,1866.0,5.0,0,1866.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33901,Cole Academy,2600079,265.0,0.0,265,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33904,Mid-Michigan Leadership Academy,2600082,279.0,1.0,279,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33909,Windemere Park Charter Academy,2600203,568.0,0.0,568,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33910,Holly Park Academy,2600959,513.0,0.0,513,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33911,Michigan Connections Academy,2600969,1661.0,0.0,1661,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33914,Great Lakes Learning Academy,2601050,1179.0,0.0,1179,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,33915,Blended Learning Academies Credit Recovery High School,2601072,189.0,0.0,189,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34000,Ionia ISD,2680540,73.0,363.0,0,73.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34010,Ionia Public Schools,2619250,2584.0,41.0,0,2584.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34080,Belding Area School District,2604530,1627.0,13.0,0,1627.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34090,Lakewood Public Schools,2620980,1551.0,13.0,0,1551.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34110,Portland Public Schools,2629120,1978.0,10.0,0,1978.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34120,Saranac Community Schools,2630930,838.0,8.0,0,838.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34140,Berlin Township S/D #3,2605100,10.0,0.0,0,10.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34340,Easton Township S/D #6,2612660,10.0,0.0,0,10.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,34360,Ionia Township S/D #2,2619290,6.0,0.0,0,6.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35000,Iosco RESA,2680560,43.0,155.0,0,43.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35010,Oscoda Area Schools,2626970,1173.0,0.0,0,1173.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35020,Hale Area Schools,2617370,352.0,0.0,0,352.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35030,Tawas Area Schools,2633510,1140.0,0.0,0,1140.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35040,Whittemore-Prescott Area Schools,2636390,571.0,0.0,0,571.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,35902,Alternative Educational Academy of Iosco County,2601034,156.0,0.0,156,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,36015,Forest Park School District,2611190,480.0,0.0,0,480.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,36025,West Iron County Public Schools,2632910,737.0,0.0,0,737.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,37010,Mt. Pleasant City School District,2624750,3242.0,0.0,0,3242.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,37040,Beal City Public Schools,2604290,652.0,0.0,0,652.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,37060,Shepherd Public Schools,2631380,1730.0,0.0,0,1730.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,37900,Flextech High School Shepherd,2601122,71.0,0.0,71,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,37901,Renaissance Public School Academy,2600087,435.0,0.0,435,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38000,Jackson ISD,2680580,353.0,860.0,0,353.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38010,Western School District,2635940,2693.0,0.0,0,2693.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38020,Vandercook Lake Public Schools,2634650,625.0,0.0,0,625.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38040,Columbia School District,2606990,1426.0,0.0,0,1426.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38050,Grass Lake Community Schools,2616830,1292.0,0.0,0,1292.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38080,Concord Community Schools,2610650,637.0,0.0,0,637.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38090,East Jackson Community Schools,2612540,727.0,0.0,0,727.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38100,Hanover-Horton School District,2617640,979.0,0.0,0,979.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38120,Michigan Center School District,2623790,1389.0,0.0,0,1389.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38130,Napoleon Community Schools,2624960,1315.0,0.0,0,1315.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38140,Northwest Community Schools,2626010,3486.0,0.0,0,3486.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38150,Springport Public Schools,2632610,927.0,0.0,0,927.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38170,Jackson Public Schools,2619620,4307.0,0.0,0,4307.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38900,Jackson Preparatory & Early College,2601044,292.0,0.0,292,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38901,Da Vinci Schools,2600088,385.0,0.0,385,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,38902,Paragon Charter Academy,2600204,598.0,0.0,598,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39000,Kalamazoo RESA,2680600,299.0,1451.0,0,299.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39010,Kalamazoo Public Schools,2619950,12215.0,40.0,0,12215.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39020,Climax-Scotts Community Schools,2610020,632.0,0.0,0,632.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39030,Comstock Public Schools,2610590,1796.0,15.0,0,1796.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39050,Galesburg-Augusta Community Schools,2615450,1043.0,4.0,0,1043.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39065,Gull Lake Community Schools,2617250,3411.0,5.0,0,3411.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39130,Parchment School District,2627420,1501.0,9.0,0,1501.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39140,Portage Public Schools,2628950,8412.0,16.0,0,8412.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39160,Schoolcraft Community Schools,2631020,1124.0,0.0,0,1124.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39170,Vicksburg Community Schools,2634950,2508.0,0.0,0,2508.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39903,Oakland Academy,2600184,124.0,0.0,124,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39905,Paramount Charter Academy,2600206,361.0,0.0,361,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39906,Youth Advancement Academy,2600955,16.0,0.0,16,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,39911,Kalamazoo Prep Academy,2601099,212.0,0.0,212,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,40020,Forest Area Community Schools,2614570,490.0,0.0,0,490.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,40040,Kalkaska Public Schools,2620050,1299.0,10.0,0,1299.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,40060,Excelsior Township S/D #1,2613680,49.0,0.0,0,49.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41000,Kent ISD,2680620,272.0,4271.0,0,272.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41010,Grand Rapids Public Schools,2616440,13335.0,101.0,0,13335.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41020,Godwin Heights Public Schools,2616110,1820.0,17.0,0,1820.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41025,Northview Public Schools,2625950,3150.0,16.0,0,3150.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41026,Wyoming Public Schools,2636570,3635.0,51.0,0,3635.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41040,Byron Center Public Schools,2607560,4517.0,23.0,0,4517.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41050,Caledonia Community Schools,2607620,4495.0,35.0,0,4495.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41070,Cedar Springs Public Schools,2608520,2967.0,9.0,0,2967.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41080,Comstock Park Public Schools,2610620,1707.0,21.0,0,1707.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41090,East Grand Rapids Public Schools,2612480,2975.0,5.0,0,2975.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41110,Forest Hills Public Schools,2614610,8925.0,32.0,0,8925.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41120,Godfrey-Lee Public Schools,2616080,1504.0,19.0,0,1504.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41130,Grandville Public Schools,2616470,5441.0,34.0,0,5441.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41140,Kelloggsville Public Schools,2620160,2169.0,10.0,0,2169.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41145,Kenowa Hills Public Schools,2620280,2854.0,35.0,0,2854.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41150,Kent City Community Schools,2620310,1237.0,15.0,0,1237.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41160,Kentwood Public Schools,2620340,9611.0,89.0,0,9611.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41170,Lowell Area Schools,2622050,3411.0,21.0,0,3411.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41210,Rockford Public Schools,2630030,7351.0,65.0,0,7351.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41240,Sparta Area Schools,2632370,2308.0,26.0,0,2308.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41900,Covenant High School Grand Rapids,2601066,185.0,0.0,185,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41901,New Branches Charter Academy,2600090,292.0,0.0,292,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41904,West MI Academy of Environmental Science,2600092,639.0,0.0,639,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41905,Excel Charter Academy,2600093,793.0,0.0,793,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41908,Byron Center Charter School,2600096,201.0,0.0,201,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41909,Vista Charter Academy,2600097,575.0,0.0,575,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41910,Vanguard Charter Academy,2600098,776.0,0.0,776,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41911,Flat River Academy,2600145,147.0,0.0,147,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41914,Knapp Charter Academy,2600148,394.0,0.0,394,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41915,Walker Charter Academy,2600149,708.0,0.0,708,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41916,Cross Creek Charter Academy,2600150,814.0,0.0,814,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41917,William C. Abney Academy,2600185,242.0,0.0,242,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41918,Creative Technologies Academy,2600207,303.0,0.0,303,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41919,Ridge Park Charter Academy,2600208,554.0,0.0,554,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41920,Chandler Woods Charter Academy,2600209,765.0,0.0,765,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41921,Grand Rapids Child Discovery Center,2600252,292.0,0.0,292,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41922,Lighthouse Academy,2600949,392.0,0.0,392,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41923,Wellspring Preparatory High School,2600981,204.0,0.0,204,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41924,West Michigan Aviation Academy,2600977,616.0,0.0,616,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41925,Michigan Virtual Charter Academy,2600972,2937.0,0.0,2937,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41926,Hope Academy of West Michigan,2600988,287.0,0.0,287,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41928,River City Scholars Charter Academy,2601031,256.0,0.0,256,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41929,NexTech High School,2601017,150.0,0.0,150,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41930,Grand River Preparatory High School,2601095,625.0,0.0,625,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41931,PrepNet Virtual Academy,2601132,1230.0,0.0,1230,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41932,Gerald Dawkins Academy,2680999,172.0,0.0,172,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,41933,Grove Montessori: A Wildflower Public School,,28.0,0.0,0,28.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,42030,Grant Township S/D #2,2616560,5.0,0.0,0,5.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,43040,Baldwin Community Schools,2603810,424.0,0.0,0,424.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44000,Lapeer ISD,2680660,21.0,363.0,0,21.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44010,Lapeer Community Schools,2621180,3962.0,26.0,0,3962.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44020,Almont Community Schools,2602670,1354.0,0.0,0,1354.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44050,Dryden Community Schools,2612240,446.0,1.0,0,446.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44060,Imlay City Community Schools,2619100,1750.0,16.0,0,1750.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44090,North Branch Area Schools,2625680,2369.0,3.0,0,2369.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,44901,Chatfield School,2600151,483.0,0.0,483,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,45010,Glen Lake Community Schools,2616020,779.0,0.0,0,779.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,45020,Leland Public School District,2621390,439.0,0.0,0,439.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,45040,Northport Public School District,2625920,114.0,0.0,0,114.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,45050,Suttons Bay Public Schools,2633360,318.0,3.0,0,318.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,45901,Leelanau Montessori Public School Academy,2600970,70.0,0.0,70,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46000,Lenawee ISD,2680680,105.0,554.0,0,105.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46010,Adrian Public Schools,2601950,2603.0,3.0,0,2603.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46020,Addison Community Schools,2601920,711.0,0.0,0,711.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46040,Blissfield Community Schools,2606000,1070.0,0.0,0,1070.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46050,Britton Deerfield Schools,2606930,294.0,0.0,0,294.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46060,Clinton Community Schools,2610050,1270.0,1.0,0,1270.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46080,Hudson Area Schools,2618810,1415.0,0.0,0,1415.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46090,Madison School District (Lenawee),2622320,1530.0,0.0,0,1530.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46100,Morenci Area Schools,2624570,486.0,0.0,0,486.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46110,Onsted Community Schools,2626520,1112.0,2.0,0,1112.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46130,Sand Creek Community Schools,2630780,735.0,0.0,0,735.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,46140,Tecumseh Public Schools,2633720,2396.0,4.0,0,2396.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47000,Livingston ESA,2680700,64.0,860.0,0,64.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47010,Brighton Area Schools,2606870,5812.0,0.0,0,5812.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47030,Fowlerville Community Schools,2614730,2264.0,0.0,0,2264.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47060,Hartland Consolidated Schools,2617910,4935.0,0.0,0,4935.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47070,Howell Public Schools,2618720,6994.0,0.0,0,6994.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47080,Pinckney Community Schools,2628140,1978.0,0.0,0,1978.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47900,Light of the World Academy,2601096,230.0,0.0,230,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47901,Kensington Woods Schools,2600099,111.0,0.0,111,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47902,Charyl Stockwell Academy,2600100,1312.0,0.0,1312,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,47903,FlexTech High School,2600984,196.0,0.0,196,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,48040,Tahquamenon Area Schools,2625350,476.0,5.0,0,476.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49010,St. Ignace Area Schools,2600012,367.0,0.0,0,367.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49020,Bois Blanc Pines School District,2606300,1.0,0.0,0,1.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49040,Les Cheneaux Community Schools,2621420,226.0,0.0,0,226.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49055,Engadine Consolidated Schools,2615600,329.0,0.0,0,329.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49070,Moran Township School District,2624540,76.0,0.0,0,76.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49110,Mackinac Island Public Schools,2622230,66.0,0.0,0,66.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,49901,Three Lakes Academy,2600966,117.0,0.0,117,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50000,Macomb ISD,2680720,775.0,4699.0,0,775.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50010,Center Line Public Schools,2608580,2450.0,25.0,0,2450.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50020,Eastpointe Community Schools,2612450,2049.0,62.0,0,2049.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50030,Roseville Community Schools,2630210,4038.0,68.0,0,4038.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50040,Anchor Bay School District,2602790,5257.0,45.0,0,5257.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50050,Armada Area Schools,2603240,1680.0,5.0,0,1680.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50070,Clintondale Community Schools,2610080,1514.0,15.0,0,1514.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50080,Chippewa Valley Schools,2609570,13966.0,116.0,0,13966.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50090,Fitzgerald Public Schools,2614460,2201.0,13.0,0,2201.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50100,Fraser Public Schools,2614820,4272.0,31.0,0,4272.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50120,Lake Shore Public Schools (Macomb),2632670,3141.0,16.0,0,3141.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50130,Lakeview Public Schools (Macomb),2620880,4141.0,19.0,0,4141.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50140,L'Anse Creuse Public Schools,2621870,8894.0,59.0,0,8894.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50160,Mount Clemens Community School District,2624690,804.0,25.0,0,804.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50170,New Haven Community Schools,2625230,1677.0,14.0,0,1677.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50180,Richmond Community Schools,2629670,1534.0,12.0,0,1534.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50190,Romeo Community Schools,2630090,5404.0,28.0,0,5404.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50200,South Lake Schools,2632220,1331.0,27.0,0,1331.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50210,Utica Community Schools,2634470,24661.0,122.0,0,24661.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50220,Van Dyke Public Schools,2634680,2076.0,26.0,0,2076.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50230,Warren Consolidated Schools,2635190,12352.0,149.0,0,12352.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50240,Warren Woods Public Schools,2635220,3048.0,26.0,0,3048.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50902,Michigan Collegiate,2600210,854.0,0.0,854,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50903,Huron Academy,2600211,675.0,0.0,675,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50905,Arts Academy in the Woods,2600273,363.0,0.0,363,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50906,Merritt Academy,2600281,572.0,0.0,572,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50908,Mt. Clemens Montessori Academy,2600283,282.0,0.0,282,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50909,Prevail Academy,2600310,445.0,0.0,445,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50911,Academy of Warren,2600308,806.0,0.0,806,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50912,Reach Charter Academy,2600950,580.0,0.0,580,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50913,Noor International Academy,2600995,170.0,0.0,170,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50914,Macomb Montessori Academy,2601035,253.0,0.0,253,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50917,Red Oak Academy,2681000,40.0,0.0,40,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50918,Center Line Preparatory Academy,2601131,1016.0,0.0,1016,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50920,New Dawn Academy of Warren,2601135,317.0,0.0,317,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,50921,Unity Academy,,255.0,0.0,0,255.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51000,Manistee ISD,2680740,39.0,95.0,0,39.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51020,Bear Lake Schools,2604320,281.0,0.0,0,281.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51045,Kaleva Norman Dickson School District,2620010,547.0,0.0,0,547.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51060,Onekama Consolidated Schools,2626490,283.0,1.0,0,283.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51070,Manistee Area Public Schools,2622410,1176.0,0.0,0,1176.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51903,Casman Alternative Academy,2600152,54.0,0.0,54,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,51905,Michigan Great Lakes Virtual Academy,2601070,4025.0,0.0,4025,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52000,Marquette-Alger Regional Education Service Agency,2680750,12.0,299.0,0,12.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52015,NICE Community School District,2625400,1073.0,7.0,0,1073.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52040,Gwinn Area Community Schools,2614690,887.0,8.0,0,887.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52090,Negaunee Public Schools,2625020,1495.0,42.0,0,1495.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52100,Powell Township Schools,2629190,46.0,0.0,0,46.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52110,Republic-Michigamme Schools,2629580,74.0,0.0,0,74.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52160,Wells Township School District,2635790,12.0,0.0,0,12.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52170,Marquette Area Public Schools,2600013,3130.0,23.0,0,3130.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52180,Ishpeming Public School District No. 1,2619530,599.0,16.0,0,599.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,52901,North Star Montessori Academy,2600153,135.0,0.0,135,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,53000,West Shore Educational Service District,2680755,97.0,278.0,0,97.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,53010,Mason County Central Schools,2623130,1108.0,0.0,0,1108.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,53020,Mason County Eastern Schools,2623160,327.0,0.0,0,327.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,53040,Ludington Area School District,2622200,1940.0,0.0,0,1940.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,53901,Gateway To Success Academy,2601097,116.0,0.0,116,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,54000,Mecosta-Osceola ISD,2680770,132.0,378.0,0,132.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,54010,Big Rapids Public Schools,2605780,2396.0,11.0,0,2396.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,54025,Chippewa Hills School District,2609560,1767.0,11.0,0,1767.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,54040,Morley Stanwood Community Schools,2624600,974.0,5.0,0,974.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,54901,Crossroads Charter Academy,2600186,191.0,0.0,191,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55000,Menominee ISD,2680790,6.0,107.0,0,6.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55010,Carney-Nadeau Public Schools,2608010,232.0,0.0,0,232.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55100,Menominee Area Public Schools,2623550,1138.0,0.0,0,1138.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55115,North Central Area Schools,2629220,284.0,0.0,0,284.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55120,Stephenson Area Public Schools,2633000,377.0,0.0,0,377.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55900,Uplift Michigan Academy,2601120,651.0,0.0,651,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,55901,Nah Tah Wahsh Public School Academy,2600103,179.0,0.0,179,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56000,Midland County Educational Service Agency,2680800,160.0,948.0,0,160.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56010,Midland Public Schools,2623820,7224.0,0.0,0,7224.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56020,Bullock Creek School District,2607320,1678.0,0.0,0,1678.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56030,Coleman Community Schools,2610200,512.0,0.0,0,512.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56050,Meridian Public Schools,2623580,1412.0,0.0,0,1412.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56901,Windover High School,2600020,95.0,0.0,95,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,56903,Academic and Career Education Academy,2600330,68.0,0.0,68,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,57020,Lake City Area School District,2620610,1114.0,0.0,0,1114.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,57030,McBain Rural Agricultural Schools,2623310,1077.0,0.0,0,1077.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58000,Monroe ISD,2680820,434.0,802.0,0,434.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58010,Monroe Public Schools,2624150,4323.0,0.0,0,4323.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58020,Airport Community Schools,2601980,2804.0,0.0,0,2804.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58030,Bedford Public Schools,2604470,3803.0,0.0,0,3803.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58050,Dundee Community Schools,2612300,1732.0,0.0,0,1732.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58070,Ida Public School District,2619050,1441.0,0.0,0,1441.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58080,Jefferson Schools (Monroe),2619800,1355.0,0.0,0,1355.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58090,Mason Consolidated Schools (Monroe),2623100,949.0,0.0,0,949.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58100,Summerfield Schools,2633120,591.0,0.0,0,591.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58110,Whiteford Agricultural School District of the Counties of Lenawee and Monroe,2636270,839.0,0.0,0,839.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58901,Horizon Science Academy New Bedford,2600213,83.0,0.0,83,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,58902,Triumph Academy,2600311,772.0,0.0,772,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59000,Montcalm Area ISD,2680830,89.0,432.0,0,89.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59020,Carson City-Crystal Area Schools,2608130,723.0,0.0,0,723.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59045,Montabella Community Schools,2612960,814.0,0.0,0,814.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59070,Greenville Public Schools,2617160,3359.0,8.0,0,3359.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59080,Tri County Area Schools,2633930,1613.0,4.0,0,1613.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59090,Lakeview Community Schools (Montcalm),2620910,983.0,0.0,0,983.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59125,Central Montcalm Public School,2608640,1242.0,4.0,0,1242.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59150,Vestaburg Community Schools,2634920,823.0,0.0,0,823.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,59900,Success Virtual Learning Centers of Michigan,2601104,1602.0,0.0,1602,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,60010,Atlanta Community Schools,2603570,244.0,0.0,0,244.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,60020,Hillman Community Schools,2618360,448.0,0.0,0,448.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61000,Muskegon Area ISD,2680850,97.0,1537.0,0,97.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61010,"Muskegon, Public Schools of the City of",2624840,3357.0,42.0,0,3357.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61060,Mona Shores Public School District,2624120,3863.0,48.0,0,3863.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61065,Oakridge Public Schools,2626220,1786.0,17.0,0,1786.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61080,Fruitport Community Schools,2615390,2596.0,19.0,0,2596.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61120,Holton Public Schools,2618510,758.0,0.0,0,758.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61180,Montague Area Public Schools,2624180,1256.0,10.0,0,1256.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61190,Orchard View Schools,2626760,1971.0,30.0,0,1971.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61210,Ravenna Public Schools,2629370,979.0,5.0,0,979.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61220,Reeths-Puffer Schools,2629540,3347.0,24.0,0,3347.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61230,North Muskegon Public Schools,2625800,930.0,0.0,0,930.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61240,Whitehall District Schools,2636300,1882.0,18.0,0,1882.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61900,Muskegon Montessori Academy for Environmental Change,2601067,172.0,0.0,172,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61902,Timberland Charter Academy,2600214,615.0,0.0,615,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61904,Three Oaks Public School Academy,2600288,354.0,0.0,354,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61905,Muskegon Heights Public School Academy System,2601029,417.0,10.0,417,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61906,Muskegon Lakeshore High School & Career Center,2601088,159.0,0.0,159,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,61907,Muskegon Maritime Academy,2680996,120.0,0.0,120,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62000,Newaygo County RESA,2680860,5.0,343.0,0,5.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62040,Fremont Public School District,2615150,2017.0,0.0,0,2017.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62050,Grant Public School District,2616500,1310.0,0.0,0,1310.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62060,Hesperia Community Schools,2618270,751.0,0.0,0,751.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62070,Newaygo Public School District,2625320,1529.0,0.0,0,1529.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62090,White Cloud Public Schools,2636060,911.0,0.0,0,911.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,62470,Big Jackson School District,2600105,5.0,0.0,0,5.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63000,Oakland Schools,2680880,4.0,4070.0,0,4.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63010,Birmingham Public Schools,2605850,7225.0,74.0,0,7225.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63020,Ferndale Public Schools,2614280,3097.0,28.0,0,3097.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63030,Pontiac City School District,2628740,3634.0,72.0,0,3634.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63040,Royal Oak Schools,2630300,4786.0,154.0,0,4786.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63050,Berkley School District,2605010,3900.0,50.0,0,3900.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63060,Southfield Public School District,2632310,4200.0,65.0,0,4200.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63070,Avondale School District,2603690,3622.0,21.0,0,3622.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63080,Bloomfield Hills Schools,2606090,4805.0,41.0,0,4805.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63090,Clarenceville School District,2609840,1562.0,24.0,0,1562.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63100,Novi Community School District,2626130,6722.0,39.0,0,6722.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63110,Oxford Community Schools,2627240,5515.0,22.0,0,5515.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63130,"Hazel Park, School District of the City of",2618030,2776.0,23.0,0,2776.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63140,Madison District Public Schools,2622290,896.0,18.0,0,896.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63150,Troy School District,2634260,11930.0,110.0,0,11930.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63160,West Bloomfield School District,2635820,4367.0,74.0,0,4367.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63180,Brandon School District in the Counties of Oakland and Lapeer,2606570,1937.0,18.0,0,1937.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63190,Clarkston Community School District,2609900,6608.0,60.0,0,6608.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63200,Farmington Public School District,2614070,8788.0,136.0,0,8788.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63210,Holly Area School District,2618450,3123.0,45.0,0,3123.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63220,Huron Valley Schools,2618990,7315.0,107.0,0,7315.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63230,Lake Orion Community Schools,2620730,6431.0,72.0,0,6431.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63240,South Lyon Community Schools,2632250,8146.0,82.0,0,8146.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63250,"Oak Park, School District of the City of",2626190,2933.0,24.0,0,2933.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63260,Rochester Community School District,2629940,14506.0,182.0,0,14506.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63270,Clawson Public Schools,2609930,1208.0,16.0,0,1208.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63280,Lamphere Public Schools,2621120,2417.0,39.0,0,2417.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63290,Walled Lake Consolidated Schools,2635160,11614.0,141.0,0,11614.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63300,Waterford School District,2635310,6580.0,70.0,0,6580.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63901,AGBU Alex-Marie Manoogian School,2600106,419.0,0.0,419,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63906,Pontiac Academy for Excellence,2600156,530.0,0.0,530,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63907,Great Lakes Academy,2600157,165.0,0.0,165,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63909,Oakside Prep Academy,2601068,1330.0,0.0,1330,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63910,Dr. Joseph F. Pollack Academic Center of Excellence,2600215,477.0,0.0,477,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63911,Holly Academy,2600216,516.0,0.0,516,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63912,Oakland International Academy,2600217,2172.0,0.0,2172,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63913,Walton Charter Academy,2600254,806.0,0.0,806,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63914,Advanced Technology Academy,2600255,1165.0,0.0,1165,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63915,Arts and Technology Academy of Pontiac,2600267,898.0,0.0,898,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63917,Bradford Academy,2600284,697.0,0.0,697,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63918,Laurus Academy,2600296,784.0,0.0,784,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63920,Learn4Life Pontiac,2600292,104.0,0.0,104,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63921,Crescent Academy,2600295,522.0,0.0,522,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63922,Great Oaks Academy,2600294,764.0,0.0,764,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63923,Four Corners Montessori Academy,2600964,202.0,0.0,202,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63924,Michigan Mathematics and Science Academy,2600967,777.0,0.0,777,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63926,Faxon Academy,2601027,165.0,0.0,165,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63928,Momentum Academy,2601045,214.0,0.0,214,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63929,Waterford Montessori Academy,2601053,393.0,0.0,393,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63931,Oakland FlexTech High School,2601043,137.0,0.0,137,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63934,Kingsbury Country Day School,2601046,335.0,0.0,335,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63938,Keys Grace Academy,2601100,532.0,0.0,532,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63939,Lighthouse Connections Academy,2601118,2195.0,0.0,2195,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,63940,Pillars Academy,,137.0,0.0,0,137.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,64040,Hart Public School District,2617860,1144.0,0.0,0,1144.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,64070,Pentwater Public School District,2627840,224.0,0.0,0,224.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,64080,Shelby Public Schools,2631320,1058.0,0.0,0,1058.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,64090,Walkerville Public Schools,2635130,227.0,0.0,0,227.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,65045,West Branch-Rose City Area Schools,2635850,1828.0,0.0,0,1828.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,65900,Alternative Educational Academy of Ogemaw County,2601092,127.0,0.0,127,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,66045,Ewen-Trout Creek Consolidated School District,2600014,159.0,0.0,0,159.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,66050,Ontonagon Area School District,2626550,258.0,0.0,0,258.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,67020,Evart Public Schools,2613560,767.0,0.0,0,767.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,67050,Marion Public Schools,2622800,353.0,0.0,0,353.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,67055,Pine River Area Schools,2628200,875.0,0.0,0,875.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,67060,Reed City Area Public Schools,2629490,1428.0,0.0,0,1428.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,68010,Mio-AuSable Schools,2624000,482.0,0.0,0,482.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,68030,Fairview Area School District,2610560,294.0,1.0,0,294.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,69020,Gaylord Community Schools,2615730,2651.0,0.0,0,2651.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,69030,Johannesburg-Lewiston Area Schools,2619890,637.0,0.0,0,637.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,69040,Vanderbilt Area Schools,2634620,64.0,0.0,0,64.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70000,Ottawa Area ISD,2680900,89.0,2308.0,0,89.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70010,Grand Haven Area Public Schools,2616380,4893.0,42.0,0,4893.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70020,Holland City School District,2618420,2744.0,36.0,0,2744.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70040,Allendale Public Schools,2602550,2574.0,18.0,0,2574.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70070,West Ottawa Public School District,2635910,6710.0,32.0,0,6710.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70120,Coopersville Area Public School District,2610830,2446.0,11.0,0,2446.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70175,Jenison Public Schools,2619830,5109.0,13.0,0,5109.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70190,Hudsonville Public School District,2618840,6463.0,32.0,0,6463.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70300,Spring Lake Public Schools,2632550,2278.0,4.0,0,2278.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70350,Zeeland Public Schools,2636660,5618.0,19.0,0,5618.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70901,Walden Green Montessori,2600112,259.0,0.0,259,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70902,West Michigan Academy of Arts and Academics,2600113,350.0,0.0,350,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70904,Black River Public School,2600114,961.0,0.0,961,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70905,Vanderbilt Charter Academy,2600115,378.0,0.0,378,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70906,Eagle Crest Charter Academy,2600159,507.0,0.0,507,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70908,Innocademy,2601011,270.0,0.0,270,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,70909,ICademy Global,2601040,228.0,0.0,228,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,71050,Onaway Area Community School District,2626400,495.0,0.0,0,495.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,71060,Posen Consolidated School District No. 9,2629130,188.0,0.0,0,188.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,71080,Rogers City Area Schools,2630060,407.0,0.0,0,407.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,71902,Presque Isle Academy,2600269,15.0,0.0,15,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,72000,C.O.O.R. ISD,2680920,29.0,325.0,0,29.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,72010,Roscommon Area Public Schools,2615830,786.0,0.0,0,786.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,72020,Houghton Lake Community Schools,2618600,1080.0,0.0,0,1080.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,72901,Charlton Heston Academy,2601028,722.0,0.0,722,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73000,Saginaw ISD,2680930,162.0,1572.0,0,162.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73010,"Saginaw, School District of the City of",2630390,4996.0,34.0,0,4996.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73030,Carrollton Public Schools,2608070,1552.0,0.0,0,1552.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73040,Saginaw Township Community Schools,2630450,4399.0,26.0,0,4399.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73110,Chesaning Union Schools,2609150,1397.0,7.0,0,1397.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73170,Birch Run Area Schools,2605820,1766.0,0.0,0,1766.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73180,Bridgeport-Spaulding Community School District,2606780,1369.0,7.0,0,1369.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73190,Frankenmuth School District,2614760,1371.0,0.0,0,1371.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73200,Freeland Community School District,2615060,2006.0,8.0,0,2006.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73210,Hemlock Public School District,2618180,1276.0,0.0,0,1276.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73230,Merrill Community Schools,2623610,423.0,0.0,0,423.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73240,St. Charles Community Schools,2632640,679.0,0.0,0,679.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73255,Swan Valley School District,2633410,1756.0,11.0,0,1756.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73900,Saginaw Covenant Academy,2601106,228.0,0.0,228,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73908,Saginaw Preparatory Academy,2600161,382.0,0.0,382,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73909,Francis Reh PSA,2600218,506.0,0.0,506,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,73910,North Saginaw Charter Academy,2600219,692.0,0.0,692,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74000,St. Clair County RESA,2680940,73.0,626.0,0,73.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74010,Port Huron Area School District,2628830,6836.0,65.0,0,6836.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74030,Algonac Community School District,2602190,1263.0,14.0,0,1263.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74040,Capac Community Schools,2607800,635.0,2.0,0,635.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74050,East China School District,2612420,3391.0,29.0,0,3391.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74100,Marysville Public Schools,2623040,2672.0,46.0,0,2672.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74120,Memphis Community Schools,2623490,656.0,5.0,0,656.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74130,Yale Public Schools,2636600,1722.0,12.0,0,1722.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74900,East Shore Leadership Academy,2601090,173.0,0.0,173,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74903,Landmark Academy,2600220,674.0,0.0,674,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74911,St. Clair County Intervention Academy,2600316,39.0,0.0,39,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74912,Virtual Learning Academy of St. Clair County,2600968,178.0,0.0,178,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,74914,Blue Water Middle College,2600992,215.0,0.0,215,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75000,St. Joseph County ISD,2680960,53.0,424.0,0,53.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75010,Sturgis Public Schools,2633090,2723.0,10.0,0,2723.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75020,Burr Oak Community School District,2607410,423.0,0.0,0,423.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75030,Centreville Public Schools,2608670,913.0,0.0,0,913.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75040,Colon Community School District,2610410,524.0,0.0,0,524.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75050,Constantine Public School District,2610750,1153.0,0.0,0,1153.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75060,Mendon Community School District,2623520,452.0,0.0,0,452.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75070,White Pigeon Community Schools,2636120,711.0,0.0,0,711.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75080,Three Rivers Community Schools,2633840,2086.0,11.0,0,2086.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,75100,Nottawa Community School,2626100,189.0,0.0,0,189.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76000,Sanilac ISD,2680965,60.0,306.0,0,60.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76060,Brown City Community Schools,2607040,685.0,0.0,0,685.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76070,Carsonville-Port Sanilac School District,2608160,384.0,0.0,0,384.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76080,Croswell-Lexington Community Schools,2611140,1631.0,0.0,0,1631.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76090,Deckerville Community School District,2611700,505.0,0.0,0,505.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76140,Marlette Community Schools,2622860,728.0,0.0,0,728.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76180,Peck Community School District,2627690,373.0,0.0,0,373.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,76210,Sandusky Community School District,2630840,920.0,0.0,0,920.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,77010,Manistique Area Schools,2622470,682.0,0.0,0,682.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78000,Shiawassee Regional ESD,2680975,118.0,554.0,0,118.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78020,Byron Area Schools,2607530,631.0,0.0,0,631.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78030,Durand Area Schools,2612330,1173.0,6.0,0,1173.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78040,Laingsburg Community Schools,2620550,1088.0,0.0,0,1088.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78060,Morrice Area Schools,2624630,409.0,0.0,0,409.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78070,New Lothrop Area Public Schools,2625290,876.0,0.0,0,876.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78080,Perry Public Schools,2627900,968.0,6.0,0,968.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78100,Corunna Public Schools,2610860,1526.0,28.0,0,1526.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,78110,Owosso Public Schools,2627210,2743.0,33.0,0,2743.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79000,Tuscola ISD,2680980,89.0,331.0,0,89.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79010,Akron-Fairgrove Schools,2602010,328.0,0.0,0,328.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79020,Caro Community Schools,2608040,1318.0,13.0,0,1318.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79030,Cass City Public Schools,2608400,881.0,0.0,0,881.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79080,Kingston Community School District,2620400,566.0,0.0,0,566.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79090,Mayville Community School District,2623280,514.0,0.0,0,514.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79100,Millington Community Schools,2623910,1105.0,11.0,0,1105.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79110,Reese Public Schools,2629520,753.0,0.0,0,753.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79145,Unionville-Sebewaing Area S.D.,2634440,639.0,5.0,0,639.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,79150,Vassar Public Schools,2634710,746.0,0.0,0,746.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80000,Van Buren ISD,2680985,102.0,558.0,0,102.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80010,South Haven Public Schools,2632300,1761.0,0.0,0,1761.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80020,Bangor Public Schools (Van Buren),2603870,909.0,0.0,0,909.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80040,Covert Public Schools,2610980,325.0,0.0,0,325.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80050,Decatur Public Schools,2611670,731.0,0.0,0,731.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80090,Bloomingdale Public School District,2606270,897.0,0.0,0,897.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80110,Gobles Public School District,2616050,763.0,0.0,0,763.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80120,Hartford Public Schools,2617880,1222.0,0.0,0,1222.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80130,Lawrence Public Schools,2621210,408.0,0.0,0,408.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80140,Lawton Community School District,2621240,1037.0,0.0,0,1037.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80150,Mattawan Consolidated School,2623250,3481.0,0.0,0,3481.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80160,Paw Paw Public School District,2627660,2102.0,0.0,0,2102.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80240,Bangor Township S/D #8,2603960,23.0,0.0,0,23.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,80900,Michigan Online School,2601112,1357.0,0.0,1357,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81000,Washtenaw ISD,2680990,65.0,1419.0,0,65.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81010,Ann Arbor Public Schools,2602820,16613.0,57.0,0,16613.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81020,Ypsilanti Community Schools,2636630,3864.0,42.0,0,3864.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81040,Chelsea School District,2608940,2278.0,8.0,0,2278.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81050,Dexter Community School District,2612030,3315.0,5.0,0,3315.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81070,Lincoln Consolidated School District,2621570,3382.0,35.0,0,3382.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81080,Manchester Community Schools,2622380,652.0,2.0,0,652.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81100,Milan Area Schools,2623850,1724.0,0.0,0,1724.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81120,Saline Area Schools,2630660,4598.0,12.0,0,4598.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81140,Whitmore Lake Public School District,2636330,721.0,3.0,0,721.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81900,Global Tech Academy,2601064,127.0,0.0,127,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81901,Honey Creek Community School,2600121,249.0,0.0,249,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81902,Central Academy,2600163,493.0,0.0,493,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81903,Washtenaw Technical Middle College,2600164,844.0,0.0,844,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81905,South Arbor Charter Academy,2600223,795.0,0.0,795,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81906,Fortis Academy,2600314,608.0,0.0,608,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81908,Multicultural Academy,2600315,328.0,0.0,328,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81909,Arbor Preparatory High School,2600989,264.0,0.0,264,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81910,East Arbor Charter Academy,2600996,467.0,0.0,467,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81912,South Pointe Scholars Charter Academy,2601021,641.0,0.0,641,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81913,Livingston Classical Academy,2601108,263.0,0.0,263,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81915,Pittsfield Acres Academy,2680997,86.0,0.0,86,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,81916,GEE Compass Academy,2681001,172.0,0.0,172,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82000,Wayne RESA,2680995,13.0,9120.0,0,13.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82015,Detroit Public Schools Community District,2601103,48465.0,372.0,0,48465.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82020,Allen Park Public Schools,2602520,3715.0,15.0,0,3715.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82030,Dearborn City School District,2611600,19309.0,56.0,0,19309.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82040,Dearborn Heights School District #7,2611610,2277.0,9.0,0,2277.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82045,Melvindale-Northern Allen Park Schools,2623460,3036.0,14.0,0,3036.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82050,Garden City Public Schools,2615540,3117.0,27.0,0,3117.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82055,Grosse Pointe Public Schools,2625740,6272.0,111.0,0,6272.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82060,"Hamtramck, School District of the City of",2617520,2907.0,7.0,0,2907.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82090,"Lincoln Park, School District of the City of",2621600,4780.0,45.0,0,4780.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82095,Livonia Public Schools School District,2621840,12744.0,149.0,0,12744.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82100,Plymouth-Canton Community Schools,2628560,15830.0,169.0,0,15830.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82110,"Redford Union Schools, District No. 1",2629460,1944.0,16.0,0,1944.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82120,"River Rouge, School District of the City of",2629760,2994.0,0.0,0,2994.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82130,Romulus Community Schools,2630120,2041.0,15.0,0,2041.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82140,South Redford School District,2632280,2860.0,16.0,0,2860.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82150,Taylor School District,2633540,5206.0,56.0,0,5206.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82155,Trenton Public Schools,2633900,2556.0,32.0,0,2556.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82160,Wayne-Westland Community School District,2600015,9158.0,292.0,0,9158.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82170,"Wyandotte, School District of the City of",2636540,3834.0,18.0,0,3834.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82180,Flat Rock Community Schools,2607080,1697.0,0.0,0,1697.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82230,Crestwood School District,2600016,3558.0,12.0,0,3558.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82240,Westwood Community School District,2611640,1439.0,7.0,0,1439.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82250,Ecorse Public Schools,2612930,1226.0,0.0,0,1226.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82290,Gibraltar School District,2615870,3633.0,29.0,0,3633.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82300,Grosse Ile Township Schools,2617220,1480.0,0.0,0,1480.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82320,"Harper Woods, The School District of the City of",2617760,2942.0,0.0,0,2942.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82340,Huron School District,2618930,2505.0,0.0,0,2505.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82365,Woodhaven-Brownstown School District,2636485,5307.0,364.0,0,5307.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82390,Northville Public Schools,2625980,7039.0,10.0,0,7039.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82400,Riverview Community School District,2629910,2678.0,7.0,0,2678.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82405,Southgate Community School District,2632340,3821.0,15.0,0,3821.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82430,Van Buren Public Schools,2634560,4243.0,60.0,0,4243.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82700,Detroit Achievement Academy,2601048,857.0,0.0,857,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82701,University Preparatory Science and Math (PSAD),2600952,1440.0,0.0,1440,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82702,University Preparatory Academy (PSAD),2600956,1776.0,0.0,1776,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82703,University Preparatory Art & Design,2600961,1239.0,0.0,1239,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82704,Detroit Public Safety Academy,2601062,143.0,0.0,143,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82705,Branch Line School,2601042,150.0,0.0,150,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82706,The James and Grace Lee Boggs School,2601051,183.0,0.0,183,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82710,WAY Michigan,2601074,150.0,0.0,150,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82711,Canton Preparatory High School,2601080,538.0,0.0,538,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82713,New Paradigm College Prep,2601075,205.0,0.0,205,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82716,Vista Meadows Academy,2600951,73.0,0.0,73,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82717,Achieve Charter Academy,2600963,767.0,0.0,767,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82718,Quest Charter Academy,2600965,681.0,0.0,681,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82719,Washington-Parks Academy,2600958,590.0,0.0,590,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82722,Detroit Leadership Academy,2600974,705.0,0.0,705,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82723,Legacy Charter Academy,2600979,741.0,0.0,741,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82724,University Yes Academy,2600971,439.0,0.0,439,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82725,Global Heights Academy,2600973,293.0,0.0,293,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82727,Regent Park Scholars Charter Academy,2600985,739.0,0.0,739,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82728,Jalen Rose Leadership Academy,2600993,394.0,0.0,394,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82729,South Canton Scholars Charter Academy,2600997,819.0,0.0,819,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82730,American International Academy,2600986,694.0,0.0,694,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82735,New Paradigm Glazer-Loving Academy,2600998,224.0,0.0,224,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82737,Pathways Academy,2601076,125.0,0.0,125,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82739,Detroit Innovation Academy,2601003,355.0,0.0,355,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82742,Madison-Carver Academy,2601008,436.0,0.0,436,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82743,Plymouth Scholars Charter Academy,2601020,813.0,0.0,813,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82744,Escuela Avancemos,2601032,390.0,0.0,390,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82745,Caniff Liberty Academy,2601016,596.0,0.0,596,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82746,W-A-Y Academy,2601023,195.0,0.0,195,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82747,MacDowell Preparatory Academy,2601033,362.0,1.0,362,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82749,Highland Park Public School Academy System,2601014,356.0,0.0,356,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82751,Michigan Educational Choice Center,2601010,311.0,0.0,311,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82752,Infinity Institute of Learning (SDA),2601013,102.0,0.0,102,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82754,Tipton Academy,2601036,545.0,2.0,545,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82756,Taylor Preparatory High School,2601061,378.0,0.0,378,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82757,Grand River Academy,2601082,642.0,0.0,642,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82760,Cornerstone Jefferson-Douglass Academy,2601101,543.0,0.0,543,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82762,Inkster Preparatory Academy,2601110,246.0,0.0,246,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82763,Discovery Creative Pathways,2601115,759.0,0.0,759,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82765,Pembroke Academy,2601116,490.0,0.0,490,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82766,Westfield Charter Academy,2601125,1494.0,0.0,1494,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82767,Ivywood Classical Academy,2601123,805.0,0.0,805,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82768,Achieve-Detroit,,231.0,0.0,0,231.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82772,Fostering Leadership Academy,2601133,76.0,0.0,76,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82773,Lincoln-King Adams-Young Academy,2601139,1426.0,0.0,1426,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82775,KIPP Detroit Imani Academy,2601141,131.0,0.0,131,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82776,SER YouthBuild Learning Academy,2680998,197.0,0.0,197,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82910,"Martin Luther King, Jr. Education Center Academy",2600131,167.0,0.0,167,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82915,Eaton Academy,2600136,356.0,0.0,356,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82918,Cesar Chavez Academy,2600139,2263.0,0.0,2263,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82919,Commonwealth Community Development Academy,2600140,148.0,0.0,148,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82921,Academy for Business and Technology,2600166,507.0,0.0,507,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82923,Chandler Park Academy,2600168,1934.0,0.0,1934,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82925,Detroit Community Schools,2600170,632.0,0.0,632,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82926,Henry Ford Academy,2600171,478.0,0.0,478,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82928,The Dearborn Academy,2600173,539.0,0.0,539,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82929,Detroit Academy of Arts and Sciences,2600174,1101.0,0.0,1101,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82930,Dove Academy of Detroit,2600175,492.0,0.0,492,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82933,Barack Obama Leadership Academy,2600178,280.0,0.0,280,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82937,George Crockett Academy,2600224,342.0,0.0,342,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82938,Summit Academy North,2600225,1619.0,4.0,1619,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82940,Voyageur Academy,2600227,1379.0,0.0,1379,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82941,Star International Academy,2600228,2159.0,0.0,2159,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82942,Hope Academy,2600229,411.0,0.0,411,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82943,Weston Preparatory Academy,2600230,252.0,0.0,252,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82945,Detroit Edison Public School Academy,2600232,1238.0,0.0,1238,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82947,David Ellis Academy,2600234,202.0,0.0,202,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82950,Universal Academy,2600237,708.0,0.0,708,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82953,Detroit Service Learning Academy,2600239,1635.0,0.0,1635,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82956,Old Redford Academy,2600242,900.0,0.0,900,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82957,Hope of Detroit Academy,2600243,1025.0,0.0,1025,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82958,Joy Preparatory Academy,2600244,181.0,0.0,181,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82959,West Village Academy,2600245,292.0,0.0,292,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82963,George Washington Carver Academy,2600249,349.0,0.0,349,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82967,Metro Charter Academy,2600262,399.0,0.0,399,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82968,Canton Charter Academy,2600263,777.0,0.0,777,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82969,Creative Montessori Academy,2600270,664.0,0.0,664,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82970,Warrendale Charter Academy,2600271,674.0,0.0,674,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82973,Trillium Academy,2600277,638.0,0.0,638,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82974,Detroit Merit Charter Academy,2600278,714.0,0.0,714,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82975,Riverside Academy,2600291,881.0,0.0,881,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82976,Keystone Academy,2600289,729.0,0.0,729,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82977,Hamtramck Academy,2600287,553.0,0.0,553,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82979,Detroit Enterprise Academy,2600302,614.0,0.0,614,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82981,American Montessori Academy,2600312,434.0,0.0,434,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82982,Universal Learning Academy,2600300,767.0,0.0,767,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82983,Bridge Academy,2600306,1324.0,0.0,1324,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82985,Detroit Premier Academy,2600307,756.0,0.0,756,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82986,Hanley International Academy,2600305,672.0,0.0,672,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82987,Frontier International Academy,2600301,1144.0,1.0,1144,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82991,Covenant Schools Detroit,2600322,648.0,0.0,648,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82994,David Ellis Academy West,2600333,727.0,0.0,727,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82995,Taylor Exemplar Academy,2600331,661.0,0.0,661,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82996,Clara B. Ford Academy (SDA),2600947,17.0,0.0,17,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,82997,Flagship Charter Academy,2600945,617.0,0.0,617,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,83000,Wexford-Missaukee ISD,2680000,93.0,406.0,0,93.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,83010,Cadillac Area Public Schools,2607590,3015.0,1.0,0,3015.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,83060,Manton Consolidated Schools,2622500,897.0,0.0,0,897.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,83070,Mesick Consolidated Schools,2623670,506.0,0.0,0,506.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,83900,Highpoint Virtual Academy of Michigan,2601107,4593.0,0.0,4593,0.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,84010,Michigan Department of Human Services,2600004,30.0,0.0,0,30.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx
+MI,2025-26,84020,Michigan Department of Corrections,2600001,5.0,0.0,0,5.0,https://www.michigan.gov/cepi/-/media/Project/Websites/cepi/MISchoolData/2025-26/Spring_2026_Headcount.xlsx

@@ -1,0 +1,111 @@
+state,job_class,office_category,position_type,note
+OK,115 SUPERINTENDENT/CHIEF EXECUTIVE OFFICER (CEO)/HEAD OF CHARTER SCHOOL,lm,exec_director,ERS: superintendent and direct reports and the next layer
+OK,106 ASST SUPERINTENDENT,lm,exec_director,
+OK,107 EXECUTIVE ASSISTANT/CFO,lm,exec_director,"chief financial officer or executive assistant superintendent (an administrator code, not clerical)"
+OK,101 SUPERVISOR,lm,coordinator_manager,includes principal supervisors where a district codes them here (ERS codes those separately)
+OK,108 INST PROG DIRECTOR,lm,coordinator_manager,directors below the top layers; a small district's directors may be in ERS's top three layers
+OK,109 MANAGER,lm,coordinator_manager,"may include operations managers (food service, transportation, maintenance), which ERS excludes"
+OK,110 NONINST PROG DIRECTOR,lm,coordinator_manager,"may include operations directors, which ERS excludes"
+OK,513 SUPERVISOR,lm,coordinator_manager,"support-staff supervisors; may include operations supervisors, which ERS excludes"
+OK,204 CURRICULUM SPEC,lm,individual_contributor,curriculum specialists at the district office: their day-to-day work sits there
+OK,301 ACCOUNTANT,lm,individual_contributor,
+OK,303 ADMINISTRATIVE INTRN,lm,individual_contributor,
+OK,304 ADMISSIONS OFFICER,lm,individual_contributor,enrollment office
+OK,305 ANALYST,lm,individual_contributor,ERS example: business operations analysts
+OK,311 BENEFITS SPECIALIST,lm,individual_contributor,ERS example: HR associates
+OK,312 PAYROLL CLERK/SPECIALIST,lm,individual_contributor,payroll staff (finance associates)
+OK,321 EVALUATOR,lm,individual_contributor,program evaluation
+OK,322 FAMILY/COMM SUP COOR,lm,individual_contributor,as MA's family engagement coordinators: at the district office only
+OK,325 GRANT DEVELOPER,lm,individual_contributor,
+OK,327 INTERNAL AUDITOR,lm,individual_contributor,
+OK,329 LAWYER,lm,individual_contributor,
+OK,331 NEGOTIATOR,lm,individual_contributor,
+OK,337 PERSONNEL OFF/SPEC,lm,individual_contributor,ERS example: HR associates
+OK,341 PLANNING SPECIALIST,lm,individual_contributor,
+OK,344 PR/INFOR SERV OFF,lm,individual_contributor,communications
+OK,350 RESEARCH & DEV SPEC,lm,individual_contributor,research and assessment
+OK,505 GRAPHIC ARTIST,lm,individual_contributor,communications
+OK,511 PURCHASING AGENT,lm,individual_contributor,
+OK,601 BOOKKEEPING/ACCOUNTING/AUDITING/ENCUMBRANCE STAFF,lm,individual_contributor,"finance staff (bookkeeping, accounting, encumbrance)"
+OK,616 ACTIVITY FUND CUSTODIAN,lm,individual_contributor,activity fund bookkeeping
+OK,348 REGISTRAR,lm,sec_clerk,at the district office: central enrollment records
+OK,603 COMPUTER OPERATOR,lm,sec_clerk,
+OK,604 DATA ENTRY CLERK,lm,sec_clerk,
+OK,608 FILE CLERK,lm,sec_clerk,
+OK,609 GENERAL OFF CLERK,lm,sec_clerk,
+OK,610 MAIL CLERK,lm,sec_clerk,
+OK,612 OFFICE MANAGER,lm,sec_clerk,
+OK,613 RECEPTIONIST,lm,sec_clerk,
+OK,614 MINUTES/RECORDS CLERK,lm,sec_clerk,board minutes and records
+OK,615 SECRETARY,lm,sec_clerk,
+OK,690 SUPERINTENDENTS SEC,lm,sec_clerk,
+OK,314 COMPUTER PROGRAMMER,shared_services,individual_contributor,ERS: help desk and tech support are Shared Services
+OK,315 COMP SYSTEM ANALYST,shared_services,individual_contributor,ERS: help desk and tech support are Shared Services
+OK,324 FUNC APP SUPP SPEC,shared_services,individual_contributor,information systems support
+OK,332 NETWORK ADMIN,shared_services,individual_contributor,
+OK,502 COMPUTER TECHNICIAN,shared_services,individual_contributor,
+OK,508 MEDIA TECHNOLOGIST,shared_services,individual_contributor,
+OK,606 DUP/PHOTOCOPY ASST,shared_services,,print and copy services
+OK,711 PRINTER,shared_services,,print shop
+OK,617 STORES/SUPPLIES HNDL,shared_services,,warehouse (not among ERS's excluded operations)
+OK,"902 FRT, STK, MAT HANDLR",shared_services,,warehouse freight and stock handlers
+OK,205 EDUC DIAGNOSTICIAN,shared_services,,"diagnostic and evaluation staff, as in MA"
+OK,215 SPEECH LANG THERAPIST ASST,shared_services,,ERS places psychologists and therapists in Shared Services
+OK,216 SPEECH LANG PATHOLOGY ASST,shared_services,,
+OK,309 AUDIOLOGIST,shared_services,,
+OK,334 OCCUPATIONAL THERAP,shared_services,,
+OK,338 PHYSICAL THERAPIST,shared_services,,
+OK,339 PHYSICIAN,shared_services,,
+OK,343 PSYCHOLOGIST,shared_services,,
+OK,345 LICENSED RECREATIONAL THERAPIST,shared_services,,
+OK,351 SPEECH LANG THERAPIST,shared_services,,
+OK,353 SPEECH LANG PATHOLOGY,shared_services,,
+OK,360 CERTIFIED NURSE ASST(CNA),shared_services,,"health aides, as in MA"
+OK,416 OCCUP THERAP ASST,shared_services,,
+OK,417 PHYSICAL THERAPY ASS,shared_services,,
+OK,510 PSYCHOMETRIST,shared_services,,psychometrists test for special education eligibility
+OK,965 EMT,shared_services,,
+OK,210 TEACHER (PREKINDERGARTEN),excluded,,ERS excludes pre-K (teachers with a prekindergarten subject; pre-K aides cannot be told apart)
+OK,405 CHILDCARE GIVER,excluded,,childcare: pre-K and day care
+OK,952 CHILDCARE WORKER,excluded,,childcare: pre-K and day care
+OK,962 EXT CHILDCR PROV,excluded,,extended-day childcare: ERS excludes after-school programs
+OK,201 ATHLETIC COACH,excluded,,ERS excludes after-school coaches
+OK,208 STDACTADV/NONATHLCOA,excluded,,activity sponsors and non-athletic coaches: after-school
+OK,307 ATHLETIC TRAINER,excluded,,athletics
+OK,346 RECREATION WORKER,excluded,,recreation: after-school
+OK,407 EXTRACURR ACT AIDE,excluded,,extracurricular: after-school
+OK,214 SUBSTITUTE TEACHER,excluded,,ERS excludes substitutes
+OK,964 SUBSTITUTE FOOD SERVICE,excluded,,ERS excludes substitutes (and food service)
+OK,803 SUB BUS DRIVER/MECHANIC,excluded,,ERS excludes substitutes (and transportation)
+OK,219 CHARTER SCHOOL TEACHER,excluded,,ERS excludes charters
+OK,102 BRDED/SCHLBRD/BRDTRS,excluded,,board members are not staff
+OK,316 SCHOOL RESOURCE OFFICER,excluded,,ERS excludes security
+OK,959 POLICE OFFICER,excluded,,ERS excludes security
+OK,961 SECURITY GUARD,excluded,,ERS excludes security
+OK,319 DIETITAN/NUTRITIONST,excluded,,ERS excludes food service
+OK,602 CASHIER,excluded,,mostly cafeteria cashiers (ERS excludes food service)
+OK,953 COOK/FOOD PREPARER,excluded,,ERS excludes food service
+OK,955 DIETARY TECH,excluded,,ERS excludes food service
+OK,958 FOOD SERVER,excluded,,ERS excludes food service
+OK,605 DISPATCHER,excluded,,transportation dispatch (ERS excludes transportation)
+OK,712 VEHICLE MECHANIC,excluded,,ERS excludes transportation
+OK,801 BUS DRIVER,excluded,,ERS excludes transportation
+OK,802 OTHER VEHICLE DRVR,excluded,,ERS excludes transportation
+OK,907 VEHCL WASH/EQUIP CLN,excluded,,ERS excludes transportation
+OK,951 BUS MON/CROSS GUARD,excluded,,bus monitors and crossing guards (ERS excludes transportation)
+OK,306 ARCHITECT,excluded,,facilities (ERS excludes maintenance)
+OK,506 INSPECTOR,excluded,,facilities (ERS excludes maintenance)
+OK,607 ELEC & ELEC REPAIRER,excluded,,ERS excludes maintenance
+OK,701 BRICK MASON,excluded,,ERS excludes maintenance
+OK,702 CARPENTER,excluded,,ERS excludes maintenance
+OK,704 ELECTRICIAN,excluded,,ERS excludes maintenance
+OK,705 HVAC MECHANIC,excluded,,ERS excludes maintenance
+OK,706 LOCKSMITH,excluded,,ERS excludes maintenance
+OK,707 MAIN REPAIR/GEN UTIL,excluded,,ERS excludes maintenance
+OK,708 PAINTER & PAPERHNGR,excluded,,ERS excludes maintenance
+OK,710 PLUMBER,excluded,,ERS excludes maintenance
+OK,901 CONSTRUCTION LABORER,excluded,,ERS excludes maintenance
+OK,905 GROUNDSKEEPER,excluded,,ERS excludes maintenance
+OK,954 CUSTODIAN,excluded,,ERS excludes custodial
+OK,957 FAC MAIN WORKER,excluded,,ERS excludes maintenance
+OK,*,school_on_central,,"any other class at the district office (site 050): teachers, instructional coaches, counselors, nurses, social workers, paraprofessionals, interpreters, attendance officers and others serving schools"

@@ -1,0 +1,165 @@
+{
+ "all": {
+  "A": {
+   "leaid": "2010140",
+   "district": "Olathe",
+   "state": "KS",
+   "enrollment": 27098,
+   "enroll_source": "state 2025-26",
+   "score": 4.28,
+   "partner_km": 328
+  },
+  "B": {
+   "leaid": "3904378",
+   "district": "Cleveland Municipal",
+   "state": "OH",
+   "enrollment": 30920,
+   "enroll_source": "state 2025-26",
+   "score": 2.7,
+   "partner_km": 18
+  },
+  "C": {
+   "leaid": "0607440",
+   "district": "Capistrano Unified",
+   "state": "CA",
+   "enrollment": 39801,
+   "enroll_source": "state 2025-26",
+   "score": 5.89,
+   "partner_km": 30
+  },
+  "D": {
+   "leaid": "3904380",
+   "district": "Columbus City Schools District",
+   "state": "OH",
+   "enrollment": 44031,
+   "enroll_source": "state 2025-26",
+   "score": 7.27,
+   "partner_km": 76
+  },
+  "E": {
+   "leaid": "4832940",
+   "district": "NORTH EAST ISD",
+   "state": "TX",
+   "enrollment": 51778,
+   "enroll_source": "state 2025-26",
+   "score": 5.41,
+   "partner_km": 63
+  },
+  "F": {
+   "leaid": "2601103",
+   "district": "Detroit Public Schools Community District",
+   "state": "MI",
+   "enrollment": 48465,
+   "enroll_source": "state 2025-26",
+   "score": 2.09,
+   "partner_km": 69
+  },
+  "G": {
+   "leaid": "4808940",
+   "district": "AUSTIN ISD",
+   "state": "TX",
+   "enrollment": 64939,
+   "enroll_source": "state 2025-26",
+   "score": 6.06,
+   "partner_km": 73
+  },
+  "H": {
+   "leaid": "4819650",
+   "district": "FORT BEND ISD",
+   "state": "TX",
+   "enrollment": 75383,
+   "enroll_source": "state 2025-26",
+   "score": 5.12,
+   "partner_km": 36
+  }
+ },
+ "near_partner": {
+  "A": {
+   "leaid": "0802490",
+   "district": "Boulder Valley School District No. Re2",
+   "state": "CO",
+   "enrollment": 24339,
+   "enroll_source": "state 2025-26",
+   "score": 10.79,
+   "partner_km": 31
+  },
+  "B": {
+   "leaid": "3904378",
+   "district": "Cleveland Municipal",
+   "state": "OH",
+   "enrollment": 30920,
+   "enroll_source": "state 2025-26",
+   "score": 2.7,
+   "partner_km": 18
+  },
+  "C": {
+   "leaid": "0607440",
+   "district": "Capistrano Unified",
+   "state": "CA",
+   "enrollment": 39801,
+   "enroll_source": "state 2025-26",
+   "score": 5.89,
+   "partner_km": 30
+  },
+  "D": {
+   "leaid": "2502790",
+   "district": "Boston",
+   "state": "MA",
+   "enrollment": 41589,
+   "enroll_source": "state 2025-26",
+   "score": 7.79,
+   "partner_km": 34
+  },
+  "E": {
+   "leaid": "4823910",
+   "district": "HUMBLE ISD",
+   "state": "TX",
+   "enrollment": 46469,
+   "enroll_source": "state 2025-26",
+   "score": 8.12,
+   "partner_km": 30
+  },
+  "F": {
+   "leaid": "3701500",
+   "district": "Winston Salem / Forsyth County Schools",
+   "state": "NC",
+   "enrollment": 49047,
+   "enroll_source": "state 2025-26",
+   "score": 9.42,
+   "partner_km": 53
+  },
+  "G": {
+   "leaid": "0803360",
+   "district": "School District No. 1 in the county of Denver and State of C",
+   "state": "CO",
+   "enrollment": 63669,
+   "enroll_source": "state 2025-26",
+   "score": 10.58,
+   "partner_km": 6
+  },
+  "H": {
+   "leaid": "4819650",
+   "district": "FORT BEND ISD",
+   "state": "TX",
+   "enrollment": 75383,
+   "enroll_source": "state 2025-26",
+   "score": 5.12,
+   "partner_km": 36
+  }
+ },
+ "tolerances": {
+  "enroll": 0.07,
+  "econ": 0.06,
+  "frl": 0.08,
+  "ell": 0.03,
+  "swd": 0.025,
+  "size": 0.12
+ },
+ "params": {
+  "top": 8,
+  "km": 60,
+  "min": 15000,
+  "max": 120000,
+  "trend": -0.01
+ }
+}
